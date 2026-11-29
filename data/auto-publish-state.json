@@ -352,6 +352,27 @@
       "title": "Fußball-Bundesliga - Berichte: Ex-Augsburger Jess Thorup wird neuer Union-Trainer - Sport - SZ.de",
       "fingerprint": "7323bd139cb7ff8b",
       "kind": "daily-sources-monitor"
+    },
+    {
+      "time": "2026-11-30T00:07:37+01:00",
+      "url": "https://weltbeobachter-ship-it.github.io/welt/quellenmonitor-2026-11-30",
+      "title": "Borussia Dortmund – Leverkusen im Live-Ticker: BVB patzt gegen Bayer!",
+      "fingerprint": "1f55efba335f9893",
+      "kind": "daily-sources-monitor"
+    },
+    {
+      "time": "2026-11-30T00:07:37+01:00",
+      "url": "https://weltbeobachter-ship-it.github.io/welt/quellenmonitor-2026-11-30",
+      "title": "Amazon nach dem Black Friday 2026: Die besten Angebote am Cyber Monday",
+      "fingerprint": "a8a74c904ab6bd2e",
+      "kind": "daily-sources-monitor"
+    },
+    {
+      "time": "2026-11-30T00:07:37+01:00",
+      "url": "https://weltbeobachter-ship-it.github.io/welt/quellenmonitor-2026-11-30",
+      "title": "Fußball-Bundesliga: 1899 Hoffenheim erlebt schwarzen Tag gegen Augsburg",
+      "fingerprint": "8737069912b9a9a5",
+      "kind": "daily-sources-monitor"
     }
   ]
 }
