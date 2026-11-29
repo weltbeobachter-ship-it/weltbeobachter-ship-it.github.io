@@ -331,6 +331,27 @@
       "title": "1. FC Heidenheim - 1. FC Nürnberg Kader & Aufstellungen: 2. Bundesliga Fußball",
       "fingerprint": "45b0ecd237f87b07",
       "kind": "daily-sources-monitor"
+    },
+    {
+      "time": "2026-11-29T15:13:40+01:00",
+      "url": "https://weltbeobachter-ship-it.github.io/welt/quellenmonitor-2026-11-29",
+      "title": "Fußball-Bundesliga: SC Freiburg - RB Leipzig ++ Alles zum Spiel HIER!",
+      "fingerprint": "7c93ecd036afd2c7",
+      "kind": "daily-sources-monitor"
+    },
+    {
+      "time": "2026-11-29T15:13:40+01:00",
+      "url": "https://weltbeobachter-ship-it.github.io/welt/quellenmonitor-2026-11-29",
+      "title": "Bundesliga heute: Dortmund - Leverkusen LIVE im TV, Liveticker & Livestream",
+      "fingerprint": "c67a681b6a9d4158",
+      "kind": "daily-sources-monitor"
+    },
+    {
+      "time": "2026-11-29T15:13:40+01:00",
+      "url": "https://weltbeobachter-ship-it.github.io/welt/quellenmonitor-2026-11-29",
+      "title": "Fußball-Bundesliga - Berichte: Ex-Augsburger Jess Thorup wird neuer Union-Trainer - Sport - SZ.de",
+      "fingerprint": "7323bd139cb7ff8b",
+      "kind": "daily-sources-monitor"
     }
   ]
 }
