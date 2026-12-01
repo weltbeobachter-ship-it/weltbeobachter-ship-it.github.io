@@ -373,6 +373,27 @@
       "title": "Fußball-Bundesliga: 1899 Hoffenheim erlebt schwarzen Tag gegen Augsburg",
       "fingerprint": "8737069912b9a9a5",
       "kind": "daily-sources-monitor"
+    },
+    {
+      "time": "2026-12-01T08:43:27+01:00",
+      "url": "https://weltbeobachter-ship-it.github.io/welt/quellenmonitor-2026-12-01",
+      "title": "Deutsche Inflation sinkt im November auf 2,7 Prozent, Energiepreise verlangsamen sich",
+      "fingerprint": "4edfad84139b8dc9",
+      "kind": "daily-sources-monitor"
+    },
+    {
+      "time": "2026-12-01T08:43:27+01:00",
+      "url": "https://weltbeobachter-ship-it.github.io/welt/quellenmonitor-2026-12-01",
+      "title": "Rechte neu vergeben: TV-Revolution in der Frauen-Bundesliga",
+      "fingerprint": "4bfcb6bf4ebec9dc",
+      "kind": "daily-sources-monitor"
+    },
+    {
+      "time": "2026-12-01T08:43:27+01:00",
+      "url": "https://weltbeobachter-ship-it.github.io/welt/quellenmonitor-2026-12-01",
+      "title": "Fußball-Bundesliga: Fußball-Bundesliga: Mit Thorup will Union die Zeit zurückdrehen",
+      "fingerprint": "15bccff89ead41ca",
+      "kind": "daily-sources-monitor"
     }
   ]
 }
