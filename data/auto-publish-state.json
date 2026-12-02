@@ -394,6 +394,27 @@
       "title": "Fußball-Bundesliga: Fußball-Bundesliga: Mit Thorup will Union die Zeit zurückdrehen",
       "fingerprint": "15bccff89ead41ca",
       "kind": "daily-sources-monitor"
+    },
+    {
+      "time": "2026-12-02T09:59:49+01:00",
+      "url": "https://weltbeobachter-ship-it.github.io/welt/quellenmonitor-2026-12-02",
+      "title": "FC Bayern München: Joshua Kimmich für Tätlichkeit gegen Hamburger SV lange gesperrt",
+      "fingerprint": "462296c5dfc0fbd6",
+      "kind": "daily-sources-monitor"
+    },
+    {
+      "time": "2026-12-02T09:59:49+01:00",
+      "url": "https://weltbeobachter-ship-it.github.io/welt/quellenmonitor-2026-12-02",
+      "title": "Fußball heute im TV am Freitag, 4.12.: Bayern eröffnet den Bundesliga-Spieltag",
+      "fingerprint": "f2155955ffbe3d8c",
+      "kind": "daily-sources-monitor"
+    },
+    {
+      "time": "2026-12-02T09:59:49+01:00",
+      "url": "https://weltbeobachter-ship-it.github.io/welt/quellenmonitor-2026-12-02",
+      "title": "Fußball-Bundesliga: SC Freiburg Favorit im Pokal-Achtelfinale in Kaiserslautern",
+      "fingerprint": "46210d19e4613373",
+      "kind": "daily-sources-monitor"
     }
   ]
 }
