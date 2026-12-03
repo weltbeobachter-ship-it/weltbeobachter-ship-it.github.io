@@ -415,6 +415,27 @@
       "title": "Fußball-Bundesliga: SC Freiburg Favorit im Pokal-Achtelfinale in Kaiserslautern",
       "fingerprint": "46210d19e4613373",
       "kind": "daily-sources-monitor"
+    },
+    {
+      "time": "2026-12-03T14:21:03+01:00",
+      "url": "https://weltbeobachter-ship-it.github.io/welt/quellenmonitor-2026-12-03",
+      "title": "FC Bayern: Kompany schwärmt über Paderborn",
+      "fingerprint": "e8d99eed85cbf0fa",
+      "kind": "daily-sources-monitor"
+    },
+    {
+      "time": "2026-12-03T14:21:03+01:00",
+      "url": "https://weltbeobachter-ship-it.github.io/welt/quellenmonitor-2026-12-03",
+      "title": "Deutsche Telekom-Aktie tiefer: Zusammenarbeit mit Vanea bei KI-basierte Drohnenabwehr",
+      "fingerprint": "12ced219cebe5d3d",
+      "kind": "daily-sources-monitor"
+    },
+    {
+      "time": "2026-12-03T14:21:03+01:00",
+      "url": "https://weltbeobachter-ship-it.github.io/welt/quellenmonitor-2026-12-03",
+      "title": "Dunkelflaute: Strompreis steigt auf bis zu 1.000 Euro je MWh",
+      "fingerprint": "ebe5ff8be76488a8",
+      "kind": "daily-sources-monitor"
     }
   ]
 }
