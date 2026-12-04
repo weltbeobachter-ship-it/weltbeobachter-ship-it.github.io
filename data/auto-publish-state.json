@@ -436,6 +436,27 @@
       "title": "Dunkelflaute: Strompreis steigt auf bis zu 1.000 Euro je MWh",
       "fingerprint": "ebe5ff8be76488a8",
       "kind": "daily-sources-monitor"
+    },
+    {
+      "time": "2026-12-04T10:09:50+01:00",
+      "url": "https://weltbeobachter-ship-it.github.io/welt/quellenmonitor-2026-12-04",
+      "title": "Fußball-Bundesliga: VfL Wolfsburg versinkt im Chaos",
+      "fingerprint": "80a48ba306ccbe04",
+      "kind": "daily-sources-monitor"
+    },
+    {
+      "time": "2026-12-04T10:09:50+01:00",
+      "url": "https://weltbeobachter-ship-it.github.io/welt/quellenmonitor-2026-12-04",
+      "title": "FC Bayern München vs. Paderborn heute live im TV und LIVE-STREAM",
+      "fingerprint": "ad59568d44227552",
+      "kind": "daily-sources-monitor"
+    },
+    {
+      "time": "2026-12-04T10:09:50+01:00",
+      "url": "https://weltbeobachter-ship-it.github.io/welt/quellenmonitor-2026-12-04",
+      "title": "Deutsche Telekom Aktie DAX Gewinner am Morgen: Drohnenabwehr mit KI – der Rosa Riese sucht Schutz und bietet ihn",
+      "fingerprint": "c2c0fa1ebc847c30",
+      "kind": "daily-sources-monitor"
     }
   ]
 }
