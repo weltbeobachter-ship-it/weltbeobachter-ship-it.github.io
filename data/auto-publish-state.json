@@ -457,6 +457,27 @@
       "title": "Deutsche Telekom Aktie DAX Gewinner am Morgen: Drohnenabwehr mit KI – der Rosa Riese sucht Schutz und bietet ihn",
       "fingerprint": "c2c0fa1ebc847c30",
       "kind": "daily-sources-monitor"
+    },
+    {
+      "time": "2026-12-05T15:20:16+01:00",
+      "url": "https://weltbeobachter-ship-it.github.io/welt/quellenmonitor-2026-12-05",
+      "title": "Fortuna Köln gegen Hansa Rostock live: 3. Liga heute im TV und Stream bei MagentaSport",
+      "fingerprint": "6406df0be274fe95",
+      "kind": "daily-sources-monitor"
+    },
+    {
+      "time": "2026-12-05T15:20:16+01:00",
+      "url": "https://weltbeobachter-ship-it.github.io/welt/quellenmonitor-2026-12-05",
+      "title": "Livestream: Die Konferenz der Bundesliga am Samstag live sehen",
+      "fingerprint": "6bd4316ed6b33b23",
+      "kind": "daily-sources-monitor"
+    },
+    {
+      "time": "2026-12-05T15:20:16+01:00",
+      "url": "https://weltbeobachter-ship-it.github.io/welt/quellenmonitor-2026-12-05",
+      "title": "Testspiel der DFB-Frauen: Deutschland gegen Peru - alle Tore der Partie",
+      "fingerprint": "bbb5f02f209f2458",
+      "kind": "daily-sources-monitor"
     }
   ]
 }
