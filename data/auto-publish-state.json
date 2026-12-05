@@ -478,6 +478,27 @@
       "title": "Testspiel der DFB-Frauen: Deutschland gegen Peru - alle Tore der Partie",
       "fingerprint": "bbb5f02f209f2458",
       "kind": "daily-sources-monitor"
+    },
+    {
+      "time": "2026-12-06T00:14:55+01:00",
+      "url": "https://weltbeobachter-ship-it.github.io/welt/quellenmonitor-2026-12-06",
+      "title": "Bundesliga: Eintracht Frankfurt siegt nach Rückstand gegen Werder Bremen",
+      "fingerprint": "15a56fa2422bb700",
+      "kind": "daily-sources-monitor"
+    },
+    {
+      "time": "2026-12-06T00:14:55+01:00",
+      "url": "https://weltbeobachter-ship-it.github.io/welt/quellenmonitor-2026-12-06",
+      "title": "Hannover 96 und Hertha BSC mit Unentschieden in der 2. Bundesliga",
+      "fingerprint": "c5a4c74f839fcf41",
+      "kind": "daily-sources-monitor"
+    },
+    {
+      "time": "2026-12-06T00:14:55+01:00",
+      "url": "https://weltbeobachter-ship-it.github.io/welt/quellenmonitor-2026-12-06",
+      "title": "EM-Qualifikation 2028: So läuft die Auslosung für Klopp und das DFB-Team",
+      "fingerprint": "e72ae1b2ebabafda",
+      "kind": "daily-sources-monitor"
     }
   ]
 }
