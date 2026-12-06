@@ -499,6 +499,27 @@
       "title": "EM-Qualifikation 2028: So läuft die Auslosung für Klopp und das DFB-Team",
       "fingerprint": "e72ae1b2ebabafda",
       "kind": "daily-sources-monitor"
+    },
+    {
+      "time": "2026-12-07T00:20:05+01:00",
+      "url": "https://weltbeobachter-ship-it.github.io/welt/quellenmonitor-2026-12-07",
+      "title": "Fußball: Machbare Gruppe für ÖFB-Team in EM-Quali",
+      "fingerprint": "1c7b39cc2783da2a",
+      "kind": "daily-sources-monitor"
+    },
+    {
+      "time": "2026-12-07T00:20:05+01:00",
+      "url": "https://weltbeobachter-ship-it.github.io/welt/quellenmonitor-2026-12-07",
+      "title": "Robert Habeck: Atomkraft hätte Deutschland günstigen Strom gebracht",
+      "fingerprint": "c1c51547966b1f3a",
+      "kind": "daily-sources-monitor"
+    },
+    {
+      "time": "2026-12-07T00:20:05+01:00",
+      "url": "https://weltbeobachter-ship-it.github.io/welt/quellenmonitor-2026-12-07",
+      "title": "Bundesliga kompakt - 12. Spieltag 2026/2027",
+      "fingerprint": "648156538bd70a6e",
+      "kind": "daily-sources-monitor"
     }
   ]
 }
