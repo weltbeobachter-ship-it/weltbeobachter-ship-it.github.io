@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
+<url><loc>https://weltbeobachter-ship-it.github.io/welt/quellenmonitor-2026-12-08</loc><news:news><news:publication><news:name>HeuteBlick</news:name><news:language>de</news:language></news:publication><news:publication_date>2026-12-08T06:40:52+01:00</news:publication_date><news:title>Quellenmonitor vom 8. Dezember 2026: 3 Themen im Vergleich</news:title></news:news></url>
   <url>
     <loc>https://weltbeobachter-ship-it.github.io/welt/quellenmonitor-2026-12-07</loc>
     <news:news>
@@ -9,17 +10,6 @@
       </news:publication>
       <news:publication_date>2026-12-07T00:20:05+01:00</news:publication_date>
       <news:title>Quellenmonitor vom 7. Dezember 2026: 3 Themen im Vergleich</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://weltbeobachter-ship-it.github.io/welt/quellenmonitor-2026-12-06</loc>
-    <news:news>
-      <news:publication>
-        <news:name>HeuteBlick</news:name>
-        <news:language>de</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T00:14:55+01:00</news:publication_date>
-      <news:title>Quellenmonitor vom 6. Dezember 2026: 3 Themen im Vergleich</news:title>
     </news:news>
   </url>
 </urlset>

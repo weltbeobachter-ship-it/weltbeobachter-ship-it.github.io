@@ -520,6 +520,27 @@
       "title": "Bundesliga kompakt - 12. Spieltag 2026/2027",
       "fingerprint": "648156538bd70a6e",
       "kind": "daily-sources-monitor"
+    },
+    {
+      "time": "2026-12-08T06:40:52+01:00",
+      "url": "https://weltbeobachter-ship-it.github.io/welt/quellenmonitor-2026-12-08",
+      "title": "Fußball Bundesliga: Highlights der 15. Runde",
+      "fingerprint": "7395b446a3bc1f4b",
+      "kind": "daily-sources-monitor"
+    },
+    {
+      "time": "2026-12-08T06:40:52+01:00",
+      "url": "https://weltbeobachter-ship-it.github.io/welt/quellenmonitor-2026-12-08",
+      "title": "Muse startet in Deutschland: Das taugt Metas neuer »persönlicher KI-Agent«",
+      "fingerprint": "d1c7317d9baefb20",
+      "kind": "daily-sources-monitor"
+    },
+    {
+      "time": "2026-12-08T06:40:52+01:00",
+      "url": "https://weltbeobachter-ship-it.github.io/welt/quellenmonitor-2026-12-08",
+      "title": "Die besten Smartphones unter 300 Euro",
+      "fingerprint": "1c889d0dc91e471f",
+      "kind": "daily-sources-monitor"
     }
   ]
 }
