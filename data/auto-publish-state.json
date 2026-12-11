@@ -583,6 +583,27 @@
       "title": "Borussia Dortmund gegen FC Augsburg live im TV und Stream: Hier sehen Sie die Bundesliga",
       "fingerprint": "f8ff58edc8e9fe70",
       "kind": "daily-sources-monitor"
+    },
+    {
+      "time": "2026-12-11T22:56:43+01:00",
+      "url": "https://weltbeobachter-ship-it.github.io/welt/quellenmonitor-2026-12-11",
+      "title": "Bundesliga im Live-Ticker: HSV gegen Schalke",
+      "fingerprint": "3e2e6eb64b103fa1",
+      "kind": "daily-sources-monitor"
+    },
+    {
+      "time": "2026-12-11T22:56:43+01:00",
+      "url": "https://weltbeobachter-ship-it.github.io/welt/quellenmonitor-2026-12-11",
+      "title": "1. FC Magdeburg spielt Unentschieden gegen 1. FC Nürnberg in der 2. Bundesliga",
+      "fingerprint": "9c70e544f8da9107",
+      "kind": "daily-sources-monitor"
+    },
+    {
+      "time": "2026-12-11T22:56:43+01:00",
+      "url": "https://weltbeobachter-ship-it.github.io/welt/quellenmonitor-2026-12-11",
+      "title": "54 Spiele ungeschlagen! Bayern-Frauen knacken Bundesliga-Rekord der Männer",
+      "fingerprint": "e532e538a967af16",
+      "kind": "daily-sources-monitor"
     }
   ]
 }
