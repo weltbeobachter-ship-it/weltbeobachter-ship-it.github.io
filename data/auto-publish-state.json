@@ -625,6 +625,27 @@
       "title": "Umkämpfte Punkteteilung zwischen Gladbach und Frankfurt",
       "fingerprint": "25f058f12aa57a3f",
       "kind": "daily-sources-monitor"
+    },
+    {
+      "time": "2026-12-13T20:54:24+01:00",
+      "url": "https://weltbeobachter-ship-it.github.io/welt/quellenmonitor-2026-12-13",
+      "title": "Fußball Bundesliga Frauen: Freiburg gegen Wolfsburg - Aufstellung - 12. Spieltag - 2026/2027",
+      "fingerprint": "33f5577ec3b36847",
+      "kind": "daily-sources-monitor"
+    },
+    {
+      "time": "2026-12-13T20:54:24+01:00",
+      "url": "https://weltbeobachter-ship-it.github.io/welt/quellenmonitor-2026-12-13",
+      "title": "Hoffenheim düpiert schwache Bayern",
+      "fingerprint": "88f23b20730d9b8e",
+      "kind": "daily-sources-monitor"
+    },
+    {
+      "time": "2026-12-13T20:54:24+01:00",
+      "url": "https://weltbeobachter-ship-it.github.io/welt/quellenmonitor-2026-12-13",
+      "title": "Aldi-Angebote ab Montag: Diese Aktionen starten am 14. Dezember",
+      "fingerprint": "5da753978d48c8c0",
+      "kind": "daily-sources-monitor"
     }
   ]
 }
