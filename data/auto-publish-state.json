@@ -667,6 +667,27 @@
       "title": "Schweden: Debatte um Strompreise und Kernkraft",
       "fingerprint": "4c445806b513974f",
       "kind": "daily-sources-monitor"
+    },
+    {
+      "time": "2026-12-17T00:25:53+01:00",
+      "url": "https://weltbeobachter-ship-it.github.io/welt/quellenmonitor-2026-12-17",
+      "title": "FC Bayern gegen Werder Bremen live im Free-TV: Sat.1 zeigt den Jahresabschluss",
+      "fingerprint": "50f655ec5af89253",
+      "kind": "daily-sources-monitor"
+    },
+    {
+      "time": "2026-12-17T00:25:53+01:00",
+      "url": "https://weltbeobachter-ship-it.github.io/welt/quellenmonitor-2026-12-17",
+      "title": "ran Fußball - FAILiche Weihnachten! FC Bayern verteilt Geschenke an die Bundesliga",
+      "fingerprint": "aa4a69cd6f38a65b",
+      "kind": "daily-sources-monitor"
+    },
+    {
+      "time": "2026-12-17T00:25:53+01:00",
+      "url": "https://weltbeobachter-ship-it.github.io/welt/quellenmonitor-2026-12-17",
+      "title": "Fußball heute Ergebnisse: FC Bayern Frauen schlagen Barcelona 4:2",
+      "fingerprint": "5badd1622c4047b0",
+      "kind": "daily-sources-monitor"
     }
   ]
 }
