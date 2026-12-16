@@ -646,6 +646,27 @@
       "title": "Aldi-Angebote ab Montag: Diese Aktionen starten am 14. Dezember",
       "fingerprint": "5da753978d48c8c0",
       "kind": "daily-sources-monitor"
+    },
+    {
+      "time": "2026-12-16T02:08:12+01:00",
+      "url": "https://weltbeobachter-ship-it.github.io/welt/quellenmonitor-2026-12-16",
+      "title": "Fußball-Bundesliga: Die kuriosesten Szenen des 13. Spieltags",
+      "fingerprint": "bae22bd7c96ade76",
+      "kind": "daily-sources-monitor"
+    },
+    {
+      "time": "2026-12-16T02:08:12+01:00",
+      "url": "https://weltbeobachter-ship-it.github.io/welt/quellenmonitor-2026-12-16",
+      "title": "1. FC Köln gegen RB Leipzig Aufstellung - Bundesliga 13. Spieltag 2026/2027",
+      "fingerprint": "59ba1d4b5ea962ce",
+      "kind": "daily-sources-monitor"
+    },
+    {
+      "time": "2026-12-16T02:08:12+01:00",
+      "url": "https://weltbeobachter-ship-it.github.io/welt/quellenmonitor-2026-12-16",
+      "title": "Schweden: Debatte um Strompreise und Kernkraft",
+      "fingerprint": "4c445806b513974f",
+      "kind": "daily-sources-monitor"
     }
   ]
 }
