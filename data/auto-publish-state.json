@@ -688,6 +688,27 @@
       "title": "Fußball heute Ergebnisse: FC Bayern Frauen schlagen Barcelona 4:2",
       "fingerprint": "5badd1622c4047b0",
       "kind": "daily-sources-monitor"
+    },
+    {
+      "time": "2026-12-18T12:16:30+01:00",
+      "url": "https://weltbeobachter-ship-it.github.io/welt/quellenmonitor-2026-12-18",
+      "title": "EEG-Förderung ab 2027: Diese Regeln gelten für Solar im neuen Jahr",
+      "fingerprint": "b89f909f0ff882f2",
+      "kind": "daily-sources-monitor"
+    },
+    {
+      "time": "2026-12-18T12:16:30+01:00",
+      "url": "https://weltbeobachter-ship-it.github.io/welt/quellenmonitor-2026-12-18",
+      "title": "Hohe Energiekosten setzen Südtirols Betriebe unter Druck",
+      "fingerprint": "e9108a2036522810",
+      "kind": "daily-sources-monitor"
+    },
+    {
+      "time": "2026-12-18T12:16:30+01:00",
+      "url": "https://weltbeobachter-ship-it.github.io/welt/quellenmonitor-2026-12-18",
+      "title": "„Viel ausprobiert“: Diese Gründe sieht Lahm für das WM-Aus",
+      "fingerprint": "dd74710bf6b97b54",
+      "kind": "daily-sources-monitor"
     }
   ]
 }
