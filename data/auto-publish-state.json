@@ -730,6 +730,27 @@
       "title": "2. Fußball-Bundesliga - Nürnberg schleppt sich in Winterpause: Warten auf Zoma - Bayern - SZ.de",
       "fingerprint": "34ce18fca1a446e0",
       "kind": "daily-sources-monitor"
+    },
+    {
+      "time": "2026-12-20T11:48:51+01:00",
+      "url": "https://weltbeobachter-ship-it.github.io/welt/quellenmonitor-2026-12-20",
+      "title": "2. Fußball-Bundesliga - KSC in der Krise: Das Warten im Wildpark - Sport - SZ.de",
+      "fingerprint": "9abe1bb92b5ad4a1",
+      "kind": "daily-sources-monitor"
+    },
+    {
+      "time": "2026-12-20T11:48:51+01:00",
+      "url": "https://weltbeobachter-ship-it.github.io/welt/quellenmonitor-2026-12-20",
+      "title": "Fußball-Bundesliga - FCA-Ansage nach emotionalem „Jeff“-Abschied: Hunger auf mehr - Bayern - SZ.de",
+      "fingerprint": "ad2b0d69aad90283",
+      "kind": "daily-sources-monitor"
+    },
+    {
+      "time": "2026-12-20T11:48:51+01:00",
+      "url": "https://weltbeobachter-ship-it.github.io/welt/quellenmonitor-2026-12-20",
+      "title": "Für Klopp? Bundesliga-Torjäger sagt Nationalteam ab",
+      "fingerprint": "890ea6abc73e6ff3",
+      "kind": "daily-sources-monitor"
     }
   ]
 }
