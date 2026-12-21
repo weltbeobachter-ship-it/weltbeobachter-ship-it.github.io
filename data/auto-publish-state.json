@@ -772,6 +772,27 @@
       "title": "2. Fußball-Bundesliga - Was der 1. FC Nürnberg in seiner Winterpause plant - Bayern - SZ.de",
       "fingerprint": "12bc7192e2b39a3e",
       "kind": "daily-sources-monitor"
+    },
+    {
+      "time": "2026-12-22T00:33:55+01:00",
+      "url": "https://weltbeobachter-ship-it.github.io/welt/quellenmonitor-2026-12-22",
+      "title": "Telekom baut KI-Gigafactory im bayrischen Schweinfurt",
+      "fingerprint": "9685214f5aa14298",
+      "kind": "daily-sources-monitor"
+    },
+    {
+      "time": "2026-12-22T00:33:55+01:00",
+      "url": "https://weltbeobachter-ship-it.github.io/welt/quellenmonitor-2026-12-22",
+      "title": "Großspeicher auf Rekordkurs: Deutschland hat mehr als 3 Millionen Batteriespeicher am Netz",
+      "fingerprint": "a26e1a2a87c13c7c",
+      "kind": "daily-sources-monitor"
+    },
+    {
+      "time": "2026-12-22T00:33:55+01:00",
+      "url": "https://weltbeobachter-ship-it.github.io/welt/quellenmonitor-2026-12-22",
+      "title": "Hohe Stromkosten in Deutschland? Lesch lacht: \"Meine Güte\"",
+      "fingerprint": "6cde76fe2664a71b",
+      "kind": "daily-sources-monitor"
     }
   ]
 }
