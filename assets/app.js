@@ -1,5 +1,21 @@
 const newsItems = [
   {
+    "id": "quellenmonitor-2026-12-23",
+    "url": "/welt/quellenmonitor-2026-12-23",
+    "category": "Trends",
+    "title": "Quellenmonitor vom 23. Dezember 2026: 3 Themen im Vergleich",
+    "summary": "Aktuelle mehrfach berichtete Themen im transparenten Quellenvergleich – mit 7 getrennten Herausgebern, Meldungslinks und klaren Grenzen der automatischen Prüfung.",
+    "tone": "world",
+    "glyph": "◎",
+    "image": "/assets/hero-world-observatory.webp",
+    "imageAlt": "Redaktionelle Weltkarte mit Lichtpunkten als Symbol für den täglichen Quellenvergleich",
+    "featured": true,
+    "status": "Quellenmonitor",
+    "publishedAt": "23.12.2026",
+    "readTime": "6 Min.",
+    "verified": "7 Herausgeber verglichen"
+  },
+  {
     "id": "quellenmonitor-2026-12-22",
     "url": "/welt/quellenmonitor-2026-12-22",
     "category": "Trends",
