@@ -835,6 +835,20 @@
       "title": "Samsung TVi Pro und Ultra: Neue Fernseher 2027",
       "fingerprint": "61a088010affcb48",
       "kind": "daily-sources-monitor"
+    },
+    {
+      "time": "2026-12-25T13:11:06+01:00",
+      "url": "https://weltbeobachter-ship-it.github.io/welt/quellenmonitor-2026-12-25",
+      "title": "Nothing Phone (4c): Neues Einsteigermodell kommt am 28. Dezember",
+      "fingerprint": "59ca5e5d2a25d9e9",
+      "kind": "daily-sources-monitor"
+    },
+    {
+      "time": "2026-12-25T13:11:06+01:00",
+      "url": "https://weltbeobachter-ship-it.github.io/welt/quellenmonitor-2026-12-25",
+      "title": "Sam Altman fordert eine bundesweite KI-Aufsicht und schlägt eine neue Behörde vor",
+      "fingerprint": "05b929da072b8152",
+      "kind": "daily-sources-monitor"
     }
   ]
 }
