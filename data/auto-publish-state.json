@@ -849,6 +849,27 @@
       "title": "Sam Altman fordert eine bundesweite KI-Aufsicht und schlägt eine neue Behörde vor",
       "fingerprint": "05b929da072b8152",
       "kind": "daily-sources-monitor"
+    },
+    {
+      "time": "2026-12-26T12:39:36+01:00",
+      "url": "https://weltbeobachter-ship-it.github.io/welt/quellenmonitor-2026-12-26",
+      "title": "König Charles warnt in Weihnachtsansprache vor Gefahren durch KI",
+      "fingerprint": "861251c49833312a",
+      "kind": "daily-sources-monitor"
+    },
+    {
+      "time": "2026-12-26T12:39:36+01:00",
+      "url": "https://weltbeobachter-ship-it.github.io/welt/quellenmonitor-2026-12-26",
+      "title": "Heizkosten und Deutschlandticket: Verbraucherzentrale warnt vor höheren Preisen 2027",
+      "fingerprint": "0d56c503a31f8177",
+      "kind": "daily-sources-monitor"
+    },
+    {
+      "time": "2026-12-26T12:39:36+01:00",
+      "url": "https://weltbeobachter-ship-it.github.io/welt/quellenmonitor-2026-12-26",
+      "title": "Fußball-Bundesliga: Diese Bundesländer hatten noch nie einen Erstligisten",
+      "fingerprint": "a80572f72e7c7352",
+      "kind": "daily-sources-monitor"
     }
   ]
 }
