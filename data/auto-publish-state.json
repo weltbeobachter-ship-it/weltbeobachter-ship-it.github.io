@@ -870,6 +870,13 @@
       "title": "Fußball-Bundesliga: Diese Bundesländer hatten noch nie einen Erstligisten",
       "fingerprint": "a80572f72e7c7352",
       "kind": "daily-sources-monitor"
+    },
+    {
+      "time": "2026-12-27T12:46:42+01:00",
+      "url": "https://weltbeobachter-ship-it.github.io/welt/quellenmonitor-2026-12-27",
+      "title": "„Fußball gehört uns allen“: Linke-Politiker fordert Bundesliga live im Free-TV",
+      "fingerprint": "13454fc5c3b355b0",
+      "kind": "daily-sources-monitor"
     }
   ]
 }
