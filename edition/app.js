@@ -1,3 +1,4 @@
+import {portraits} from './directory.mjs'
 import {route,beauty,key,norm,specs,words,notes} from './directory.mjs'
 import {langs,ui,sections,art,editions,stories} from './content.mjs'
 import {createClient} from '@supabase/supabase-js'
@@ -47,12 +48,14 @@ function head(){
 function card(a){return link('article/'+a.id,picture(a.art)+'<small>'+esc(category(a))+'</small><h3>'+esc(a.title)+'</h3>','card')}
 function cover(i){return '<section class="cover">'+picture(i.art,true)+'<div><small>BEQVA &nbsp; / &nbsp; '+t[9]+' '+esc(i.id)+'</small><h1>'+esc(i.title)+'</h1>'+link('book/'+i.id,t[7]+' <b>↗</b>','pill')+link('issue/'+i.id,t[13],'quiet')+'</div></section>'}
 function tiles(list){return '<div class="tiles">'+(list.map(card).join('')||'<p>'+t[39]+'</p>')+'</div>'}
-function product(p){return link('product/'+route(p.id),(p.image?'<img loading="lazy" alt="" src="/'+p.image+'">':'')+'<small dir="auto">'+esc(p.brand)+'</small><bdi>'+esc(p.name)+'</bdi> <span>↗</span>','prod')}
+const portrait=p=>portraits.includes(p.id)?'<span aria-hidden="true" class="still shot'+portraits.indexOf(p.id)+'"></span>':''
+const credit=['Redaktionelle Illustration','Editorial illustration','رسم تحريري','Editoryal illüstrasyon','Ilustracja redakcyjna','Редакционная иллюстрация'][L]+' · BEQVA'
+function product(p){return link('product/'+route(p.id),portrait(p)+(p.image?'<img loading="lazy" alt="" src="/'+p.image+'">':'')+'<small dir="auto">'+esc(p.brand)+'</small><bdi>'+esc(p.name)+'</bdi> <span>↗</span>','prod')}
 const picks=a=>'<div class="products">'+(a.products||[]).map(get).filter(Boolean).map(product).join('')+'</div>'
 const inIssue=i=>articles.filter(a=>a.issue===i.id)
 const reading=a=>'<article><small>'+esc(category(a))+'</small><h1>'+esc(a.title)+'</h1><p>'+esc(a.body)+'</p></article>'
 const feedback=()=>PUBLIC_READER?'':'<section id="community" aria-live="polite"></section>'
-function home(){let i=issues[0];return cover(i)+'<div class="title"><h2>'+t[44]+'</h2>'+link('explore',t[10]+' ↗')+'</div>'+tiles(articles.slice(0,3))+'<section class="ribbon">'+picture(articles[0].art)+'<div><small>'+esc(cats[8])+'</small><h2>'+esc(articles[0].title)+'</h2>'+link('article/'+articles[0].id,t[8]+' ↗','pill')+'</div></section>'+picks(i.products?.length?i:{products:[...new Set(articles.flatMap(a=>a.products||[]))].slice(0,4)})+'<h2>'+t[54]+'</h2>'+issues.slice(1,3).map(cover).join('')}
+function home(){let i=issues[0];return cover(i)+'<section class="collection"><h2>'+esc(cats[8])+'</h2><small>'+credit+'</small><div class="products">'+portraits.map(id=>product(get(id))).join('')+'</div></section><div class="title"><h2>'+t[44]+'</h2>'+link('explore',t[10]+' ↗')+'</div>'+tiles(articles.slice(0,3))+'<section class="ribbon">'+picture(articles[0].art)+'<div><small>'+esc(cats[8])+'</small><h2>'+esc(articles[0].title)+'</h2>'+link('article/'+articles[0].id,t[8]+' ↗','pill')+'</div></section>'+picks(i.products?.length?i:{products:[...new Set(articles.flatMap(a=>a.products||[]))].slice(0,4)})+'<h2>'+t[54]+'</h2>'+issues.slice(1,3).map(cover).join('')}
 function book(i){
  const list=[i,...inIssue(i)],a=list[page]
  return '<section class="book"><div class="spread"><div class="leaf">'+picture(a.art,true)+'<small>BEQVA · '+esc(i.id)+'</small></div><div class="paper">'+(page?reading(a)+link('article/'+a.id,t[8]+' ↗'): '<small>'+t[37]+'</small><h1>'+esc(i.title)+'</h1>'+list.slice(1).map((a,j)=>button('goto:'+ (j+1),'0'+(j+1)+'　'+esc(a.title))).join(''))+'</div></div><div class="pager">'+(page?button('prev',t[11]):'')+'<output aria-live="polite">'+(page+1)+' / '+list.length+'</output>'+(page<list.length-1?button('next',t[12]):'')+link('issue/'+i.id,t[13])+'</div></section>'
@@ -88,7 +91,7 @@ function detail(p){
  const related=articles.filter(a=>a.products?.includes(p.id))
  const family=articles.filter(a=>a.products?.some(id=>get(id)?.category===p.category))
  const lead=related[0]||family[0]
- return '<section class="profile">'+(p.image?'<img alt="" src="/'+p.image+'">':picture(['laptop-sleeve','bamboo-desk-organiser'].includes(p.id)?'amber':lead?.art==='amber'?'care':lead?.art||'gift'))+'<div><small>'+esc(catName(p))+'</small><h1><bdi>'+link('brand/'+key(p.brand),esc(p.brand))+'</bdi></h1><h3><bdi>'+esc(p.name)+'</bdi></h3>'+heart(p)+(n?'<p>'+esc(n[L+1])+'</p><a rel="noopener noreferrer" href="'+n[0]+'">'+t[43]+' ↗</a>':'')+(catalog.linksEnabled?'<a id="out" class="pill" href="'+BeqvaFeed.productLink(p.id)+'">'+t[19]+'</a>':'<p>'+t[40]+'</p>')+'</div></section>'+(lead?'<h2>'+t[38]+'</h2>'+tiles((related.length?related:family).slice(0,3)):'')+feedback()+'<h2>'+w[2]+'</h2><div class="products">'+similar.map(product).join('')+'</div>'
+ return '<section class="profile">'+(portrait(p)?'<div>'+portrait(p)+'<small>'+credit+'</small></div>':p.image?'<img alt="" src="/'+p.image+'">':picture(['laptop-sleeve','bamboo-desk-organiser'].includes(p.id)?'amber':lead?.art==='amber'?'care':lead?.art||'gift'))+'<div><small>'+esc(catName(p))+'</small><h1><bdi>'+link('brand/'+key(p.brand),esc(p.brand))+'</bdi></h1><h3><bdi>'+esc(p.name)+'</bdi></h3>'+heart(p)+(n?'<p>'+esc(n[L+1])+'</p><a rel="noopener noreferrer" href="'+n[0]+'">'+t[43]+' ↗</a>':'')+(catalog.linksEnabled?'<a id="out" class="pill" href="'+BeqvaFeed.productLink(p.id)+'">'+t[19]+'</a>':'<p>'+t[40]+'</p>')+'</div></section>'+(lead?'<h2>'+t[38]+'</h2>'+tiles((related.length?related:family).slice(0,3)):'')+feedback()+'<h2>'+w[2]+'</h2><div class="products">'+similar.map(product).join('')+'</div>'
 }
 const ops=[
 'Haltbarkeit|Projektion|Duft|Preis-Leistung|Eigene Erfahrung|Nur eigene Produktfotos ohne Personen, persönliche Daten oder Werbung. Ich habe die Rechte.|Import zur Prüfung|Testumgebung',
