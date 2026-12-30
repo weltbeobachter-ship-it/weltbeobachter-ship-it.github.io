@@ -111,4 +111,17 @@ article p{font-size:19px}.filters{gap:6px}.filters select{padding-inline:3px}
 .shot1{background-position:right top}.shot2{background-position:left bottom}.shot3{background-position:right bottom}
 .collection{margin-block:54px}.collection .prod{font-size:clamp(17px,1.6vw,26px)}
 @media(min-width:850px){.collection .products{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.blue{display:grid;grid-template-columns: minmax(0,1.9fr) minmax(0,1fr);background:#09162d;color:#fff4e3;align-items:center}
+.scene{position:relative;aspect-ratio:3/2}
+.scene a{position:absolute;top:9%;height:65%;width:26%;left:9%}
+.scene a:nth-of-type(2){left:37%}.scene a:nth-of-type(3){left:68%;width:27%}
+.scene a:focus-visible{outline:2px solid #fff}
+.caption{padding:clamp(16px,3vw,54px)}
+.caption h1{font-size:clamp(32px,4vw,70px);margin:12px 0}
+.caption small{color:#e2c491;letter-spacing:.07em}
+.caption a{display:block;border-top:1px solid #ffffff30;padding:9px 0;font:18px Georgia,serif}
+.caption small:last-child{margin-top:14px}
+.still.azure{background-image:url('/art/blue-hour.webp');background-size:340% auto;aspect-ratio:3/5;background-position:10% 27%}
+.azure.a1{background-position:51% 27%}.azure.a2{background-position:94% 27%}
+@media(max-width:850px){.blue{display:block}.caption h1{margin:0}.caption p{margin:6px 0}.caption a{font-size:16px}.caption{padding:18px}}
 
