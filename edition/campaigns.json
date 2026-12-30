@@ -367,5 +367,149 @@
     "digest": "27812e3a7793c219394b83e4700ae0243c690d7173941a20be2ebcc08c06ceab",
     "path": "art/products/27812e3a7793c219394b.webp",
     "review": "original-editorial-only"
+  },
+  "beqva-clinique-all-about-eyes-rich-15-ml": {
+    "name": "All About Eyes Rich · 15 ml",
+    "brand": "Clinique",
+    "source": "b02c7571fae0df32424824495be4f2a75053dfb339ac1ad6512cc667652a7c8c",
+    "panel": 0,
+    "digest": "ec33720dbcfe95e70c895216265eab662a5d125d1f033cc5ed6e21e2619936b7",
+    "path": "art/products/ec33720dbcfe95e70c89.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-beauty-of-joseon-revive-eye-serum-ginseng-retinal-30-ml": {
+    "name": "Revive Eye Serum Ginseng + Retinal · 30 ml",
+    "brand": "Beauty of Joseon",
+    "source": "b02c7571fae0df32424824495be4f2a75053dfb339ac1ad6512cc667652a7c8c",
+    "panel": 1,
+    "digest": "f5c4fc17c07bed8ebf847ad6827f4fdf565493122d94836213d89bae845bebaf",
+    "path": "art/products/f5c4fc17c07bed8ebf84.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-moroccanoil-treatment-original-50-ml": {
+    "name": "Treatment For all hair types · 50 ml",
+    "brand": "Moroccanoil",
+    "source": "d6855c8a2e4ee7e6f7af56996d8b1d29da7ddf5e2f1ff715c6dcb256a256b1c7",
+    "panel": 1,
+    "digest": "91dbdaa938d37c042697136cb9ea983ee02268b97c87066ab4c70666c9152449",
+    "path": "art/products/91dbdaa938d37c042697.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-artdeco-eyeshadow-base-5-ml": {
+    "name": "Eyeshadow Base · 5 ml",
+    "brand": "ARTDECO",
+    "source": "d6855c8a2e4ee7e6f7af56996d8b1d29da7ddf5e2f1ff715c6dcb256a256b1c7",
+    "panel": 3,
+    "digest": "794949e99f9065f45f8081a759f9edc35338bfaefb552f361b8027d186c0e91d",
+    "path": "art/products/794949e99f9065f45f80.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-giorgio-armani-emporio-armani-stronger-with-you-absolutely-parfum-50-ml": {
+    "name": "Emporio Armani Stronger with You Absolutely Parfum · 50 ml",
+    "brand": "Giorgio Armani",
+    "source": "1870e3a2d5f4b51366de63ba860fcc2a20ba319e639b42a5684470721298de3f",
+    "panel": 0,
+    "digest": "686fdd1bba69f288b6c894379c530a45e23a6ef90d9f6d8145902d357dc25969",
+    "path": "art/products/686fdd1bba69f288b6c8.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-giorgio-armani-my-way-intense-refillable-eau-de-parfum-30-ml": {
+    "name": "My Way Intense Refillable Eau de Parfum · 30 ml",
+    "brand": "Giorgio Armani",
+    "source": "1870e3a2d5f4b51366de63ba860fcc2a20ba319e639b42a5684470721298de3f",
+    "panel": 1,
+    "digest": "e929b0af969c7261d9a9b01f384acf0584918938f84c173a276db13e617b1716",
+    "path": "art/products/e929b0af969c7261d9a9.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-valentino-born-in-roma-donna-intense-eau-de-parfum-50-ml": {
+    "name": "Born in Roma Donna Intense Eau de Parfum · 50 ml",
+    "brand": "Valentino",
+    "source": "1870e3a2d5f4b51366de63ba860fcc2a20ba319e639b42a5684470721298de3f",
+    "panel": 2,
+    "digest": "e857cb65102a33cceadea976b7cd80c2fd966843b88c3935ba8eec363bd680d6",
+    "path": "art/products/e857cb65102a33cceade.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-valentino-born-in-roma-uomo-intense-eau-de-parfum-50-ml": {
+    "name": "Born in Roma Uomo Intense Eau de Parfum · 50 ml",
+    "brand": "Valentino",
+    "source": "1870e3a2d5f4b51366de63ba860fcc2a20ba319e639b42a5684470721298de3f",
+    "panel": 3,
+    "digest": "636d6be87d8557bd5c69ede12f963b7ae3f714d1fa1e57254467a9e4adf7ab22",
+    "path": "art/products/636d6be87d8557bd5c69.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-lanc-me-teint-idole-ultra-wear-24h-wear-comfort-30-ml-nr-105w": {
+    "name": "Teint Idole Ultra Wear 24H Wear & Comfort · 30 ml · Nr. 105W",
+    "brand": "Lancôme",
+    "source": "0a530cd973c49c0234795a2320134af85cfeae8642aea8c1507b1982f5f36f1a",
+    "panel": 0,
+    "digest": "6d2f3414e03cf0c92691abb89448fa99a95c5f376b752138aba96eeb453396bd",
+    "path": "art/products/6d2f3414e03cf0c92691.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-lanc-me-teint-idole-ultra-wear-all-over-concealer-13-ml-nr-025-beige-lin": {
+    "name": "Teint Idole Ultra Wear All Over Concealer · 13 ml · Nr. 025 - Beige Lin",
+    "brand": "Lancôme",
+    "source": "0a530cd973c49c0234795a2320134af85cfeae8642aea8c1507b1982f5f36f1a",
+    "panel": 1,
+    "digest": "4ca2f027486bc311f5d4ca82c0c4cb9fa2fd12981751e93e4c6fe5f9cc72acb1",
+    "path": "art/products/4ca2f027486bc311f5d4.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-lanc-me-lip-id-le-squalane-12-butterglow-lippenbalsam-3-g-nr-42-heated-glow": {
+    "name": "Lip Idôle Squalane-12 Butterglow Lippenbalsam · 3 g · Nr. 42 - Heated Glow",
+    "brand": "Lancôme",
+    "source": "0a530cd973c49c0234795a2320134af85cfeae8642aea8c1507b1982f5f36f1a",
+    "panel": 2,
+    "digest": "9b6b34fe724ff4a7207959c8451376c3b88f207e12524ff04a1cd1ac66b9c8d5",
+    "path": "art/products/9b6b34fe724ff4a72079.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-l-or-al-paris-color-riche-satin-lippenstift-4-8-g-nr-265-rose-perle": {
+    "name": "Color Riche Satin Lippenstift · 4.8 g · Nr. 265 - Rose Perle",
+    "brand": "L'Oréal Paris",
+    "source": "0a530cd973c49c0234795a2320134af85cfeae8642aea8c1507b1982f5f36f1a",
+    "panel": 3,
+    "digest": "b9dab9ff5de6cad658b5b273c7319708db183c123337b9f9d6cf8c87858086cc",
+    "path": "art/products/b9dab9ff5de6cad658b5.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-clinique-high-impact-mascara-7-ml-black": {
+    "name": "High Impact Mascara · 7 ml · Black",
+    "brand": "Clinique",
+    "source": "d12c39f9071e4e7fe08338a8a5cb5616ea57a600ed8824feac28a99f659d006f",
+    "panel": 0,
+    "digest": "8293fe8e42e6948f526bb7e81ac25dfa7a7a62cced92c284ef3b8b696181feb3",
+    "path": "art/products/8293fe8e42e6948f526b.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-artdeco-pearlfarben-lidschatten-0-8-g-nr-04-pearly-mystical-grey": {
+    "name": "Pearlfarben Lidschatten · 0.8 g · Nr. 04 - Pearly Mystical Grey",
+    "brand": "ARTDECO",
+    "source": "d12c39f9071e4e7fe08338a8a5cb5616ea57a600ed8824feac28a99f659d006f",
+    "panel": 1,
+    "digest": "713cf818fcb3986811a6392042ae3724f3d7976e393c1367baaa686898483c2c",
+    "path": "art/products/713cf818fcb3986811a6.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-artdeco-blusher-rouge-5-g-nr-35-orental-red-blush": {
+    "name": "Blusher Rouge · 5 g · Nr. 35 Orental Red Blush",
+    "brand": "ARTDECO",
+    "source": "d12c39f9071e4e7fe08338a8a5cb5616ea57a600ed8824feac28a99f659d006f",
+    "panel": 2,
+    "digest": "516f67e9908a4c3d7b4ab00286504cf6a4da22db600a8eaf649c66e34c5a2b2c",
+    "path": "art/products/516f67e9908a4c3d7b4a.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-beauty-of-joseon-dynasty-cream-50-ml": {
+    "name": "Dynasty Cream · 50 ml",
+    "brand": "Beauty of Joseon",
+    "source": "d12c39f9071e4e7fe08338a8a5cb5616ea57a600ed8824feac28a99f659d006f",
+    "panel": 3,
+    "digest": "4ad544d602932ab9be72ec7258a5a16a159a66b7b0e52d3718f7529d7a1b5485",
+    "path": "art/products/4ad544d602932ab9be72.webp",
+    "review": "original-editorial-only"
   }
 }
