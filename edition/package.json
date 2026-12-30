@@ -1,0 +1,1 @@
+{"name":"beqva-magazin","private":true,"type":"module","scripts":{"build":"node build.mjs","test":"node --test test/*.test.mjs"},"dependencies":{"@electric-sql/pglite":"0.6.4","@supabase/supabase-js":"2.117.2","esbuild":"0.28.2"}}
