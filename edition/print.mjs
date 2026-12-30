@@ -1,8 +1,13 @@
-const tones=['#53223f','#103d50','#843e29','#233858','#443565','#205048','#674931','#703043']
-export function printArt(p,escape,photo=''){
- const seed=[...p.id].reduce((n,c)=>(Math.imul(n,31)+c.charCodeAt(0))>>>0,0)
- const ink=tones[seed%8],x=35+seed%230,y=50+(seed>>>8)%200
- const name=p.name.split('·')[0].trim(),size=Math.min(27,410/Math.max(1,name.length))
- const motif=Array.from({length:16},(_,i)=>'<ellipse cx="'+x+'" cy="'+y+'" rx="'+(30+i*6)+'" ry="'+(95+i*5)+'" transform="rotate('+(i*(3+seed%9))+' '+x+' '+y+')" />').join('')
- return '<svg class="folio" viewBox="0 0 300 340" aria-hidden="true" dir="ltr"><rect width="300" height="340" fill="'+ink+'"/><g stroke="#ffe0bd" stroke-opacity=".46" stroke-width=".75" fill="none">'+motif+'</g><rect x="14" y="14" width="272" height="312" stroke="#ffe0bd" stroke-opacity=".5" fill="none"/><rect x="28" y="'+(photo?31:105)+'" width="244" height="'+(photo?278:130)+'" fill="'+(photo?'white':'#fcf3df')+'"/>'+(photo?'<image x="50" y="42" width="200" height="198" href="'+escape(photo)+'"/>':'')+'<g text-anchor="middle" fill="#231b1c" font-family="Georgia,serif"><text x="150" y="'+(photo?262:155)+'" font-size="'+Math.min(15,370/p.brand.length)+'">'+escape(p.brand)+'</text><text x="150" y="'+(photo?291:193)+'" font-size="'+size+'">'+escape(name)+'</text></g></svg>'
+export function printArt(p,escape,photo='',atlas='/art/materials.webp'){
+ const x=['k-beauty','personal-care','beauty-skincare'].includes(p.category)?-340:0
+ const y=['personal-care','makeup'].includes(p.category)?-340:0
+ const lines=[]
+ for(const word of p.name.split('·')[0].trim().split(/\s+/)){
+  if(!lines.length||lines.at(-1).length+word.length>20)lines.push(word)
+  else lines[lines.length-1]+=' '+word
+ }
+ const text=(s,pos,max,width)=>'<text x="150" y="'+pos+'" font-size="'+Math.min(max,width/Math.max(1,s.length))+'">'+escape(s)+'</text>'
+ const title=lines.map((s,i)=>text(s,174+(i-(lines.length-1)/2)*23,21,366)).join('')
+ const h=Math.max(138,lines.length*23+90)
+ return '<svg class="folio" viewBox="0 0 300 340" aria-hidden="true" dir="ltr"><image x="'+(x-22)+'" y="'+(y-2)+'" width="684" height="684" href="'+escape(atlas)+'"/><rect x="11" y="11" width="278" height="318" stroke="#fff6dc" fill="none"/><g text-anchor="middle" fill="#231b1c" font-family="Georgia,serif">'+(photo?'<rect x="47" y="36" width="206" height="268" fill="white"/><image x="53" y="42" width="194" height="195" href="'+escape(photo)+'"/>'+text(p.brand,260,14,310)+text(p.name.split('·')[0].trim(),283,18,310):'<rect x="33" y="'+(170-h/2)+'" width="234" height="'+h+'" fill="#fffaf0" fill-opacity=".95"/>'+text(p.brand.toUpperCase(),199-h/2,12,315)+title+text(p.name.split('·').slice(1).join(' · ').trim(),150+h/2,13,340))+'</g></svg>'
 }
