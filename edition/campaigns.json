@@ -511,5 +511,293 @@
     "digest": "4ad544d602932ab9be72ec7258a5a16a159a66b7b0e52d3718f7529d7a1b5485",
     "path": "art/products/4ad544d602932ab9be72.webp",
     "review": "original-editorial-only"
+  },
+  "beqva-prada-paradoxe-intense-refillable-eau-de-parfum-90-ml": {
+    "name": "Paradoxe Intense Refillable Eau de Parfum · 90 ml",
+    "brand": "Prada",
+    "source": "6d0bd3f41ba361e1c976d712cd36a4676b6ffc0019470044a64cddf3b7dbf9a7",
+    "panel": 0,
+    "digest": "330590a0e2ceb26e67da37ef0ca0567662784adadcd51f2183c2e6a6ae1fcdb4",
+    "path": "art/products/330590a0e2ceb26e67da.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-giorgio-armani-acqua-di-gi-homme-intense-eau-de-parfum-50-ml": {
+    "name": "Acqua di Giò Homme Intense Eau de Parfum · 50 ml",
+    "brand": "Giorgio Armani",
+    "source": "6d0bd3f41ba361e1c976d712cd36a4676b6ffc0019470044a64cddf3b7dbf9a7",
+    "panel": 1,
+    "digest": "cc5bb1cbdedc26e2e1e9f068a8e2a5bb53f7bba15bd3e323477fd50902f80f68",
+    "path": "art/products/cc5bb1cbdedc26e2e1e9.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-givenchy-irr-sistible-nude-velvet-eau-de-parfum-50-ml": {
+    "name": "Irrésistible Nude Velvet Eau de Parfum · 50 ml",
+    "brand": "Givenchy",
+    "source": "6d0bd3f41ba361e1c976d712cd36a4676b6ffc0019470044a64cddf3b7dbf9a7",
+    "panel": 2,
+    "digest": "0f45a8e1ac5c7ab2c2ab008cb79516ec9ec90923cf18e2075d94236b5607a88e",
+    "path": "art/products/0f45a8e1ac5c7ab2c2ab.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-givenchy-l-interdit-eau-de-parfum-50-ml": {
+    "name": "L'Interdit Eau de Parfum · 50 ml",
+    "brand": "Givenchy",
+    "source": "6d0bd3f41ba361e1c976d712cd36a4676b6ffc0019470044a64cddf3b7dbf9a7",
+    "panel": 3,
+    "digest": "c0ab95ffc04b0f6f783273e6c3f4917a6ee69fb3a0d4859b019ad86925a569aa",
+    "path": "art/products/c0ab95ffc04b0f6f7832.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-benefit-cosmetics-roller-lash-mascara-mascara-8-5-g-schwarz": {
+    "name": "Roller Lash Mascara · 8.5 g · Schwarz",
+    "brand": "Benefit Cosmetics",
+    "source": "248560665df7dd52a952b121dd97d2963251ec694509608e5f282ace42bb3059",
+    "panel": 0,
+    "digest": "de4664b5eb0789557ee0bf7a79f0b0e581f2b6458ff9460f509932c5f4f6e213",
+    "path": "art/products/de4664b5eb0789557ee0.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-benefit-cosmetics-gimme-brow-augenbrauengel-3-g-01-cool-light-blonde": {
+    "name": "Gimme Brow+ Augenbrauengel · 3 g · 01 - Cool Light Blonde",
+    "brand": "Benefit Cosmetics",
+    "source": "248560665df7dd52a952b121dd97d2963251ec694509608e5f282ace42bb3059",
+    "panel": 1,
+    "digest": "90d26652521b17dae33258fa12824da4d54d63ec72863b3541437bdfd371d2d5",
+    "path": "art/products/90d26652521b17dae332.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-lanc-me-lash-id-le-flutter-extension-mascara-9-ml-nr-01-true-black": {
+    "name": "Lash Idôle Flutter Extension Mascara · 9 ml · Nr. 01 - True Black",
+    "brand": "Lancôme",
+    "source": "248560665df7dd52a952b121dd97d2963251ec694509608e5f282ace42bb3059",
+    "panel": 2,
+    "digest": "a69122bb45af19988830f4c0d41fe986172012aee33891170ca411eb8864709c",
+    "path": "art/products/a69122bb45af19988830.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-lanc-me-la-vie-est-belle-elixir-eau-de-parfum-50-ml": {
+    "name": "La vie est belle Elixir Eau de Parfum · 50 ml",
+    "brand": "Lancôme",
+    "source": "1c7f3cd13ad973323678955cdd655afe792172a4f70b9d86067e58338088871a",
+    "panel": 1,
+    "digest": "023ee0fed6566c8bb0768b56b4533e94363cdabece6e19b8c163ee960bcb71ba",
+    "path": "art/products/023ee0fed6566c8bb076.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-prada-luna-rossa-carbon-refillable-eau-de-parfum-50-ml": {
+    "name": "Luna Rossa Carbon Refillable Eau de Parfum · 50 ml",
+    "brand": "Prada",
+    "source": "1c7f3cd13ad973323678955cdd655afe792172a4f70b9d86067e58338088871a",
+    "panel": 2,
+    "digest": "684b5364263631535b5e00ee04b76f6783da552be9d3d229ce6054b2dd69e22a",
+    "path": "art/products/684b5364263631535b5e.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-jean-paul-gaultier-le-beau-le-parfum-eau-de-parfum-75-ml": {
+    "name": "Le Beau Le Parfum Eau de Parfum · 75 ml",
+    "brand": "Jean Paul Gaultier",
+    "source": "1c7f3cd13ad973323678955cdd655afe792172a4f70b9d86067e58338088871a",
+    "panel": 3,
+    "digest": "f46ac53a8739b2b5d27a06e83ba86a6c416c0b36c6c7efc694ee8fbb99f20d5f",
+    "path": "art/products/f46ac53a8739b2b5d27a.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-clinique-moisture-surge-intense-72h-lipid-replenishing-hydrator-50-ml": {
+    "name": "Moisture Surge Intense 72H lipid-replenishing Hydrator · 50 ml",
+    "brand": "Clinique",
+    "source": "38c375eacdbe3c1b5915408dfe1ea6b6201923777b8b1cfaccb50de1f8660097",
+    "panel": 0,
+    "digest": "adbfedeeb8b149037bd95bd995548204d9b6234f67325d27ccd34536c851304d",
+    "path": "art/products/adbfedeeb8b149037bd9.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-clinique-dramatically-different-moisturizing-plus-125-ml": {
+    "name": "Dramatically Different Moisturizing Plus · 125 ml",
+    "brand": "Clinique",
+    "source": "38c375eacdbe3c1b5915408dfe1ea6b6201923777b8b1cfaccb50de1f8660097",
+    "panel": 3,
+    "digest": "ecf21be3181e1250b41681497552880a85f3aff06520c831f99c2133a35bdcbf",
+    "path": "art/products/ecf21be3181e1250b416.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-narciso-rodriguez-for-her-musc-noir-rose-eau-de-parfum-50-ml": {
+    "name": "For Her Musc Noir Rose Eau de Parfum · 50 ml",
+    "brand": "Narciso Rodriguez",
+    "source": "c13e8c604245216c091f3d39d560732f287d7640e2e59ac913544232c72a7d9f",
+    "panel": 0,
+    "digest": "de0fb7f1cef2c28438416b5edae4e0e0433196c3cd5736f8a509839587f1f2ea",
+    "path": "art/products/de0fb7f1cef2c2843841.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-narciso-rodriguez-for-her-eau-de-parfum-intense-eau-de-parfum-50-ml": {
+    "name": "for her eau de parfum intense Eau de Parfum · 50 ml",
+    "brand": "Narciso Rodriguez",
+    "source": "c13e8c604245216c091f3d39d560732f287d7640e2e59ac913544232c72a7d9f",
+    "panel": 1,
+    "digest": "ccc8506c2d0b1704ff7612395e9a6dbd152e4beff434b8c5626adc09a8322bd6",
+    "path": "art/products/ccc8506c2d0b1704ff76.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-jean-paul-gaultier-scandal-pour-homme-le-parfum-intense-eau-de-parfum-50-ml": {
+    "name": "Scandal pour Homme Le Parfum Intense Eau de Parfum · 50 ml",
+    "brand": "Jean Paul Gaultier",
+    "source": "c13e8c604245216c091f3d39d560732f287d7640e2e59ac913544232c72a7d9f",
+    "panel": 2,
+    "digest": "ed7cca9137da55f85bfd7eacbcee0a2a0ebd750c4c0b2856fc7e7da2fad809aa",
+    "path": "art/products/ed7cca9137da55f85bfd.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-jean-paul-gaultier-scandal-intense-eau-de-parfum-80-ml": {
+    "name": "Scandal Intense Eau de Parfum · 80 ml",
+    "brand": "Jean Paul Gaultier",
+    "source": "c13e8c604245216c091f3d39d560732f287d7640e2e59ac913544232c72a7d9f",
+    "panel": 3,
+    "digest": "925c4f1ed607b37739d1b02d501d5b6b34e0e11d6c68da038f5c18773f4bdf32",
+    "path": "art/products/925c4f1ed607b37739d1.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-calvin-klein-ck-one-gold-eau-de-toilette-100-ml": {
+    "name": "ck one gold Eau de Toilette · 100 ml",
+    "brand": "Calvin Klein",
+    "source": "64d0afd9cba233d7e15b62ae69300e2396957e323b38ad431728b575085123da",
+    "panel": 0,
+    "digest": "27d77b3c03d8b0950083a9b232752f3371d9ddae7b53c5d39346b14d1c894852",
+    "path": "art/products/27d77b3c03d8b0950083.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-hugo-boss-boss-the-scent-le-parfum-for-her-parfum-50-ml": {
+    "name": "Boss The Scent Le Parfum For Her Parfum · 50 ml",
+    "brand": "Hugo Boss",
+    "source": "64d0afd9cba233d7e15b62ae69300e2396957e323b38ad431728b575085123da",
+    "panel": 1,
+    "digest": "b1f533fdab688da743116914bfd709fcf398bcd03a3e4b7fd0acf43a3b57fc47",
+    "path": "art/products/b1f533fdab688da74311.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-dolce-gabbana-light-blue-pour-homme-eau-de-toilette-50-ml": {
+    "name": "Light Blue Pour Homme Eau de Toilette · 50 ml",
+    "brand": "Dolce & Gabbana",
+    "source": "64d0afd9cba233d7e15b62ae69300e2396957e323b38ad431728b575085123da",
+    "panel": 2,
+    "digest": "73b09885edfa9e3cf0224c2beef3c7a2b9441a5437f613f05b523e14a09c1d9a",
+    "path": "art/products/73b09885edfa9e3cf022.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-dolce-gabbana-light-blue-eau-de-parfum-50-ml": {
+    "name": "Light Blue Eau de Parfum · 50 ml",
+    "brand": "Dolce & Gabbana",
+    "source": "64d0afd9cba233d7e15b62ae69300e2396957e323b38ad431728b575085123da",
+    "panel": 3,
+    "digest": "c835adb00a0d143449acdea3abb6b41f7bf63870d34bfef442a9bb7f51df2069",
+    "path": "art/products/c835adb00a0d143449ac.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-rabanne-olymp-a-solar-eau-de-parfum-50-ml": {
+    "name": "Olympéa Solar Eau de Parfum · 50 ml",
+    "brand": "Rabanne",
+    "source": "1b94323656578d6eab39c570d7818bb5c61f98083eb00dd88e12ddd745561b66",
+    "panel": 0,
+    "digest": "b8422a22e00ce067fa1f82c848d108b89dae83618c6d75dc9c8b34676903596b",
+    "path": "art/products/b8422a22e00ce067fa1f.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-hugo-boss-boss-bottled-eau-de-toilette-50-ml": {
+    "name": "Boss Bottled Eau de Toilette · 50 ml",
+    "brand": "Hugo Boss",
+    "source": "1b94323656578d6eab39c570d7818bb5c61f98083eb00dd88e12ddd745561b66",
+    "panel": 1,
+    "digest": "5ad77c09024245a9669b28f79b4933d30cd16ad03329b3026ff3dbbd84dff616",
+    "path": "art/products/5ad77c09024245a9669b.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-hugo-boss-alive-eau-de-parfum-50-ml": {
+    "name": "ALIVE Eau de Parfum · 50 ml",
+    "brand": "Hugo Boss",
+    "source": "1b94323656578d6eab39c570d7818bb5c61f98083eb00dd88e12ddd745561b66",
+    "panel": 2,
+    "digest": "ebb3218e45493a2539955558b94a8059d5bd5eaf97354f76387d3f86f24fc968",
+    "path": "art/products/ebb3218e45493a253995.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-lanc-me-tr-sor-eau-de-parfum-50-ml": {
+    "name": "Trésor Eau de Parfum · 50 ml",
+    "brand": "Lancôme",
+    "source": "1b94323656578d6eab39c570d7818bb5c61f98083eb00dd88e12ddd745561b66",
+    "panel": 3,
+    "digest": "3da897abdf0e900f75f5003c91ffef0c78ec7174d5233bba986ced549d75ea5a",
+    "path": "art/products/3da897abdf0e900f75f5.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-giorgio-armani-power-of-you-eau-de-parfum-50-ml": {
+    "name": "Power Of  YOU Eau de Parfum · 50 ml",
+    "brand": "Giorgio Armani",
+    "source": "e856b25bdee96d6328a63c8de73777f2ca7fa431b9600007958f627e181db3af",
+    "panel": 0,
+    "digest": "97570158082e48a6566a26d1bc8b8525394b3d475a36b00c144fd3e831311401",
+    "path": "art/products/97570158082e48a6566a.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-giorgio-armani-emporio-armani-she-eau-de-parfum-100-ml": {
+    "name": "Emporio Armani She Eau de Parfum · 100 ml",
+    "brand": "Giorgio Armani",
+    "source": "e856b25bdee96d6328a63c8de73777f2ca7fa431b9600007958f627e181db3af",
+    "panel": 1,
+    "digest": "fd931bb094939ef8c564bfe2f6465971c3230b9b15fa1888ff5220c964406e37",
+    "path": "art/products/fd931bb094939ef8c564.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-carolina-herrera-la-bomba-eau-de-parfum-50-ml": {
+    "name": "La Bomba Eau de Parfum · 50 ml",
+    "brand": "Carolina Herrera",
+    "source": "e856b25bdee96d6328a63c8de73777f2ca7fa431b9600007958f627e181db3af",
+    "panel": 2,
+    "digest": "ee2c69908ea5610a5fb78c2ae722fd1821476771d0e148c14b64f423913574b2",
+    "path": "art/products/ee2c69908ea5610a5fb7.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-narciso-rodriguez-for-her-eau-de-toilette-30-ml": {
+    "name": "for her Eau de Toilette · 30 ml",
+    "brand": "Narciso Rodriguez",
+    "source": "e856b25bdee96d6328a63c8de73777f2ca7fa431b9600007958f627e181db3af",
+    "panel": 3,
+    "digest": "851df7734cfbde017decc25f4999443a8d2b75020bc08564e86c8cea29a3f98a",
+    "path": "art/products/851df7734cfbde017dec.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-calvin-klein-eternity-eau-de-parfum-100-ml": {
+    "name": "Eternity Eau de Parfum · 100 ml",
+    "brand": "Calvin Klein",
+    "source": "e274cc45b4949f80b95b7fafd295c6d74726ede0f2b78c2d866fb83e1885cc43",
+    "panel": 0,
+    "digest": "71be0ee330939132a98db3e5b9b91d6c56c10f58bd872fb20d44e0e7840c7a66",
+    "path": "art/products/71be0ee330939132a98d.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-versace-eros-eau-de-parfum-100-ml": {
+    "name": "Eros Eau de Parfum · 100 ml",
+    "brand": "Versace",
+    "source": "e274cc45b4949f80b95b7fafd295c6d74726ede0f2b78c2d866fb83e1885cc43",
+    "panel": 1,
+    "digest": "b82dcfb82b2452fb0e3f9ca61f7875e8c382651de7a497f40b193dd81bc09458",
+    "path": "art/products/b82dcfb82b2452fb0e3f.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-giorgio-armani-s-passione-eau-de-parfum-30-ml": {
+    "name": "Sì Passione Eau de Parfum · 30 ml",
+    "brand": "Giorgio Armani",
+    "source": "e274cc45b4949f80b95b7fafd295c6d74726ede0f2b78c2d866fb83e1885cc43",
+    "panel": 2,
+    "digest": "830937cc830da1c32a922624d68dac5eb445da240dc49402fc2657040ab12902",
+    "path": "art/products/830937cc830da1c32a92.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-lanc-me-la-vie-est-belle-vanille-nude-eau-de-parfum-50-ml": {
+    "name": "La vie est belle Vanille Nude Eau de Parfum · 50 ml",
+    "brand": "Lancôme",
+    "source": "e274cc45b4949f80b95b7fafd295c6d74726ede0f2b78c2d866fb83e1885cc43",
+    "panel": 3,
+    "digest": "0560bd058c4e64a73fbd769859a36ec7a7ce93cf9e46b1f14be094185ea88332",
+    "path": "art/products/0560bd058c4e64a73fbd.webp",
+    "review": "original-editorial-only"
   }
 }
