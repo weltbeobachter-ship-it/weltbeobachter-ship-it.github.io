@@ -1069,5 +1069,275 @@
     "digest": "fd43bb20ed4f0c38f81274dda223c8eb2748cccad154cd086bb35cdc59f4674f",
     "path": "art/products/fd43bb20ed4f0c38f812.webp",
     "review": "original-editorial-only"
+  },
+  "beqva-giorgio-armani-acqua-di-gi-profondo-parfum-100-ml": {
+    "name": "Acqua di Giò Profondo Parfum · 100 ml",
+    "brand": "Giorgio Armani",
+    "source": "2ada794d38d8f3b15ecb0a67b9996e27bc680cad7a164618d4b04dae6582d2b7",
+    "panel": 0,
+    "digest": "32690a37c59c3a80d23153dedbf52422cd318e3f40c888623b36862585b232bf",
+    "path": "art/products/32690a37c59c3a80d231.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-valentino-born-in-roma-uomo-eau-de-toilette-100-ml": {
+    "name": "Born in Roma Uomo Eau de Toilette · 100 ml",
+    "brand": "Valentino",
+    "source": "2ada794d38d8f3b15ecb0a67b9996e27bc680cad7a164618d4b04dae6582d2b7",
+    "panel": 1,
+    "digest": "200126b2370773e0313e8f3e4a63b02a85c06999bea76c80134a3e2043cead2c",
+    "path": "art/products/200126b2370773e0313e.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-giorgio-armani-s-passione-intense-refillable-eau-de-parfum-100-ml": {
+    "name": "Sì Passione Intense Refillable Eau de Parfum · 100 ml",
+    "brand": "Giorgio Armani",
+    "source": "2ada794d38d8f3b15ecb0a67b9996e27bc680cad7a164618d4b04dae6582d2b7",
+    "panel": 2,
+    "digest": "922c9382d5377249d91d64fbb86e77c5c93ff15fc2f53757d5d0c95a2728cae6",
+    "path": "art/products/922c9382d5377249d91d.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-narciso-rodriguez-for-her-musc-nude-eau-de-parfum-50-ml": {
+    "name": "For Her Musc Nude Eau de Parfum · 50 ml",
+    "brand": "Narciso Rodriguez",
+    "source": "2ada794d38d8f3b15ecb0a67b9996e27bc680cad7a164618d4b04dae6582d2b7",
+    "panel": 3,
+    "digest": "3e28842a44907f122e20a2bd95d1a13b5dab585e99e6d67b82b265ce59297cb3",
+    "path": "art/products/3e28842a44907f122e20.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-givenchy-irresistible-givenchy-eau-de-parfum-125-ml": {
+    "name": "Irresistible Givenchy Eau de Parfum · 125 ml",
+    "brand": "Givenchy",
+    "source": "370f1eb9a80485ab68c31fa48d0c75ae0473b909c0a25e6d98b19123fe9306ee",
+    "panel": 0,
+    "digest": "a4da2ed639ea7c40909cda331e1fffc9d76af101ca0b9facd3cc95d1b3ac621d",
+    "path": "art/products/a4da2ed639ea7c40909c.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-giorgio-armani-my-way-nectar-eau-de-parfum-50-ml": {
+    "name": "My Way Nectar Eau de Parfum · 50 ml",
+    "brand": "Giorgio Armani",
+    "source": "370f1eb9a80485ab68c31fa48d0c75ae0473b909c0a25e6d98b19123fe9306ee",
+    "panel": 1,
+    "digest": "1136f059d117bea16d086b509bb39e1e2454b0615b44efd7c45f8c83deddde19",
+    "path": "art/products/1136f059d117bea16d08.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-valentino-born-in-roma-uomo-coral-fantasy-eau-de-toilette-100-ml": {
+    "name": "Born in Roma Uomo Coral Fantasy Eau de Toilette · 100 ml",
+    "brand": "Valentino",
+    "source": "370f1eb9a80485ab68c31fa48d0c75ae0473b909c0a25e6d98b19123fe9306ee",
+    "panel": 2,
+    "digest": "6e5ac8f425952b0278ef04f2c9c9ac12b46f44cc642076f094a4b0f065a58876",
+    "path": "art/products/6e5ac8f425952b0278ef.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-giorgio-armani-emporio-armani-stronger-with-you-parfum-100-ml": {
+    "name": "Emporio Armani Stronger with You Parfum · 100 ml",
+    "brand": "Giorgio Armani",
+    "source": "370f1eb9a80485ab68c31fa48d0c75ae0473b909c0a25e6d98b19123fe9306ee",
+    "panel": 3,
+    "digest": "6d7b46cd112645ed2afecf116ac7e3b16c97833326a2c253f41ec9e257b5c9eb",
+    "path": "art/products/6d7b46cd112645ed2afe.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-lanc-me-id-le-peach-n-roses-eau-de-parfum-50-ml": {
+    "name": "Idôle Peach'N Roses Eau de Parfum · 50 ml",
+    "brand": "Lancôme",
+    "source": "0c537e027074b7b5e1a93c583c2d3d0d28b74bc1116c40d8c11819f33ced06be",
+    "panel": 0,
+    "digest": "5243fdc41817819118a1b14c8ba0ab242f40b5e00c5dbe6fd48ebe45fe9cc126",
+    "path": "art/products/5243fdc41817819118a1.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-prada-paradoxe-le-parfum-radical-essence-eau-de-parfum-30-ml": {
+    "name": "Paradoxe Le Parfum Radical Essence Eau de Parfum · 30 ml",
+    "brand": "Prada",
+    "source": "0c537e027074b7b5e1a93c583c2d3d0d28b74bc1116c40d8c11819f33ced06be",
+    "panel": 1,
+    "digest": "c94726e83a8cd3acb8a3f3c6af87e6aca4d92bb47799973e05f4d423fa1aee8e",
+    "path": "art/products/c94726e83a8cd3acb8a3.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-giorgio-armani-acqua-di-gioia-intense-eau-de-parfum-50-ml": {
+    "name": "Acqua di Gioia Intense Eau de Parfum · 50 ml",
+    "brand": "Giorgio Armani",
+    "source": "0c537e027074b7b5e1a93c583c2d3d0d28b74bc1116c40d8c11819f33ced06be",
+    "panel": 2,
+    "digest": "744e52bcfbdccbe9979b0a3d2eb7f99b00232dbccadc975ff2a396ac5210b28f",
+    "path": "art/products/744e52bcfbdccbe9979b.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-valentino-born-in-roma-uomo-extradose-parfum-100-ml": {
+    "name": "Born in Roma Uomo Extradose Parfum · 100 ml",
+    "brand": "Valentino",
+    "source": "915e5ba521938d397b51bab317463f70eb1de0d7985b18c037e4f9c3fadaf5bc",
+    "panel": 0,
+    "digest": "5abc150485082f07018ecf10ed8f3a45e7fe81a761e8220a2db92d1cbe4262b0",
+    "path": "art/products/5abc150485082f07018e.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-lanc-me-id-le-power-eau-de-parfum-100-ml": {
+    "name": "Idôle Power Eau de Parfum · 100 ml",
+    "brand": "Lancôme",
+    "source": "915e5ba521938d397b51bab317463f70eb1de0d7985b18c037e4f9c3fadaf5bc",
+    "panel": 1,
+    "digest": "b0932ecd48a7f1e000ee20a347c3707056be4d6716d708a6114ef8d7a0df3e81",
+    "path": "art/products/b0932ecd48a7f1e000ee.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-dolce-gabbana-devotion-intense-eau-de-parfum-100-ml": {
+    "name": "Devotion Intense Eau de Parfum · 100 ml",
+    "brand": "Dolce & Gabbana",
+    "source": "915e5ba521938d397b51bab317463f70eb1de0d7985b18c037e4f9c3fadaf5bc",
+    "panel": 2,
+    "digest": "832f83023ef483a9db6bbedd28943bc84236f4ba7854ef36a651e193a8772eb1",
+    "path": "art/products/832f83023ef483a9db6b.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-chlo-nomade-nuit-d-gypt-eau-de-parfum-30-ml": {
+    "name": "Nomade Nuit d'Égypt Eau de Parfum · 30 ml",
+    "brand": "Chloé",
+    "source": "915e5ba521938d397b51bab317463f70eb1de0d7985b18c037e4f9c3fadaf5bc",
+    "panel": 3,
+    "digest": "b1d2576b8d0dc0230193c41c9839e99482ca4d2e7839c78dc8e1a69e36cb720b",
+    "path": "art/products/b1d2576b8d0dc0230193.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-valentino-born-in-roma-uomo-green-stravaganza-eau-de-toilette-100-ml": {
+    "name": "Born in Roma Uomo Green Stravaganza Eau de Toilette · 100 ml",
+    "brand": "Valentino",
+    "source": "8365df280e6a20ed563b86621be8017a7cfd5e3244eb50ce6f01b336c3f18c3f",
+    "panel": 1,
+    "digest": "edc2f883af8d7c504c320bd5c4c6112b0c3cb09130d7030fdbeb50305119e452",
+    "path": "art/products/edc2f883af8d7c504c32.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-valentino-born-in-roma-uomo-yellow-dream-eau-de-toilette-100-ml": {
+    "name": "Born in Roma Uomo Yellow Dream Eau de Toilette · 100 ml",
+    "brand": "Valentino",
+    "source": "8365df280e6a20ed563b86621be8017a7cfd5e3244eb50ce6f01b336c3f18c3f",
+    "panel": 2,
+    "digest": "0a21224d32a761f19c21fe54837999794aa6d485898ebb267ca69d0967aefe83",
+    "path": "art/products/0a21224d32a761f19c21.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-dolce-gabbana-light-blue-capri-in-love-eau-de-parfum-50-ml": {
+    "name": "Light Blue Capri in Love Eau de Parfum · 50 ml",
+    "brand": "Dolce & Gabbana",
+    "source": "8365df280e6a20ed563b86621be8017a7cfd5e3244eb50ce6f01b336c3f18c3f",
+    "panel": 3,
+    "digest": "264ecf4f97bb8c3066ec3bbf942cf1ae7c7ba1d3a0c0a6900df9b71a7b9a1cd6",
+    "path": "art/products/264ecf4f97bb8c3066ec.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-mugler-alien-extraintense-refillable-eau-de-parfum-30-ml": {
+    "name": "Alien Extraintense Refillable Eau de Parfum · 30 ml",
+    "brand": "Mugler",
+    "source": "26d7e11fd6dd968e7425d0a4ffc4948bd6798af017cda9681e0e10638dc24be4",
+    "panel": 0,
+    "digest": "9e54c9f9fd6ad0498846fd135d21e4761b5455e20efa16837c814939945a25d2",
+    "path": "art/products/9e54c9f9fd6ad0498846.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-versace-eros-najim-parfum-100-ml": {
+    "name": "Eros Najim Parfum · 100 ml",
+    "brand": "Versace",
+    "source": "26d7e11fd6dd968e7425d0a4ffc4948bd6798af017cda9681e0e10638dc24be4",
+    "panel": 1,
+    "digest": "6dec50f799fe1e0b14c92ab8f432c5be9e4265ed332fc1e7905be14b02fa2ce3",
+    "path": "art/products/6dec50f799fe1e0b14c9.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-jean-paul-gaultier-scandal-absolu-parfum-50-ml": {
+    "name": "Scandal Absolu Parfum · 50 ml",
+    "brand": "Jean Paul Gaultier",
+    "source": "26d7e11fd6dd968e7425d0a4ffc4948bd6798af017cda9681e0e10638dc24be4",
+    "panel": 2,
+    "digest": "edf017314bd7dbdcc017838cfe822cc2b9877102a1d3646e11c027f6537b3aab",
+    "path": "art/products/edf017314bd7dbdcc017.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-dolce-gabbana-light-blue-pour-homme-capri-in-love-eau-de-parfum-100-ml": {
+    "name": "Light Blue Pour Homme Capri in Love Eau de Parfum · 100 ml",
+    "brand": "Dolce & Gabbana",
+    "source": "26d7e11fd6dd968e7425d0a4ffc4948bd6798af017cda9681e0e10638dc24be4",
+    "panel": 3,
+    "digest": "a10fe3479bab07ef00f08d25b8257e87c6a01c5ad23370357ddb2100e97acd1e",
+    "path": "art/products/a10fe3479bab07ef00f0.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-giorgio-armani-s-passione-red-musk-eau-de-parfum-100-ml": {
+    "name": "Sì Passione Red Musk Eau de Parfum · 100 ml",
+    "brand": "Giorgio Armani",
+    "source": "6f62279a343ba1fbec4e12107ae7fe0cdf89ca17148b4e566bad8f4c13cc69e0",
+    "panel": 0,
+    "digest": "a43e53bb1e00e3d8cfc2a8c682b0d0d87feeda668a2fb8bc42dcfc227be62996",
+    "path": "art/products/a43e53bb1e00e3d8cfc2.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-chlo-nomade-jasmin-naturel-eau-de-parfum-75-ml": {
+    "name": "Nomade Jasmin Naturel Eau de Parfum · 75 ml",
+    "brand": "Chloé",
+    "source": "6f62279a343ba1fbec4e12107ae7fe0cdf89ca17148b4e566bad8f4c13cc69e0",
+    "panel": 1,
+    "digest": "9730fb4a621ceb61bd8b69887565791d9dc535b9d66fa36ed93c45d8ca662439",
+    "path": "art/products/9730fb4a621ceb61bd8b.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-jean-paul-gaultier-scandal-pour-homme-intense-eau-de-parfum-50-ml": {
+    "name": "Scandal Pour Homme Intense Eau de Parfum · 50 ml",
+    "brand": "Jean Paul Gaultier",
+    "source": "6f62279a343ba1fbec4e12107ae7fe0cdf89ca17148b4e566bad8f4c13cc69e0",
+    "panel": 2,
+    "digest": "78c51e63eee29e3ac559d587304478a19034099cb8f8a09e98e4c57a4e85f545",
+    "path": "art/products/78c51e63eee29e3ac559.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-calvin-klein-ck-one-essence-eau-de-parfum-50-ml": {
+    "name": "ck one Essence Eau de Parfum · 50 ml",
+    "brand": "Calvin Klein",
+    "source": "6f62279a343ba1fbec4e12107ae7fe0cdf89ca17148b4e566bad8f4c13cc69e0",
+    "panel": 3,
+    "digest": "3cbe9c8547694afe4f3ab0929c8321eca298b001bb80e6a636ea741606c8b1ba",
+    "path": "art/products/3cbe9c8547694afe4f3a.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-calvin-klein-euphoria-magnetic-elixir-eau-de-parfum-30-ml": {
+    "name": "Euphoria Magnetic Elixir Eau de Parfum · 30 ml",
+    "brand": "Calvin Klein",
+    "source": "5f59bea90d23eb720823c0add43590600641bb195a25bcf06af46b6aaa83a735",
+    "panel": 0,
+    "digest": "933c040b8bea32c99876eb4152a426a69d5301854d68e4455e52026a23e279f6",
+    "path": "art/products/933c040b8bea32c99876.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-calvin-klein-ck-everyone-eau-de-parfum-100-ml": {
+    "name": "ck Everyone Eau de Parfum · 100 ml",
+    "brand": "Calvin Klein",
+    "source": "5f59bea90d23eb720823c0add43590600641bb195a25bcf06af46b6aaa83a735",
+    "panel": 1,
+    "digest": "ad95ecfbc8fd056d09f0a30d04f5784e43f49c8c5676b4166f0c290e168155ec",
+    "path": "art/products/ad95ecfbc8fd056d09f0.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-chlo-nomade-lumi-re-d-egypte-eau-de-parfum-30-ml": {
+    "name": "Nomade Lumière d'Egypte Eau de Parfum · 30 ml",
+    "brand": "Chloé",
+    "source": "5f59bea90d23eb720823c0add43590600641bb195a25bcf06af46b6aaa83a735",
+    "panel": 2,
+    "digest": "5a0f40fbee4f47e0df11f269bdabbaecc419aceaa2f0cc48ac7f5bc5b0163b75",
+    "path": "art/products/5a0f40fbee4f47e0df11.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-calvin-klein-euphoria-solar-elixir-eau-de-parfum-50-ml": {
+    "name": "Euphoria Solar Elixir Eau de Parfum · 50 ml",
+    "brand": "Calvin Klein",
+    "source": "5f59bea90d23eb720823c0add43590600641bb195a25bcf06af46b6aaa83a735",
+    "panel": 3,
+    "digest": "548a30ea0b88e0695a9ca93156d10465e8255dfefc53c73f5eb2d13eb6d2b0ce",
+    "path": "art/products/548a30ea0b88e0695a9c.webp",
+    "review": "original-editorial-only"
   }
 }
