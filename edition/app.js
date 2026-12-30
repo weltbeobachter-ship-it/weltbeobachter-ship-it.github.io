@@ -51,9 +51,10 @@ function card(a){return link('article/'+a.id,picture(a.art)+'<small>'+esc(catego
 function cover(i){return '<section class="cover">'+picture(i.art,true)+'<div><small>BEQVA &nbsp; / &nbsp; '+t[9]+' '+esc(i.id)+'</small><h1>'+esc(i.title)+'</h1>'+link('book/'+i.id,t[7]+' <b>↗</b>','pill')+link('issue/'+i.id,t[13],'quiet')+'</div></section>'}
 function tiles(list){return '<div class="tiles">'+(list.map(card).join('')||'<p>'+t[39]+'</p>')+'</div>'}
 const blueIds=["beqva-yves-saint-laurent-libre-eau-de-parfum-50-ml","beqva-giorgio-armani-my-way-eau-de-parfum-50-ml","beqva-valentino-born-in-roma-donna-eau-de-parfum-50-ml"]
-const portrait=p=>blueIds.includes(p.id)?'<span aria-hidden="true" class="still azure a'+blueIds.indexOf(p.id)+'"></span>':portraits.includes(p.id)?'<span aria-hidden="true" class="still shot'+portraits.indexOf(p.id)+'"></span>':p.image?'':printArt(p,esc)
+const portraitPath=p=>ARTWORK[p.id]
+const portrait=p=>portraitPath(p)?'<img class="campaign" width="615" height="615" loading="lazy" decoding="async" alt="'+esc(p.brand+' · '+p.name)+'" src="/'+portraitPath(p)+'">':blueIds.includes(p.id)?'<span aria-hidden="true" class="still azure a'+blueIds.indexOf(p.id)+'"></span>':portraits.includes(p.id)?'<span aria-hidden="true" class="still shot'+portraits.indexOf(p.id)+'"></span>':p.image?'':printArt(p,esc)
 const credit=['Redaktionelle Illustration','Editorial illustration','رسم تحريري','Editoryal illüstrasyon','Ilustracja redakcyjna','Редакционная иллюстрация'][L]+' · BEQVA'
-function product(p){return link('product/'+route(p.id),portrait(p)+(p.image?'<img loading="lazy" alt="" src="/'+p.image+'">':'')+'<small dir="auto">'+esc(p.brand)+'</small><bdi>'+esc(p.name)+'</bdi> <span>↗</span>','prod')}
+function product(p){return link('product/'+route(p.id),portrait(p)+(p.image&&!portraitPath(p)?'<img loading="lazy" alt="" src="/'+p.image+'">':'')+'<small dir="auto">'+esc(p.brand)+'</small><bdi>'+esc(p.name)+'</bdi> <span>↗</span>','prod')}
 const picks=a=>'<div class="products">'+(a.products||[]).map(get).filter(Boolean).map(product).join('')+'</div>'
 const inIssue=i=>articles.filter(a=>a.issue===i.id)
 const reading=a=>'<article><small>'+esc(category(a))+'</small><h1>'+esc(a.title)+'</h1><p>'+esc(a.body)+'</p></article>'
@@ -80,7 +81,7 @@ const groups=['fragrances','beauty-skincare','makeup','k-beauty','personal-care'
 function browse(){
  let amount=24,q=$('#q').value.trim().toLowerCase(),f=$('#filter').value
  const matches=v=>norm(q).split(/\s+/).every(w=>norm(v).includes(w))
- const rows=products.filter(p=>beauty(p)&&(!$('#brand')?.value||p.brand===$('#brand').value)&&(!$('#format')?.value||specs(p).includes($('#format').value))&&(!f||kind!=='products'||p.category===f)&&matches([p.brand,p.name,p.alias,catName(p)].join(' ')))
+ const rows=products.filter(p=>beauty(p)&&(!$('#brand')?.value||p.brand===$('#brand').value)&&(!$('#format')?.value||specs(p).includes($('#format').value))&&(!f||kind!=='products'||p.category===f)&&matches([p.brand,p.name,p.alias,catName(p)].join(' '))).sort((a,b)=>Number(!!portraitPath(b))-Number(!!portraitPath(a)))
  const filtered=articles.filter(a=>(!f||category(a)===f||f===cats[8]&&a.products?.length||f===cats[10]&&[2,3,4,5].includes(a.cat))&&matches([a.title,a.body,category(a)].join(' ')))
  $('#result').innerHTML=(kind==='products'?'':tiles(filtered))+(kind==='products'||q&&!f?'<div id="pairs"></div><div id="list" class="products"></div><div id="more"></div>':'')
  function fill(){if(!$('#list'))return

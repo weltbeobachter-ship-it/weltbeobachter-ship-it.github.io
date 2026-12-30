@@ -23,7 +23,15 @@ cpSync('site','dist',{recursive:true})
 const write=(p,v)=>writeFileSync('dist/'+p,v)
 write('.magazin','magazin')
 write('feed.json',JSON.stringify({schema:1,mode:'preview',linksEnabled:false,products}))
-await build({entryPoints:['app.js'],bundle:true,format:'esm',minify:true,target:'es2022',outfile:'dist/app.js',define:{PUBLIC_READER:JSON.stringify(reader),CONFIG:JSON.stringify(reader?{}:{url:config.url,publishableKey:config.publishableKey})}})
+const artwork={},seenArt=new Set()
+for(const [id,row] of Object.entries(JSON.parse(read('campaigns.json')))){
+ const p=byId.get(id)
+ assert(p&&p.title===row.name&&p.brand===row.brand&&row.review==='original-editorial-only')
+ assert(/^art\/products\/[0-9a-f]{20}\.webp$/.test(row.path)&&!seenArt.has(row.digest))
+ assert.equal((await import('node:crypto')).createHash('sha256').update(read('site/'+row.path)).digest('hex'),row.digest)
+ seenArt.add(row.digest);artwork[id]=row.path
+}
+await build({entryPoints:['app.js'],bundle:true,format:'esm',minify:true,target:'es2022',outfile:'dist/app.js',define:{ARTWORK:JSON.stringify(artwork),PUBLIC_READER:JSON.stringify(reader),CONFIG:JSON.stringify(reader?{}:{url:config.url,publishableKey:config.publishableKey})}})
 const version=(await import('node:crypto')).createHash('sha256').update(read('dist/app.js')).update(read('dist/style.css')).update(read('dist/labels.json')).digest('hex').slice(0,12)
 const esc=s=>s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('"','&quot;')
 function html(l,title,body){return `<!DOCTYPE html><html lang="${l}" dir="${l==='ar'?'rtl':'ltr'}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="${esc(title)} · BEQVA MAGAZIN"><title>${esc(title)} · BEQVA MAGAZIN</title><link rel="stylesheet" href="/style.css?v=${version}"><script defer src="/feed.js"></script><script type="module" src="/app.js?v=${version}"></script></head><body><header id="top"></header><div role="status" id="network"></div><main id="main" tabindex="-1">${body}</main><footer></footer><dialog id="notice"></dialog></body></html>`}

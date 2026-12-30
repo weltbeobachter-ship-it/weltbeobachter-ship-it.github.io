@@ -1,0 +1,371 @@
+{
+  "beqva-giorgio-armani-emporio-armani-stronger-with-you-intensely-eau-de-parfum-50-ml": {
+    "name": "Emporio Armani Stronger with You Intensely Eau de Parfum · 50 ml",
+    "brand": "Giorgio Armani",
+    "source": "4a1da87100d16d1957ea09a0190dfbf70bc28c5fec80115657fda1aeb32de927",
+    "panel": 1,
+    "digest": "41a2a9ec630634bfb29c2c37a7bffdc74c9dcd245b1cffed84d96ff5e9268154",
+    "path": "art/products/41a2a9ec630634bfb29c.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-prada-paradoxe-eau-de-parfum-50-ml": {
+    "name": "Paradoxe Eau de Parfum · 50 ml",
+    "brand": "Prada",
+    "source": "4a1da87100d16d1957ea09a0190dfbf70bc28c5fec80115657fda1aeb32de927",
+    "panel": 2,
+    "digest": "a2793f26c6da576d5f6f3f0b997a452dd3303e3a0b9d0cd0c4fdb33e6d0c241a",
+    "path": "art/products/a2793f26c6da576d5f6f.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-burberry-goddess-edp-50-ml-refillable": {
+    "name": "Goddess Eau de Parfum · 50 ml",
+    "brand": "Burberry",
+    "source": "4a1da87100d16d1957ea09a0190dfbf70bc28c5fec80115657fda1aeb32de927",
+    "panel": 3,
+    "digest": "aea5fecb3ba4583f14d571992887e2b01dffe773604d010fbf7b6b0bfe4c1a11",
+    "path": "art/products/aea5fecb3ba4583f14d5.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-jean-paul-gaultier-le-male-elixir-parfum-75-ml": {
+    "name": "Le Male Elixir Parfum · 75 ml",
+    "brand": "Jean Paul Gaultier",
+    "source": "8348bcc0bb9d457ab76e27ee2aaa63e9c1c6e195cb8e6c83e6bc19dd089dee1a",
+    "panel": 0,
+    "digest": "544cfaf1501438503232585b37077c91c9ec538be7f87f6b866a3daae5bef839",
+    "path": "art/products/544cfaf1501438503232.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-jean-paul-gaultier-le-male-le-parfum-eau-de-parfum-75-ml": {
+    "name": "Le Male Le Parfum Eau de Parfum · 75 ml",
+    "brand": "Jean Paul Gaultier",
+    "source": "8348bcc0bb9d457ab76e27ee2aaa63e9c1c6e195cb8e6c83e6bc19dd089dee1a",
+    "panel": 1,
+    "digest": "d6182029c0a766d060fbe288e6dc5cbee2e44ba106a973c716c49330166a8c72",
+    "path": "art/products/d6182029c0a766d060fb.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-rabanne-lady-million-eau-de-parfum-50-ml": {
+    "name": "Lady Million Eau de Parfum · 50 ml",
+    "brand": "Rabanne",
+    "source": "8348bcc0bb9d457ab76e27ee2aaa63e9c1c6e195cb8e6c83e6bc19dd089dee1a",
+    "panel": 2,
+    "digest": "6fa73f5222027a49f00c18e72cb62de43588e71e54e41af048187e48f3e4c932",
+    "path": "art/products/6fa73f5222027a49f00c.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-rabanne-invictus-eau-de-toilette-50-ml": {
+    "name": "Invictus Eau de Toilette · 50 ml",
+    "brand": "Rabanne",
+    "source": "8348bcc0bb9d457ab76e27ee2aaa63e9c1c6e195cb8e6c83e6bc19dd089dee1a",
+    "panel": 3,
+    "digest": "a25f1bed19e7f5c09affae52dca09e5ebeb36ec3aa83d3395806afd9cdc7657f",
+    "path": "art/products/a25f1bed19e7f5c09aff.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-narciso-rodriguez-for-her-pure-musc-eau-de-parfum-30-ml": {
+    "name": "for her Pure Musc Eau de Parfum · 30 ml",
+    "brand": "Narciso Rodriguez",
+    "source": "b0ff340b2e59b0052eeaacbece2d5c82d576987c759687161fbd4a105cd7ac5d",
+    "panel": 0,
+    "digest": "3bbd70e5dd3c969598c186994cf2c251315f923c4b0f93d9ab038a2276f1c388",
+    "path": "art/products/3bbd70e5dd3c969598c1.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-chlo-chlo-eau-de-parfum-50-ml": {
+    "name": "Chloé Eau de Parfum · 50 ml",
+    "brand": "Chloé",
+    "source": "b0ff340b2e59b0052eeaacbece2d5c82d576987c759687161fbd4a105cd7ac5d",
+    "panel": 1,
+    "digest": "638432293aab4fc241cf5f8f29940bff7ac38737cfd32e0db1b545708b4a3f8e",
+    "path": "art/products/638432293aab4fc241cf.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-zadig-voltaire-this-is-her-eau-de-parfum-50-ml": {
+    "name": "This is Her! Eau de Parfum · 50 ml",
+    "brand": "Zadig&Voltaire",
+    "source": "b0ff340b2e59b0052eeaacbece2d5c82d576987c759687161fbd4a105cd7ac5d",
+    "panel": 2,
+    "digest": "bc5cbdfdd731c78acd7cb08e66ad7154553e7ef159ee652c14e32df042b6c3c7",
+    "path": "art/products/bc5cbdfdd731c78acd7c.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-gucci-flora-by-gucci-gorgeous-gardenia-eau-de-parfum-50-ml": {
+    "name": "Flora by Gucci Gorgeous Gardenia Eau de Parfum · 50 ml",
+    "brand": "Gucci",
+    "source": "b0ff340b2e59b0052eeaacbece2d5c82d576987c759687161fbd4a105cd7ac5d",
+    "panel": 3,
+    "digest": "062a438d5f9b5e767f4d9d73cbba338b8d6c27868fd3353a344fe306a43a2854",
+    "path": "art/products/062a438d5f9b5e767f4d.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-prada-luna-rossa-carbon-eau-de-toilette-50-ml": {
+    "name": "Luna Rossa Carbon Eau de Toilette · 50 ml",
+    "brand": "Prada",
+    "source": "68f27644470a8574ead02431fdeb2bc33e3b16840323acbc506b798320034b29",
+    "panel": 0,
+    "digest": "63b6a674aae00cf71383c9fc9e6250726831bdeb83ee4bae8eb7770168843360",
+    "path": "art/products/63b6a674aae00cf71383.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-yves-saint-laurent-myslf-eau-de-parfum-100-ml": {
+    "name": "MYSLF Eau de Parfum · 100 ml",
+    "brand": "Yves Saint Laurent",
+    "source": "68f27644470a8574ead02431fdeb2bc33e3b16840323acbc506b798320034b29",
+    "panel": 1,
+    "digest": "2ac0401e8608e09fa741585e901e3c95fc337145d3af3ffaa5d956677a9a1017",
+    "path": "art/products/2ac0401e8608e09fa741.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-lanc-me-id-le-eau-de-parfum-25-ml": {
+    "name": "Idôle Eau de Parfum · 25 ml",
+    "brand": "Lancôme",
+    "source": "68f27644470a8574ead02431fdeb2bc33e3b16840323acbc506b798320034b29",
+    "panel": 2,
+    "digest": "7f15e522e9d955659762677f4a29b503d050e66c69d2a1070d4a569bec96d3dd",
+    "path": "art/products/7f15e522e9d955659762.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-dolce-gabbana-devotion-eau-de-parfum-50-ml": {
+    "name": "Devotion Eau de Parfum · 50 ml",
+    "brand": "Dolce & Gabbana",
+    "source": "68f27644470a8574ead02431fdeb2bc33e3b16840323acbc506b798320034b29",
+    "panel": 3,
+    "digest": "3a40e25f73fac01c561f6f52f13d259de28efcdb0d2534db16ae658dfbc21be1",
+    "path": "art/products/3a40e25f73fac01c561f.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-giorgio-armani-acqua-di-gioia-eau-de-parfum-50-ml": {
+    "name": "Acqua di Gioia Eau de Parfum · 50 ml",
+    "brand": "Giorgio Armani",
+    "source": "2b5e0877bf1ffe49083b8e7537a4d2bc1db3e7d7d7c8220cb8196d8df6493490",
+    "panel": 0,
+    "digest": "b3c7ef389b4ccf044e5af40fc78d6bf878c96d6a32e73c8da7eceb98427643f2",
+    "path": "art/products/b3c7ef389b4ccf044e5a.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-narciso-rodriguez-for-her-eau-de-parfum-30-ml": {
+    "name": "for her Eau de Parfum · 30 ml",
+    "brand": "Narciso Rodriguez",
+    "source": "2b5e0877bf1ffe49083b8e7537a4d2bc1db3e7d7d7c8220cb8196d8df6493490",
+    "panel": 1,
+    "digest": "9987136950c1088366c383947ca095d8234a7a044f28df8801eac242616a51f6",
+    "path": "art/products/9987136950c1088366c3.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-chlo-nomade-eau-de-parfum-75-ml": {
+    "name": "Nomade Eau de Parfum · 75 ml",
+    "brand": "Chloé",
+    "source": "2b5e0877bf1ffe49083b8e7537a4d2bc1db3e7d7d7c8220cb8196d8df6493490",
+    "panel": 2,
+    "digest": "554d6ff260327a00a2ead5f1b1ff17a2fb2f502f57644a8f43461c3187ed6b43",
+    "path": "art/products/554d6ff260327a00a2ea.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-yves-saint-laurent-black-opium-eau-de-parfum-50-ml": {
+    "name": "Black Opium Eau de Parfum · 50 ml",
+    "brand": "Yves Saint Laurent",
+    "source": "2b5e0877bf1ffe49083b8e7537a4d2bc1db3e7d7d7c8220cb8196d8df6493490",
+    "panel": 3,
+    "digest": "6cfd772413ba446a1aa35da7b0fe9fd72be99686c1720e90ffb109a9e2da7097",
+    "path": "art/products/6cfd772413ba446a1aa3.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-mugler-angel-refillable-eau-de-parfum-25-ml": {
+    "name": "Angel Refillable Eau de Parfum · 25 ml",
+    "brand": "Mugler",
+    "source": "49270ef0ea48c1f9ec887ef4e755bf3a309bd24144c3da51e4970335a90937e0",
+    "panel": 0,
+    "digest": "9829b7f76d58547d43e7fa7b1d4e5ce8660ad920d40582de82ee0ad8d3b7e557",
+    "path": "art/products/9829b7f76d58547d43e7.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-mugler-angel-nova-eau-de-parfum-100-ml": {
+    "name": "Angel Nova Eau de Parfum · 100 ml",
+    "brand": "Mugler",
+    "source": "49270ef0ea48c1f9ec887ef4e755bf3a309bd24144c3da51e4970335a90937e0",
+    "panel": 1,
+    "digest": "2f0ac56e6131a961b09d06e6dbd5d2090a96ba94ef85e01c59c8b9835e810eac",
+    "path": "art/products/2f0ac56e6131a961b09d.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-prada-luna-rossa-black-eau-de-parfum-100-ml": {
+    "name": "Luna Rossa Black Eau de Parfum · 100 ml",
+    "brand": "Prada",
+    "source": "49270ef0ea48c1f9ec887ef4e755bf3a309bd24144c3da51e4970335a90937e0",
+    "panel": 2,
+    "digest": "52f9ff1d495bc7a7d0a066cc7d4ab782e82c90b47b9a830f8c6dc648cf3e5b99",
+    "path": "art/products/52f9ff1d495bc7a7d0a0.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-carolina-herrera-good-girl-blush-eau-de-parfum-50-ml": {
+    "name": "Good Girl Blush Eau de Parfum · 50 ml",
+    "brand": "Carolina Herrera",
+    "source": "49270ef0ea48c1f9ec887ef4e755bf3a309bd24144c3da51e4970335a90937e0",
+    "panel": 3,
+    "digest": "a7c8bc5ba69c8bb7b9cd494dc2a9e8b08ba754b7953bb982e7136aeffae9a637",
+    "path": "art/products/a7c8bc5ba69c8bb7b9cd.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-yves-saint-laurent-mon-paris-eau-de-parfum-90-ml": {
+    "name": "Mon Paris Eau de Parfum · 90 ml",
+    "brand": "Yves Saint Laurent",
+    "source": "e7c1b0e0389c770ee8c09c574d7d29fbabf75a40743ee844d68a33c1062ac8ba",
+    "panel": 0,
+    "digest": "72b0bc1a99cc71ecc0419d65a0b3f3801374bf789636d1a77ce2b2499075ef70",
+    "path": "art/products/72b0bc1a99cc71ecc041.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-mugler-alien-goddess-refillable-eau-de-parfum-30-ml": {
+    "name": "Alien Goddess Refillable Eau de Parfum · 30 ml",
+    "brand": "Mugler",
+    "source": "e7c1b0e0389c770ee8c09c574d7d29fbabf75a40743ee844d68a33c1062ac8ba",
+    "panel": 1,
+    "digest": "600eda0781866c532534b5ddecdd7a3c48f774e83b6ab78250701d3093413256",
+    "path": "art/products/600eda0781866c532534.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-gucci-bloom-eau-de-parfum-30-ml": {
+    "name": "Bloom Eau de Parfum · 30 ml",
+    "brand": "Gucci",
+    "source": "e7c1b0e0389c770ee8c09c574d7d29fbabf75a40743ee844d68a33c1062ac8ba",
+    "panel": 2,
+    "digest": "746be2a249101c0a29306f59b20c135067f5996245e3be06ea5687e57c1d0acd",
+    "path": "art/products/746be2a249101c0a2930.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-giorgio-armani-code-refillable-eau-de-parfum-75-ml": {
+    "name": "Code Refillable Eau de Parfum · 75 ml",
+    "brand": "Giorgio Armani",
+    "source": "e7c1b0e0389c770ee8c09c574d7d29fbabf75a40743ee844d68a33c1062ac8ba",
+    "panel": 3,
+    "digest": "48f0b2258c1814c63f1182ebaaa7e4a35842ccacd73cf928c72c53cce242d4fd",
+    "path": "art/products/48f0b2258c1814c63f11.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-hugo-boss-boss-bottled-elixir-parfum-50-ml": {
+    "name": "Boss Bottled Elixir Parfum · 50 ml",
+    "brand": "Hugo Boss",
+    "source": "ee8637a2adfcc50545bd613b977b09f4f3c4454ff8fa26fce5b1ecac5e0eceec",
+    "panel": 0,
+    "digest": "58e9f475d989d9d4327af4101de1bfa306acab38c83597cc34759c9df1ec644a",
+    "path": "art/products/58e9f475d989d9d4327a.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-giorgio-armani-acqua-di-gi-homme-parfum-refillable-parfum-30-ml": {
+    "name": "Acqua di Giò Homme Parfum Refillable Parfum · 30 ml",
+    "brand": "Giorgio Armani",
+    "source": "ee8637a2adfcc50545bd613b977b09f4f3c4454ff8fa26fce5b1ecac5e0eceec",
+    "panel": 1,
+    "digest": "bdb6bd176cef2bcc81ae23887b35eeec750bcc2762ccf55af1ded1929ced4aad",
+    "path": "art/products/bdb6bd176cef2bcc81ae.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-givenchy-l-interdit-rouge-eau-de-parfum-50-ml": {
+    "name": "L'Interdit Rouge Eau de Parfum · 50 ml",
+    "brand": "Givenchy",
+    "source": "ee8637a2adfcc50545bd613b977b09f4f3c4454ff8fa26fce5b1ecac5e0eceec",
+    "panel": 2,
+    "digest": "2c57036b1f6d0510b8faff9b4bfe2866cb21939e5d8e8a88a1ebc3b4ab6a097a",
+    "path": "art/products/2c57036b1f6d0510b8fa.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-givenchy-gentleman-givenchy-reserve-priv-e-eau-de-parfum-100-ml": {
+    "name": "Gentleman Givenchy Reserve Privée Eau de Parfum · 100 ml",
+    "brand": "Givenchy",
+    "source": "ee8637a2adfcc50545bd613b977b09f4f3c4454ff8fa26fce5b1ecac5e0eceec",
+    "panel": 3,
+    "digest": "609eead5a7c31653131833070371b9d670db79af97ef6a577fd5aee0ff954f9e",
+    "path": "art/products/609eead5a7c316531318.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-maybelline-fit-me-matt-poreless-kompaktpuder-9-g-nr-115-ivory": {
+    "name": "Fit Me Matt+Poreless Kompaktpuder · 9 g · Nr. 115 - Ivory",
+    "brand": "Maybelline",
+    "source": "2b532503dc8a015498a1af0c87f4ea3e98505bcb49a7947b5766d0c057ee7b5f",
+    "panel": 1,
+    "digest": "db2d955e2e3ce9273ca8555f2d857ab3c2c6a8f550f8d230f9d5dcfd27035f24",
+    "path": "art/products/db2d955e2e3ce9273ca8.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-maybelline-superstay-matte-ink-20-pioneer-5-ml": {
+    "name": "Super Stay Matte Ink Liquid Lipstick · 5 ml · Nr. 20 - Pioneer",
+    "brand": "Maybelline",
+    "source": "2b532503dc8a015498a1af0c87f4ea3e98505bcb49a7947b5766d0c057ee7b5f",
+    "panel": 2,
+    "digest": "e5855ba5c0f3c1e79336425966dc8621683ae30e4c06e504ed0df6bdd8c07209",
+    "path": "art/products/e5855ba5c0f3c1e79336.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-lanc-me-hypn-se-volume-01-noir-hypnotic-6-2-ml": {
+    "name": "Hypnôse Mascara · 6.2 ml · Nr. 01 - Black",
+    "brand": "Lancôme",
+    "source": "2b532503dc8a015498a1af0c87f4ea3e98505bcb49a7947b5766d0c057ee7b5f",
+    "panel": 3,
+    "digest": "6f48ebf204d4c4e2ab911637de8cc9dc60d2735713b33cc6775b4ff0badac7af",
+    "path": "art/products/6f48ebf204d4c4e2ab91.webp",
+    "review": "original-editorial-only"
+  },
+  "laptop-sleeve": {
+    "name": "Advanced Snail 96 Mucin Power Essence Gesichtsserum · 100 ml",
+    "brand": "COSRX",
+    "source": "07ea78c9cc21c4a419eaa482af94a6e7fc63180ada5836849fc5d796be8ba61d",
+    "panel": 0,
+    "digest": "4b34922f8f55a53f498e417a438a0ca5710e6959fcda58818ef1bf9ee7e2e3f9",
+    "path": "art/products/4b34922f8f55a53f498e.webp",
+    "review": "original-editorial-only"
+  },
+  "compact-table-lamp": {
+    "name": "Niacinamide 10 + TXA 4 Serum Gesichtsserum · 30 ml",
+    "brand": "Anua",
+    "source": "07ea78c9cc21c4a419eaa482af94a6e7fc63180ada5836849fc5d796be8ba61d",
+    "panel": 3,
+    "digest": "2261ef3a04f01f1c4293e36aeda4dc3e2b91ba5f5cec1febe8aab03ccfcd017e",
+    "path": "art/products/2261ef3a04f01f1c4293.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-lanc-me-lash-id-le-mascara-8-ml-nr-02-brown": {
+    "name": "Lash Idôle Mascara · 8 ml · Nr. 02 - Brown",
+    "brand": "Lancôme",
+    "source": "bfc63206e2bcbba4a768122088a5fadbbf9a3f8f61c9cd72e38a462a78b9d694",
+    "panel": 0,
+    "digest": "fb1a8c69417a17e3b1095fd9e0dcede85111c8155cdadd6b82f2cfe0730a1e74",
+    "path": "art/products/fb1a8c69417a17e3b109.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-maybelline-lifter-gloss-05-petal-5-4-ml": {
+    "name": "Lifter Gloss Lipgloss · 5.4 ml · Nr. 005 - Petal",
+    "brand": "Maybelline",
+    "source": "bfc63206e2bcbba4a768122088a5fadbbf9a3f8f61c9cd72e38a462a78b9d694",
+    "panel": 1,
+    "digest": "6ab7ce18a49f07b13cbb229c867b94cf933f9d1271022b6a1cea1d52cb3f7912",
+    "path": "art/products/6ab7ce18a49f07b13cbb.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-maybelline-instant-anti-age-eraser-06-neutralizer-6-8-ml": {
+    "name": "Instant Anti-Age Löscher Concealer · 6.8 ml · Nr. 6 - Neutralizer",
+    "brand": "Maybelline",
+    "source": "60a06086b559bd7ab6abf6c04e6331428c34d29a9fd3c0af004595aea6496866",
+    "panel": 0,
+    "digest": "7728215c71e448d1850c31c00d59ec0740a6f2931dfb92a4954dca47db2ced04",
+    "path": "art/products/7728215c71e448d1850c.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-maybelline-lash-sensational-sky-high-very-black-7-2-ml": {
+    "name": "Lash Sensational Sky High Mascara · 7.2 ml · Nr. 1 - Very Black",
+    "brand": "Maybelline",
+    "source": "60a06086b559bd7ab6abf6c04e6331428c34d29a9fd3c0af004595aea6496866",
+    "panel": 1,
+    "digest": "45648f03f6a57d7176fa64f1dc33bf00046ef79d376d7ca326580b99de98d331",
+    "path": "art/products/45648f03f6a57d7176fa.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-boj-relief-sun": {
+    "name": "Relief Sun Rice + Probiotics Sonnencreme · 50 ml",
+    "brand": "Beauty of Joseon",
+    "source": "60a06086b559bd7ab6abf6c04e6331428c34d29a9fd3c0af004595aea6496866",
+    "panel": 3,
+    "digest": "27812e3a7793c219394b83e4700ae0243c690d7173941a20be2ebcc08c06ceab",
+    "path": "art/products/27812e3a7793c219394b.webp",
+    "review": "original-editorial-only"
+  }
+}
