@@ -55,6 +55,6 @@ export function generate(products,byId,store,html,reader){
  write('dist/sitemap.xml','<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+pages.map(x=>'<url><loc>'+x+'</loc></url>').join('')+'</urlset>')
  console.log('Sitemap',pages.length)
  const headers=read('site/_headers','utf8').replace(/^\uFEFF/,'')
- if(reader)write('dist/_headers',headers.replace(configUrl(),'').replace(/  X-Robots-Tag: noindex, nofollow\r?\n/,'')+'\n'+langs.flatMap(l=>['admin','account','favourites','book/*'].map(k=>'/'+l+'/'+k+'\n  X-Robots-Tag: noindex')).join('\n')+'\n')
+ if(reader)write('dist/_headers',headers.replace(configUrl(),'').replace(/  X-Robots-Tag: noindex, nofollow\r?\n/,'')+'\n'+langs.flatMap(l=>['admin','account','favourites','book/*','labels','labels/'].map(k=>'/'+l+'/'+k+'\n  X-Robots-Tag: noindex')).join('\n')+'\n')
 }
 function configUrl(){return /https:\/\/[a-z]+\.supabase\.co/}

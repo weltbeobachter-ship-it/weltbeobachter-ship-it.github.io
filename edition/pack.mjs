@@ -4,7 +4,7 @@ import {langs} from './content.mjs'
 import {aliases,notes} from './directory.mjs'
 import assert from 'node:assert/strict'
 const admin=process.argv.includes('--studio')
-const files=['index.html','app.js','feed.js','style.css','feed.json','_headers','_redirects','robots.txt','sitemap.xml','art']
+const files=['index.html','app.js','feed.js','style.css','feed.json','labels.json','_headers','_redirects','robots.txt','sitemap.xml','art']
 const xml=read('dist/sitemap.xml','utf8')
 assert.equal(xml.includes('<loc>'),!admin)
 assert.equal(read('dist/app.js','utf8').includes('sb_publishable_'),admin)

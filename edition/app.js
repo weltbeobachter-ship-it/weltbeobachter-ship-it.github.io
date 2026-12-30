@@ -90,7 +90,9 @@ function browse(){
  fill();browse.more=()=>{amount+=24;fill()};browse.fill=fill
 }
 function catName(p){return cats[({fragrances:0,'beauty-skincare':2,makeup:3,'k-beauty':4,'personal-care':5})[p.category]]?.replace(cats[0],cats[0]+' / '+cats[1])||p.category}
-function search(){return '<h1>'+t[kind==='products'?3:1]+'</h1><div class="filters"><input type="search" id="q" aria-label="'+t[5]+'" placeholder="'+t[5]+' …"><select aria-label="'+t[1]+'" id="filter"><option value="">'+t[10]+'</option>'+(kind==='products'?groups.map(g=>'<option value="'+g+'">'+esc(catName({category:g}))+'</option>'):cats.map(c=>'<option>'+esc(c)+'</option>')).join('')+'</select></div>'+(kind==='products'?'<div class="filters narrow">'+select(w[0],'brand',[['',t[10]],...brands().map(x=>[x,x])],'').replace('<select','<select id="brand"')+select(w[3],'format',[['',t[10]],...[...new Set(products.filter(beauty).flatMap(specs))].sort().map(x=>[x,x])],'').replace('<select','<select id="format"')+'</div>':'')+'<div id="result"></div>'}
+import {labels,captions} from './labels.mjs'
+let sourceData
+function search(){return (kind==='products'?link('labels',captions[L][0]+' ↗','pill'):'')+ '<h1>'+t[kind==='products'?3:1]+'</h1><div class="filters"><input type="search" id="q" aria-label="'+t[5]+'" placeholder="'+t[5]+' …"><select aria-label="'+t[1]+'" id="filter"><option value="">'+t[10]+'</option>'+(kind==='products'?groups.map(g=>'<option value="'+g+'">'+esc(catName({category:g}))+'</option>'):cats.map(c=>'<option>'+esc(c)+'</option>')).join('')+'</select></div>'+(kind==='products'?'<div class="filters narrow">'+select(w[0],'brand',[['',t[10]],...brands().map(x=>[x,x])],'').replace('<select','<select id="brand"')+select(w[3],'format',[['',t[10]],...[...new Set(products.filter(beauty).flatMap(specs))].sort().map(x=>[x,x])],'').replace('<select','<select id="format"')+'</div>':'')+'<div id="result"></div>'}
 function track(target,kind){if(auth&&sessionStorage.getItem('analytics')==='yes')rpc('metric',{target,kind}).catch(()=>{})}
 function detail(p){
  const n=notes[p.id],similar=products.filter(x=>x.category===p.category&&x.id!==p.id).sort((a,b)=>Number(b.brand===p.brand)-Number(a.brand===p.brand)).slice(0,4)
@@ -170,6 +172,7 @@ async function render(){
  let out
  if(!PUBLIC_READER&&(kind==='account'||kind==='admin'))out=kind==='admin'&&owner?await admin():await profile()
  else if(kind==='explore'||kind==='products')out=search()
+ else if(kind==='labels')out='<section id="gtins" aria-busy="true">…</section>'
  else if(kind==='archive')out='<h1>'+t[2]+'</h1>'+issues.map(cover).join('')
  else if(kind==='issue'&&i)out=cover(i)+tiles(inIssue(i))+picks(i)
  else if(kind==='book'&&i)out=book(i)
@@ -182,6 +185,11 @@ async function render(){
  else if(kind==='product'&&p)out=beauty(p)?detail(p):'<h1>'+esc(p.brand+' · '+p.name)+'</h1>'+link('products',t[3])
  else out=kind?'<h1>'+t[16]+'</h1>'+link('',t[0]):home()
  $('#main').innerHTML=out;document.title=($('#main h1')?.textContent||'BEQVA')+' · BEQVA MAGAZIN'
+ if(kind==='labels'){
+ const el=$('#gtins')
+ try{sourceData??=await fetch('/labels.json').then(r=>r.json());if(el.isConnected){labels(el,sourceData.records,L,esc,norm);document.title=captions[L][0]+' · BEQVA MAGAZIN'}}
+ catch{el.textContent=t[48]}finally{el.removeAttribute('aria-busy')}
+ }
  if($('#q')){$('#q').oninput=browse;for(const el of document.querySelectorAll('.filters select'))el.onchange=browse;browse();if(location.search)$('#q').focus()}
  if($('#community')){track(slug,'read');community().catch(()=>{if($('#community'))$('#community').textContent=t[48]})}
  if($('#editor')){const editor=$('#editor');window.LanguageModel?.availability().then(status=>{if(status==='available'&&editor.isConnected)editor.querySelector('[data-act=brief]').insertAdjacentHTML('afterend',button('generate','AI · '+ad[5]))}).catch(()=>{});if(editing)$('#editor select[name=kind]').onchange=e=>{e.target.value=manager.docs.concat(base).find(x=>x.id===editing).kind};$('#editor select[name=art]').onchange=e=>$('#editor img').src='/art/'+e.target.value+'-editorial.webp';$('#findProduct').oninput=e=>{for(let opt of $('#editor select[multiple]').options)opt.hidden=!opt.selected&&!opt.text.toLowerCase().includes(e.target.value.toLowerCase())}}
