@@ -1,3 +1,4 @@
+import {printArt} from './print.mjs'
 import {portraits} from './directory.mjs'
 import {route,beauty,key,norm,specs,words,notes} from './directory.mjs'
 import {langs,ui,sections,art,editions,stories} from './content.mjs'
@@ -49,7 +50,7 @@ function card(a){return link('article/'+a.id,picture(a.art)+'<small>'+esc(catego
 function cover(i){return '<section class="cover">'+picture(i.art,true)+'<div><small>BEQVA &nbsp; / &nbsp; '+t[9]+' '+esc(i.id)+'</small><h1>'+esc(i.title)+'</h1>'+link('book/'+i.id,t[7]+' <b>↗</b>','pill')+link('issue/'+i.id,t[13],'quiet')+'</div></section>'}
 function tiles(list){return '<div class="tiles">'+(list.map(card).join('')||'<p>'+t[39]+'</p>')+'</div>'}
 const blueIds=["beqva-yves-saint-laurent-libre-eau-de-parfum-50-ml","beqva-giorgio-armani-my-way-eau-de-parfum-50-ml","beqva-valentino-born-in-roma-donna-eau-de-parfum-50-ml"]
-const portrait=p=>blueIds.includes(p.id)?'<span aria-hidden="true" class="still azure a'+blueIds.indexOf(p.id)+'"></span>':portraits.includes(p.id)?'<span aria-hidden="true" class="still shot'+portraits.indexOf(p.id)+'"></span>':''
+const portrait=p=>blueIds.includes(p.id)?'<span aria-hidden="true" class="still azure a'+blueIds.indexOf(p.id)+'"></span>':portraits.includes(p.id)?'<span aria-hidden="true" class="still shot'+portraits.indexOf(p.id)+'"></span>':p.image?'':printArt(p,esc)
 const credit=['Redaktionelle Illustration','Editorial illustration','رسم تحريري','Editoryal illüstrasyon','Ilustracja redakcyjna','Редакционная иллюстрация'][L]+' · BEQVA'
 function product(p){return link('product/'+route(p.id),portrait(p)+(p.image?'<img loading="lazy" alt="" src="/'+p.image+'">':'')+'<small dir="auto">'+esc(p.brand)+'</small><bdi>'+esc(p.name)+'</bdi> <span>↗</span>','prod')}
 const picks=a=>'<div class="products">'+(a.products||[]).map(get).filter(Boolean).map(product).join('')+'</div>'
