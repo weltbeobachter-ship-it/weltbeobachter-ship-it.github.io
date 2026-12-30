@@ -1483,5 +1483,203 @@
     "digest": "0d753e1b5816bd97f741cdd3323f7dac89c556fe5ce2b61b56e99fbc113fa5c6",
     "path": "art/products/0d753e1b5816bd97f741.webp",
     "review": "original-editorial-only"
+  },
+  "beqva-max-factor-facefinity-highlighter-8-g-nr-002-golden-hour": {
+    "name": "Facefinity Highlighter · 8 g · Nr. 002 - Golden Hour",
+    "brand": "Max Factor",
+    "source": "acee0db610a6fb8722d1295bd09fe10e1bf425702a0ce7810e2502fcc290c482",
+    "panel": 0,
+    "digest": "671769ec60b663c052af6ab7944f36599743c86f3fd4921826152c6fc6034c5a",
+    "path": "art/products/671769ec60b663c052af.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-max-factor-pastell-compact-blush-rouge-1-5-g-nr-05-lovely-pink": {
+    "name": "Pastell Compact Blush Rouge · 1.5 g · Nr. 05 - Lovely Pink",
+    "brand": "Max Factor",
+    "source": "acee0db610a6fb8722d1295bd09fe10e1bf425702a0ce7810e2502fcc290c482",
+    "panel": 1,
+    "digest": "b9305cf50cf33f1f13286883b98cdc80a43ef6ad364926db3b394712ab705b02",
+    "path": "art/products/b9305cf50cf33f1f1328.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-artdeco-beauty-of-nature-lidschatten-0-8-g-nr-23a-pearly-golden-dawn": {
+    "name": "Beauty of Nature Lidschatten · 0.8 g · Nr. 23A - Pearly Golden Dawn",
+    "brand": "ARTDECO",
+    "source": "acee0db610a6fb8722d1295bd09fe10e1bf425702a0ce7810e2502fcc290c482",
+    "panel": 3,
+    "digest": "9b1ed580a9b83a12becf3a8a38f2809767c4becd7dfdabcff06d1efd0050e5b1",
+    "path": "art/products/9b1ed580a9b83a12becf.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-shiseido-essential-energy-hydrating-cream-50-ml": {
+    "name": "Essential Energy Hydrating Cream · 50 ml",
+    "brand": "Shiseido",
+    "source": "32c49afbfb01e3910f9f351c264389c904b6a17407f60b828b9fd47b2bb8c2c3",
+    "panel": 0,
+    "digest": "3b6a0039f9aed22325c24392dd20efcea9171571e565beeea5b8914642218d12",
+    "path": "art/products/3b6a0039f9aed22325c2.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-shiseido-benefiance-wrinkle-smoothing-enriched-50-ml": {
+    "name": "Benefiance Wrinkle Smoothing Enriched · 50 ml",
+    "brand": "Shiseido",
+    "source": "32c49afbfb01e3910f9f351c264389c904b6a17407f60b828b9fd47b2bb8c2c3",
+    "panel": 2,
+    "digest": "f6a810c5b9fd3f61ce0a91270fb366b45ef07ef24abbceee1679b7c879eaf9bd",
+    "path": "art/products/f6a810c5b9fd3f61ce0a.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-shiseido-benefiance-overnight-wrinkle-resisting-nachtcreme-50-ml": {
+    "name": "Benefiance Overnight Wrinkle Resisting Nachtcreme · 50 ml",
+    "brand": "Shiseido",
+    "source": "32c49afbfb01e3910f9f351c264389c904b6a17407f60b828b9fd47b2bb8c2c3",
+    "panel": 3,
+    "digest": "7ac78337af1710cd688b91e5504c225addcdf36ebb2caf6e2344859e503ce375",
+    "path": "art/products/7ac78337af1710cd688b.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-lanc-me-r-nergie-yeux-eye-cream-20-ml": {
+    "name": "Rénergie Yeux Eye Cream · 20 ml",
+    "brand": "Lancôme",
+    "source": "101883cbb15cf9af0101b3f88072f6d98896aadfaa2b791c47c09dbfe89a7c9f",
+    "panel": 0,
+    "digest": "cfc06c55b06f701788940369df60009113cedc5cae85fba5a02742e9b87b382d",
+    "path": "art/products/cfc06c55b06f70178894.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-lanc-me-r-nergie-h-p-n-300-peptide-cream-50-ml": {
+    "name": "Rénergie H.P.N. 300-Peptide Cream · 50 ml",
+    "brand": "Lancôme",
+    "source": "101883cbb15cf9af0101b3f88072f6d98896aadfaa2b791c47c09dbfe89a7c9f",
+    "panel": 2,
+    "digest": "23993e7ca79d802a32da98fc8f5101b3e441e53d801ee7f707ed818209154216",
+    "path": "art/products/23993e7ca79d802a32da.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-est-e-lauder-revitalizing-supreme-youth-power-cream-30-ml": {
+    "name": "Revitalizing Supreme+ Youth Power Cream · 30 ml",
+    "brand": "Estée Lauder",
+    "source": "101883cbb15cf9af0101b3f88072f6d98896aadfaa2b791c47c09dbfe89a7c9f",
+    "panel": 3,
+    "digest": "f6bcc0b7311db1b7f9a7e9102975656d4869dc6ebb6e3386f4ab6553d186a352",
+    "path": "art/products/f6bcc0b7311db1b7f9a7.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-shiseido-vital-perfection-uplifting-firming-advanced-cream-enriched-50-ml": {
+    "name": "Vital Perfection Uplifting & Firming Advanced Cream Enriched · 50 ml",
+    "brand": "Shiseido",
+    "source": "21d0bf9209e7ad2ee0fedcf7f74cb125a1e79e2a35be406a8994cd64812364fa",
+    "panel": 0,
+    "digest": "6ad380cb0e777032a91d9161a4d4c1e13ff7830c8441e1ab3405dfc120fb3929",
+    "path": "art/products/6ad380cb0e777032a91d.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-shiseido-overnight-firming-treatment-50-ml": {
+    "name": "Overnight Firming Treatment · 50 ml",
+    "brand": "Shiseido",
+    "source": "21d0bf9209e7ad2ee0fedcf7f74cb125a1e79e2a35be406a8994cd64812364fa",
+    "panel": 1,
+    "digest": "71699ac4833e6ad1492cdcea7d8933e8498e0cf72911156f30c9d6ff724b570f",
+    "path": "art/products/71699ac4833e6ad1492c.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-lanc-me-hydra-zen-nuit-nachtcreme-50-ml": {
+    "name": "Hydra Zen Nuit Nachtcreme · 50 ml",
+    "brand": "Lancôme",
+    "source": "21d0bf9209e7ad2ee0fedcf7f74cb125a1e79e2a35be406a8994cd64812364fa",
+    "panel": 2,
+    "digest": "cb172e8f5e369ae7aa6299bb5fcec3b2cea13f70024e490a99a6964e05bacdfb",
+    "path": "art/products/cb172e8f5e369ae7aa62.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-shiseido-total-revitalizer-cream-50-ml": {
+    "name": "Total Revitalizer Cream · 50 ml",
+    "brand": "Shiseido",
+    "source": "21d0bf9209e7ad2ee0fedcf7f74cb125a1e79e2a35be406a8994cd64812364fa",
+    "panel": 3,
+    "digest": "aef3a9c50778d4f3c62685e9bf0a68c6bb955a91c3b5d69b52c44c79a667eb44",
+    "path": "art/products/aef3a9c50778d4f3c626.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-shiseido-benefiance-wrinkle-smoothing-contour-30-ml": {
+    "name": "Benefiance Wrinkle Smoothing Contour · 30 ml",
+    "brand": "Shiseido",
+    "source": "866b51c2f07883cbb22fc428f0111b90db35232b8ae166e5298c3e220b622005",
+    "panel": 1,
+    "digest": "6b9b114e571b09063fbcbda87f13594d9062555d019722dbf78d64002690cf5a",
+    "path": "art/products/6b9b114e571b09063fbc.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-lanc-me-hydra-zen-gel-cream-50-ml": {
+    "name": "Hydra Zen Gel Cream · 50 ml",
+    "brand": "Lancôme",
+    "source": "866b51c2f07883cbb22fc428f0111b90db35232b8ae166e5298c3e220b622005",
+    "panel": 2,
+    "digest": "d96cd37027c9568271f9f1ceb7619ff4798e3417b7643ed46939731e8d579bcb",
+    "path": "art/products/d96cd37027c9568271f9.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-clarins-multi-intensive-50-jour-cr-me-peaux-tr-s-s-ches-50-ml": {
+    "name": "Multi Intensive 50+ Jour Crème - Peaux très sèches · 50 ml",
+    "brand": "Clarins",
+    "source": "866b51c2f07883cbb22fc428f0111b90db35232b8ae166e5298c3e220b622005",
+    "panel": 3,
+    "digest": "77fdc707e474d7f7b1175d18eb61347e6fc63d6508ae1b52d97a91cb436a0d62",
+    "path": "art/products/77fdc707e474d7f7b117.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-est-e-lauder-resilience-multi-effect-night-tri-peptide-face-and-neck-creme-nachtcreme-50-ml": {
+    "name": "Resilience Multi-Effect Night Tri-Peptide Face and Neck Creme Nachtcreme · 50 ml",
+    "brand": "Estée Lauder",
+    "source": "47e0c2271b99159ef569382fb3b14853f31de86bf93f30d495c33a94cb746e70",
+    "panel": 0,
+    "digest": "b6bf95f25b6e6ec5358f167251cbc0cab1e1fa01829dd98cda5ce3a58aa993fb",
+    "path": "art/products/b6bf95f25b6e6ec5358f.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-clarins-nutri-lumi-re-60-nuit-cr-me-nachtcreme-50-ml": {
+    "name": "Nutri Lumière 60+ Nuit Crème Nachtcreme · 50 ml",
+    "brand": "Clarins",
+    "source": "47e0c2271b99159ef569382fb3b14853f31de86bf93f30d495c33a94cb746e70",
+    "panel": 1,
+    "digest": "0a3a390223e3c80e216b1ba4571780f66979b570c522ce9f901ac71ce65f73d8",
+    "path": "art/products/0a3a390223e3c80e216b.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-est-e-lauder-revitalizing-supreme-bright-radiance-power-soft-creme-50-ml": {
+    "name": "Revitalizing Supreme+ Bright Radiance Power Soft Creme · 50 ml",
+    "brand": "Estée Lauder",
+    "source": "47e0c2271b99159ef569382fb3b14853f31de86bf93f30d495c33a94cb746e70",
+    "panel": 3,
+    "digest": "46ae4e66969cd91cdb71f03fd955af3f30b9ffee4e29c064a80ef08eac83cf10",
+    "path": "art/products/46ae4e66969cd91cdb71.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-clinique-for-men-maximum-hydrator-50-ml": {
+    "name": "For Men Maximum Hydrator · 50 ml",
+    "brand": "Clinique",
+    "source": "c00f33a03f416c0cb166abdcd66be4171a22cbb714b4d60f83aec92f259dd7bd",
+    "panel": 1,
+    "digest": "27da098b7fbf6dc47a84d7602347f00cfc50db2946741632ddaa3398d31fd010",
+    "path": "art/products/27da098b7fbf6dc47a84.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-rabanne-fame-bodylotion-200-ml": {
+    "name": "Fame Bodylotion · 200 ml",
+    "brand": "Rabanne",
+    "source": "c00f33a03f416c0cb166abdcd66be4171a22cbb714b4d60f83aec92f259dd7bd",
+    "panel": 2,
+    "digest": "e8c482b2505018e447f0d865e3ea42a0cf72a30babb2078f87912aa329a52605",
+    "path": "art/products/e8c482b2505018e447f0.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-clinique-dramatically-different-hydrating-jelly-125-ml": {
+    "name": "Dramatically Different Hydrating Jelly · 125 ml",
+    "brand": "Clinique",
+    "source": "c00f33a03f416c0cb166abdcd66be4171a22cbb714b4d60f83aec92f259dd7bd",
+    "panel": 3,
+    "digest": "bd373d5088417bcf43f283b0f2fe4fbe7c7deaf5a024f2b350fdf2fd0a88f092",
+    "path": "art/products/bd373d5088417bcf43f2.webp",
+    "review": "original-editorial-only"
   }
 }
