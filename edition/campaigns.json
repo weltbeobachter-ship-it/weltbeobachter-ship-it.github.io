@@ -799,5 +799,275 @@
     "digest": "0560bd058c4e64a73fbd769859a36ec7a7ce93cf9e46b1f14be094185ea88332",
     "path": "art/products/0560bd058c4e64a73fbd.webp",
     "review": "original-editorial-only"
+  },
+  "beqva-narciso-rodriguez-narciso-poudr-e-eau-de-parfum-30-ml": {
+    "name": "NARCISO Poudrée Eau de Parfum · 30 ml",
+    "brand": "Narciso Rodriguez",
+    "source": "8aafa6d9041a4dccbfba7992e1dcf13fb72b2e0e4f07ba4e97fd3ff138fc42c7",
+    "panel": 0,
+    "digest": "6aefe0c347bfb2622df7d2d21c7566976653ed1d315726ae3617249a6e6ecc96",
+    "path": "art/products/6aefe0c347bfb2622df7.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-prada-paradoxe-virtual-flower-refillable-eau-de-parfum-50-ml": {
+    "name": "Paradoxe Virtual Flower Refillable Eau de Parfum · 50 ml",
+    "brand": "Prada",
+    "source": "8aafa6d9041a4dccbfba7992e1dcf13fb72b2e0e4f07ba4e97fd3ff138fc42c7",
+    "panel": 1,
+    "digest": "dec00d3f7912d13b22dde67d22e51e99dfa586f8d8d66cd99f4c7629f6a8f988",
+    "path": "art/products/dec00d3f7912d13b22dd.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-hugo-boss-boss-bottled-absolu-intense-parfum-50-ml": {
+    "name": "Boss Bottled Absolu Intense Parfum · 50 ml",
+    "brand": "Hugo Boss",
+    "source": "8aafa6d9041a4dccbfba7992e1dcf13fb72b2e0e4f07ba4e97fd3ff138fc42c7",
+    "panel": 2,
+    "digest": "c58aecdce05ec9d9927b2a89b24c62e7ca2e0169a8b831258c36de161a53524f",
+    "path": "art/products/c58aecdce05ec9d9927b.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-hugo-boss-boss-orange-woman-eau-de-toilette-30-ml": {
+    "name": "Boss Orange Woman Eau de Toilette · 30 ml",
+    "brand": "Hugo Boss",
+    "source": "8aafa6d9041a4dccbfba7992e1dcf13fb72b2e0e4f07ba4e97fd3ff138fc42c7",
+    "panel": 3,
+    "digest": "a12b1080a39e0ae4ff3840a878aa090be5c93841df9b9e15f4b7e18aff237c34",
+    "path": "art/products/a12b1080a39e0ae4ff38.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-hugo-boss-boss-bottled-parfum-100-ml": {
+    "name": "Boss Bottled Parfum · 100 ml",
+    "brand": "Hugo Boss",
+    "source": "0d8d0afa4307689bbbfbd8f3952fe5f652a8de37d6eb2758f752ec0a144f20f8",
+    "panel": 0,
+    "digest": "be66dd4050df45c34cc1b2b7da1329ba59d03bbc209934dd9955a6081a31ea97",
+    "path": "art/products/be66dd4050df45c34cc1.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-joop-le-bain-eau-de-parfum-75-ml": {
+    "name": "Le Bain Eau de Parfum · 75 ml",
+    "brand": "Joop!",
+    "source": "0d8d0afa4307689bbbfbd8f3952fe5f652a8de37d6eb2758f752ec0a144f20f8",
+    "panel": 1,
+    "digest": "e8a337f52ad808c973d5feaeb5839c061b278d416f039bf39816e1e64919c3ba",
+    "path": "art/products/e8a337f52ad808c973d5.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-jean-paul-gaultier-le-beau-paradise-garden-eau-de-parfum-125-ml": {
+    "name": "Le Beau Paradise Garden Eau de Parfum · 125 ml",
+    "brand": "Jean Paul Gaultier",
+    "source": "0d8d0afa4307689bbbfbd8f3952fe5f652a8de37d6eb2758f752ec0a144f20f8",
+    "panel": 2,
+    "digest": "16d60beb3729c707714ce8a28509277143742bcc3c366f9cde86386c7348ce69",
+    "path": "art/products/16d60beb3729c707714c.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-versace-versense-eau-de-toilette-50-ml": {
+    "name": "Versense Eau de Toilette · 50 ml",
+    "brand": "Versace",
+    "source": "0d8d0afa4307689bbbfbd8f3952fe5f652a8de37d6eb2758f752ec0a144f20f8",
+    "panel": 3,
+    "digest": "133f62ef84811a79003997a214c0954bc105759ef5572e51891668602e057632",
+    "path": "art/products/133f62ef84811a790039.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-rabanne-million-gold-for-her-eau-de-parfum-30-ml": {
+    "name": "Million Gold For Her Eau de Parfum · 30 ml",
+    "brand": "Rabanne",
+    "source": "78ab52d5bb1cff2a136748a1c9828d9146e9a9ede15915a9204541d79fff0b81",
+    "panel": 0,
+    "digest": "525151f1f323c67efc5eb560a3791f7e9f31a9ee4a3f37d585669e07129d3351",
+    "path": "art/products/525151f1f323c67efc5e.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-versace-eros-energy-eau-de-parfum-100-ml": {
+    "name": "Eros Energy Eau de Parfum · 100 ml",
+    "brand": "Versace",
+    "source": "78ab52d5bb1cff2a136748a1c9828d9146e9a9ede15915a9204541d79fff0b81",
+    "panel": 1,
+    "digest": "4d4a1aa7cf4cb0d5a13368c6d0f91efc984fa8c4561003172d0ed478f6bc96c8",
+    "path": "art/products/4d4a1aa7cf4cb0d5a133.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-giorgio-armani-code-homme-parfum-refillable-parfum-50-ml": {
+    "name": "Code Homme Parfum Refillable Parfum · 50 ml",
+    "brand": "Giorgio Armani",
+    "source": "78ab52d5bb1cff2a136748a1c9828d9146e9a9ede15915a9204541d79fff0b81",
+    "panel": 2,
+    "digest": "19ad7b6e113c99a16bec9e7c55495b7bf9ad1c695c30dd8edaa2f33dc8f7253b",
+    "path": "art/products/19ad7b6e113c99a16bec.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-azzaro-the-most-wanted-le-parfum-parfum-100-ml": {
+    "name": "The Most Wanted Le Parfum Parfum · 100 ml",
+    "brand": "Azzaro",
+    "source": "78ab52d5bb1cff2a136748a1c9828d9146e9a9ede15915a9204541d79fff0b81",
+    "panel": 3,
+    "digest": "80d65dcc05f2fad34916d6f97f9b36e7d0253d28d42e7e6e109635a515a69dc0",
+    "path": "art/products/80d65dcc05f2fad34916.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-bvlgari-omnia-crystalline-eau-de-toilette-50-ml": {
+    "name": "Omnia Crystalline Eau de Toilette · 50 ml",
+    "brand": "Bvlgari",
+    "source": "c016a36e1f4d63aef1ce682294fc3850ce70caa78179fe33e4f4ca82aab8710c",
+    "panel": 1,
+    "digest": "b30ccaff683a31f74b50b7f15a004f37bf78c6f30c508470616aa45e356c833c",
+    "path": "art/products/b30ccaff683a31f74b50.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-versace-eros-flame-eau-de-parfum-100-ml": {
+    "name": "Eros Flame Eau de Parfum · 100 ml",
+    "brand": "Versace",
+    "source": "c016a36e1f4d63aef1ce682294fc3850ce70caa78179fe33e4f4ca82aab8710c",
+    "panel": 2,
+    "digest": "8e278b08c432a420f8750ec0a735fa7b335ac6e4d0098334911b6579f1f22849",
+    "path": "art/products/8e278b08c432a420f875.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-yves-saint-laurent-myslf-le-parfum-parfum-100-ml": {
+    "name": "MYSLF Le Parfum Parfum · 100 ml",
+    "brand": "Yves Saint Laurent",
+    "source": "c016a36e1f4d63aef1ce682294fc3850ce70caa78179fe33e4f4ca82aab8710c",
+    "panel": 3,
+    "digest": "fde3af18cd7a2cb290962635d655cc55e9a2d4c662baf2c82daec74370c0924e",
+    "path": "art/products/fde3af18cd7a2cb29096.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-versace-dylan-purple-eau-de-parfum-30-ml": {
+    "name": "Dylan Purple Eau de Parfum · 30 ml",
+    "brand": "Versace",
+    "source": "9826395662cd5fababe2295fefc2b6ca7cd30cbededb05737498a6a22ca3be51",
+    "panel": 0,
+    "digest": "de40cdedc7cece7dab48ec8b9479918a7f13366cf6829600afe1b96d3edcc0e4",
+    "path": "art/products/de40cdedc7cece7dab48.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-montblanc-explorer-eau-de-parfum-60-ml": {
+    "name": "Explorer Eau de Parfum · 60 ml",
+    "brand": "Montblanc",
+    "source": "9826395662cd5fababe2295fefc2b6ca7cd30cbededb05737498a6a22ca3be51",
+    "panel": 1,
+    "digest": "3db15ae09e9b59608b64b152eab61f09fa496ea98ba03d244cc969a627003d77",
+    "path": "art/products/3db15ae09e9b59608b64.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-jean-paul-gaultier-classique-eau-de-toilette-30-ml": {
+    "name": "Classique Eau de Toilette · 30 ml",
+    "brand": "Jean Paul Gaultier",
+    "source": "9826395662cd5fababe2295fefc2b6ca7cd30cbededb05737498a6a22ca3be51",
+    "panel": 3,
+    "digest": "623d4bdf35862004145fca6faee3fc9dc535fe257550ec34650eef773f74f4c4",
+    "path": "art/products/623d4bdf35862004145f.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-jean-paul-gaultier-scandal-le-parfum-intense-eau-de-parfum-30-ml": {
+    "name": "Scandal Le Parfum Intense Eau de Parfum · 30 ml",
+    "brand": "Jean Paul Gaultier",
+    "source": "526189e310999256b37b4066a1279cfa49572d4405cb7cf32e80e00512bbe9ca",
+    "panel": 0,
+    "digest": "8700b5ef6049077a9af96c8b267ef711c27917932094a9b9f919609490ce492e",
+    "path": "art/products/8700b5ef6049077a9af9.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-jean-paul-gaultier-scandal-pour-homme-eau-de-toilette-100-ml": {
+    "name": "Scandal pour Homme Eau de Toilette · 100 ml",
+    "brand": "Jean Paul Gaultier",
+    "source": "526189e310999256b37b4066a1279cfa49572d4405cb7cf32e80e00512bbe9ca",
+    "panel": 1,
+    "digest": "acf716399a0e050f7d85b580ca208c87ed6c0d814fb99ebfc524467aa41ed853",
+    "path": "art/products/acf716399a0e050f7d85.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-versace-eros-parfum-100-ml": {
+    "name": "Eros Parfum · 100 ml",
+    "brand": "Versace",
+    "source": "526189e310999256b37b4066a1279cfa49572d4405cb7cf32e80e00512bbe9ca",
+    "panel": 2,
+    "digest": "6fd598b9681b66970e152a3ec4d7f4942e64b5fd268a2d433fb7d1f5948f2003",
+    "path": "art/products/6fd598b9681b66970e15.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-jean-paul-gaultier-scandal-pour-homme-absolu-parfum-100-ml": {
+    "name": "Scandal pour Homme Absolu Parfum · 100 ml",
+    "brand": "Jean Paul Gaultier",
+    "source": "526189e310999256b37b4066a1279cfa49572d4405cb7cf32e80e00512bbe9ca",
+    "panel": 3,
+    "digest": "cfd626ef8eadbc305eaa4680b9d34baf0ac60de021ce3e7f9cbc44aa037f0d61",
+    "path": "art/products/cfd626ef8eadbc305eaa.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-giorgio-armani-acqua-di-gi-homme-eau-de-parfum-100-ml": {
+    "name": "Acqua di Giò Homme Eau de Parfum · 100 ml",
+    "brand": "Giorgio Armani",
+    "source": "4b7b82d6b56b961a1a1bcd7f3ccde8ad3ce547811bbf6b54b805bab49146b045",
+    "panel": 0,
+    "digest": "637ab9ea3861b1087169f9b745f089356a4a71c8ba0c17676de26bd1b70b9b35",
+    "path": "art/products/637ab9ea3861b1087169.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-yves-saint-laurent-black-opium-le-parfum-parfum-50-ml": {
+    "name": "Black Opium Le Parfum Parfum · 50 ml",
+    "brand": "Yves Saint Laurent",
+    "source": "4b7b82d6b56b961a1a1bcd7f3ccde8ad3ce547811bbf6b54b805bab49146b045",
+    "panel": 1,
+    "digest": "c7bb185b0008a899dae0f76bb1e457aaf398639448bf243daeffd0fa8178564c",
+    "path": "art/products/c7bb185b0008a899dae0.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-versace-eros-eau-de-toilette-100-ml": {
+    "name": "Eros Eau de Toilette · 100 ml",
+    "brand": "Versace",
+    "source": "4b7b82d6b56b961a1a1bcd7f3ccde8ad3ce547811bbf6b54b805bab49146b045",
+    "panel": 2,
+    "digest": "5a3fb02277ad426772a36646fda6731476a5172c593027ac73069f9df441fab7",
+    "path": "art/products/5a3fb02277ad426772a3.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-giorgio-armani-acqua-di-gi-homme-profondo-refillable-eau-de-parfum-100-ml": {
+    "name": "Acqua di Giò Homme Profondo Refillable Eau de Parfum · 100 ml",
+    "brand": "Giorgio Armani",
+    "source": "4b7b82d6b56b961a1a1bcd7f3ccde8ad3ce547811bbf6b54b805bab49146b045",
+    "panel": 3,
+    "digest": "ab8b764ad24ccebf1079c86354d7b66f020893d07ab647d4442564f2836625ac",
+    "path": "art/products/ab8b764ad24ccebf1079.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-yves-saint-laurent-black-opium-over-red-eau-de-parfum-50-ml": {
+    "name": "Black Opium Over Red Eau de Parfum · 50 ml",
+    "brand": "Yves Saint Laurent",
+    "source": "78d67f8090a82d01f0c1fed4b90f861e18f29a6b50fe4461954d8e0bf859aebf",
+    "panel": 0,
+    "digest": "219008f14a6fd62bcb7ece89ab3fe92c0a1e04d0bb3cb3cddf82658e9d10fbc9",
+    "path": "art/products/219008f14a6fd62bcb7e.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-giorgio-armani-code-homme-refillable-eau-de-toilette-50-ml": {
+    "name": "Code Homme Refillable Eau de Toilette · 50 ml",
+    "brand": "Giorgio Armani",
+    "source": "78d67f8090a82d01f0c1fed4b90f861e18f29a6b50fe4461954d8e0bf859aebf",
+    "panel": 1,
+    "digest": "85be38da439e63c7a5a4767e7caf21589a93335e35ff76ead3393ea432165bdc",
+    "path": "art/products/85be38da439e63c7a5a4.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-valentino-born-in-roma-uomo-purple-melancholia-eau-de-toilette-50-ml": {
+    "name": "Born In Roma Uomo Purple Melancholia Eau de Toilette · 50 ml",
+    "brand": "Valentino",
+    "source": "78d67f8090a82d01f0c1fed4b90f861e18f29a6b50fe4461954d8e0bf859aebf",
+    "panel": 2,
+    "digest": "2364fdcc869dc80c9f1c6367498ac9a67a9c13aea67dc6487ef8c8e9e93351ae",
+    "path": "art/products/2364fdcc869dc80c9f1c.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-giorgio-armani-acqua-di-gi-femme-eau-de-toilette-100-ml": {
+    "name": "Acqua di Giò Femme Eau de Toilette · 100 ml",
+    "brand": "Giorgio Armani",
+    "source": "78d67f8090a82d01f0c1fed4b90f861e18f29a6b50fe4461954d8e0bf859aebf",
+    "panel": 3,
+    "digest": "fd43bb20ed4f0c38f81274dda223c8eb2748cccad154cd086bb35cdc59f4674f",
+    "path": "art/products/fd43bb20ed4f0c38f812.webp",
+    "review": "original-editorial-only"
   }
 }
