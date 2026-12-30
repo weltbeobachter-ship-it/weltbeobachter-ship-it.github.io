@@ -33,7 +33,7 @@ begin
  case when publish_at<=now() then publish_at else previous_at end as publish_at
  from beqva_magazin.docs where publish_at<=now() or previous_at<=now()) d),'[]'));end if;
  if op='posts' then
- return coalesce((select jsonb_agg(jsonb_build_object('id',s.id,'body',s.body,'stars',s.stars,'date',s.created,'mine',s.author=u,
+ return coalesce((select jsonb_agg(jsonb_build_object('id',s.id,'body',s.body,'stars',s.stars,'scent',s.scent,'photo',s.photo,'date',s.created,'mine',s.author=u,
  'votes',(select count(*) from beqva_magazin.actions a where a.post=s.id and kind='helpful'),
  'verified',s.stars is not null and exists(select from beqva_magazin.confirmed_orders v join public.orders o on o.id::text=v.order_ref join public.order_items i on i.order_id=o.id where o.user_id=s.author and i.product_id=s.target and o.is_mock is false and o.payment_status='paid' and o.order_status='delivered' and o.payment_provider='stripe' and o.payment_intent_id is not null)
  ) order by s.created desc) from beqva_magazin.posts s where target=t and state='visible'),'[]');end if;
@@ -49,12 +49,15 @@ begin
  n:=(p->>'stars')::int;
  if n is not null and not exists(select from beqva_magazin.refs where id=t) then raise exception 'invalid rating';end if;
  if b ~* '(https?://|www\.|[[:alnum:]]+@)' or exists(select from beqva_magazin.posts where author=u and (created>now()-interval '30 seconds' or (lower(body)=lower(b) and created>now()-interval '1 day'))) or (select count(*) from beqva_magazin.posts where author=u and created>now()-interval '1 hour')>=8 then raise exception 'rate';end if;
- insert into beqva_magazin.posts(author,target,stars,body) values(u,t,n,b);return 'true';end if;
+ if p?'scent' and (n is null or not exists(select from beqva_magazin.refs where id=t and fragrance)) then raise exception 'scent';end if;
+ if p?'photo' and (n is null or p->>'consent' is distinct from 'yes') then raise exception 'consent';end if;
+ insert into beqva_magazin.posts(author,target,stars,body,scent,photo) values(u,t,n,b,case when p?'scent' then array(select jsonb_array_elements_text(p->'scent')::smallint) end,p->>'photo');return 'true';end if;
  if op in ('helpful','report') then
  insert into beqva_magazin.actions(author,post,kind) select u,id,op from beqva_magazin.posts where id=(p->>'id')::uuid and state='visible' and author<>u on conflict do nothing;return 'true';end if;
  if op='delete' and not boss then delete from beqva_magazin.posts where id=(p->>'id')::uuid and author=u;return 'true';end if;
  if not boss then raise exception 'forbidden';end if;
- if op='admin' then return jsonb_build_object('docs',coalesce((select jsonb_agg(d) from beqva_magazin.docs d),'[]'),
+ if op='import' then return to_jsonb(beqva_magazin.intake_batch(p->'batch'));end if;
+ if op='admin' then return jsonb_build_object('intake',coalesce((select jsonb_agg(d.payload) from (select payload from beqva_magazin.intake order by created desc limit 100) d),'[]'),'docs',coalesce((select jsonb_agg(d) from beqva_magazin.docs d),'[]'),
  'queue',coalesce((select jsonb_agg((to_jsonb(s)-'author')||jsonb_build_object('reports',(select count(*) from beqva_magazin.actions where post=s.id and kind='report')) order by s.created desc) from beqva_magazin.posts s),'[]'),
  'metrics',coalesce((select jsonb_agg(m) from beqva_magazin.metrics m where day>=current_date-30),'[]'));end if;
  if op='delete' then delete from beqva_magazin.posts where id=(p->>'id')::uuid;return 'true';end if;

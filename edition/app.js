@@ -39,7 +39,7 @@ function refreshData(){
 }
 const category=a=>typeof a.cat==='number'?cats[a.cat]:docs.find(d=>d.id===a.cat)?.data.title||cats[Number(a.cat)]||t[15]
 function head(){
- $('#top').innerHTML='<div class="mast">'+button('search','⌕ <span>'+t[5]+'</span>','search')+link('','BEQVA <i>MAGAZIN</i>','logo')+'<div class="tools">'+button('theme','◐')+'<select aria-label="Language" id="lang">'+langs.map((l,i)=>'<option value="'+l+'" '+(i===L?'selected':'')+'>'+l.toUpperCase()+'</option>').join('')+'</select></div></div><nav>'+(PUBLIC_READER?[0,1,2,3]:[0,1,2,3,4]).map((v,i)=>link(['','explore','archive','products','account'][i],t[v],['','explore','archive','products','account'][i]===kind?'active':'')).join('')+link('brands',w[0])+link('favourites','♡ '+w[1])+(owner?link('admin',t[15]):'')+'</nav>'
+ $('#top').innerHTML=(PUBLIC_READER?'':'<strong>'+ops[7]+'</strong>')+'<div class="mast">'+button('search','⌕ <span>'+t[5]+'</span>','search')+link('','BEQVA <i>MAGAZIN</i>','logo')+'<div class="tools">'+button('theme','◐')+'<select aria-label="Language" id="lang">'+langs.map((l,i)=>'<option value="'+l+'" '+(i===L?'selected':'')+'>'+l.toUpperCase()+'</option>').join('')+'</select></div></div><nav>'+(PUBLIC_READER?[0,1,2,3]:[0,1,2,3,4]).map((v,i)=>link(['','explore','archive','products','account'][i],t[v],['','explore','archive','products','account'][i]===kind?'active':'')).join('')+link('brands',w[0])+link('favourites','♡ '+w[1])+(owner?link('admin',t[15]):'')+'</nav>'
  $('[data-act=theme]').ariaLabel=t[6];$('[data-act=search]').ariaLabel=t[5]
  $('#lang').onchange=e=>{let dest=state.join('/');if(slug&&docs.some(d=>d.id===slug))dest='';location.assign('/'+e.target.value+'/'+dest+location.search)}
  $('footer').innerHTML='<a href="https://beqva.de/">'+w[4]+' ↗</a>'+link('','BEQVA MAGAZIN')+'<a href="https://beqva.de/impressum">'+t[50]+'</a><a href="https://beqva.de/datenschutz">'+t[51]+'</a>'+(PUBLIC_READER?'':link('account',t[4]))
@@ -90,11 +90,34 @@ function detail(p){
  const lead=related[0]||family[0]
  return '<section class="profile">'+(p.image?'<img alt="" src="/'+p.image+'">':picture(lead?.art||'gift'))+'<div><small>'+esc(catName(p))+'</small><h1><bdi>'+link('brand/'+key(p.brand),esc(p.brand))+'</bdi></h1><h3><bdi>'+esc(p.name)+'</bdi></h3>'+heart(p)+(n?'<p>'+esc(n[L+1])+'</p><a rel="noopener noreferrer" href="'+n[0]+'">'+t[43]+' ↗</a>':'')+(catalog.linksEnabled?'<a id="out" class="pill" href="'+BeqvaFeed.productLink(p.id)+'">'+t[19]+'</a>':'<p>'+t[40]+'</p>')+'</div></section>'+(lead?'<h2>'+t[38]+'</h2>'+tiles((related.length?related:family).slice(0,3)):'')+feedback()+'<h2>'+w[2]+'</h2><div class="products">'+similar.map(product).join('')+'</div>'
 }
+const ops=[
+'Haltbarkeit|Projektion|Duft|Preis-Leistung|Eigene Erfahrung|Nur eigene Produktfotos ohne Personen, persönliche Daten oder Werbung. Ich habe die Rechte.|Import zur Prüfung|Testumgebung',
+'Longevity|Projection|Scent|Value|Personal experience|My own product photo only, no people, personal details or advertising. I own the rights.|Import for review|Test environment',
+'الثبات|الفوحان|الرائحة|القيمة|تجربة شخصية|صورة للمنتج فقط دون أشخاص أو بيانات شخصية أو إعلان. أملك حق نشرها.|استيراد للمراجعة|بيئة تجريبية',
+'Kalıcılık|Yayılım|Koku|Değer|Kişisel deneyim|Yalnızca kendi ürün fotoğrafım. Kişi, kişisel bilgi veya reklam yok. Haklar bana ait.|İncelemeye aktar|Test ortamı',
+'Trwałość|Projekcja|Zapach|Opłacalność|Własne doświadczenie|Tylko własne zdjęcie produktu bez osób, danych i reklam. Mam prawa do zdjęcia.|Import do oceny|Środowisko testowe',
+'Стойкость|Шлейф|Аромат|Цена и качество|Личный опыт|Только моё фото продукта без людей, личных данных и рекламы. Права принадлежат мне.|Импорт на проверку|Тестовый режим'
+][L].split('|')
+const extras=x=>(x.scent||[]).map((v,i)=>'<small>'+ops[i]+' '+v+'/5 </small>').join('')+(x.photo?'<img loading="lazy" alt="'+t[3]+'" width="320" src="data:image/jpeg;base64,'+esc(x.photo)+'">':'')
+const controls=()=> (get(slug)?.category==='fragrances'?ops.slice(0,4).map((x,i)=>select(x,'score'+i,[['','—'],...[1,2,3,4,5].map(v=>[v,v+' ★'])],'')).join(''):'')+'<input type="file" id="attachment" aria-label="'+ad[3]+'" accept="image/jpeg,image/png,image/webp"><label><input type="checkbox" name="consent" value="yes">'+ops[5]+'</label>'
+async function photo(file){
+ if(file.size>3000000||!/^image\/(png|jpeg|webp)$/.test(file.type))throw Error()
+ const bitmap=await createImageBitmap(file,{resizeWidth:420})
+ try{
+ if(bitmap.height>1100||bitmap.height<120)throw Error()
+ const canvas=document.createElement('canvas')
+ canvas.width=bitmap.width;canvas.height=bitmap.height
+ canvas.getContext('2d').drawImage(bitmap,0,0)
+ const str=canvas.toDataURL('image/jpeg',.65).split(',')[1]
+ if(str.length>42000)throw Error()
+ return str
+ }finally{bitmap.close()}
+}
 async function community(){
  const holder=$('#community')
  const list=await rpc('posts',{target:slug}),rated=list.filter(x=>x.stars),p=kind==='product'
  if(!holder||holder!==$('#community'))return
- holder.innerHTML='<h2>'+t[p?20:21]+'</h2>'+(p?(rated.length?'<h3>★ '+(rated.reduce((s,x)=>s+x.stars,0)/rated.length).toFixed(1)+' / 5 · '+rated.length+'</h3>'+[5,4,3,2,1].map(n=>{const count=rated.filter(x=>x.stars===n).length;return '<div>'+n+' ★ <meter min="0" max="'+rated.length+'" value="'+count+'"></meter> '+count+'</div>'}).join(''):'<p>'+t[25]+'</p>'):'')+list.map(x=>'<blockquote>'+('★'.repeat(x.stars||0))+' '+(x.verified?t[24]:'')+'<p dir="auto">'+esc(x.body)+'</p><time>'+new Date(x.date).toLocaleDateString(lang)+'</time> '+(auth&&!x.mine?button('helpful:'+x.id,t[22]+' '+x.votes)+button('report:'+x.id,t[23]):t[22]+' '+x.votes)+'</blockquote>').join('')+(auth?'<form id="post">'+(p?'<fieldset><legend>'+t[45]+'</legend>'+[1,2,3,4,5].map(n=>'<label><input type="radio" name="stars" required value="'+n+'">'+n+' ★</label>').join('')+'</fieldset>':'')+'<label>'+t[21]+'<textarea minlength="5" maxlength="1800" required name="body"></textarea></label><button class="pill">'+t[30]+'</button></form>':link('account?back='+encodeURIComponent(location.pathname),t[26],'pill'))
+ holder.innerHTML='<h2>'+t[p?20:21]+'</h2>'+(p?(rated.length?'<h3>★ '+(rated.reduce((s,x)=>s+x.stars,0)/rated.length).toFixed(1)+' / 5 · '+rated.length+'</h3>'+[5,4,3,2,1].map(n=>{const count=rated.filter(x=>x.stars===n).length;return '<div>'+n+' ★ <meter min="0" max="'+rated.length+'" value="'+count+'"></meter> '+count+'</div>'}).join(''):'<p>'+t[25]+'</p>'):'')+list.map(x=>'<blockquote>'+('★'.repeat(x.stars||0))+' '+(x.verified?t[24]:ops[4])+extras(x)+'<p dir="auto">'+esc(x.body)+'</p><time>'+new Date(x.date).toLocaleDateString(lang)+'</time> '+(auth&&!x.mine?button('helpful:'+x.id,t[22]+' '+x.votes)+button('report:'+x.id,t[23]):t[22]+' '+x.votes)+'</blockquote>').join('')+(auth?'<form id="post">'+(p?'<fieldset><legend>'+t[45]+'</legend>'+[1,2,3,4,5].map(n=>'<label><input type="radio" name="stars" required value="'+n+'">'+n+' ★</label>').join('')+'</fieldset>'+controls():'')+'<label>'+t[21]+'<textarea minlength="5" maxlength="1800" required name="body"></textarea></label><button class="pill">'+t[30]+'</button></form>':link('account?back='+encodeURIComponent(location.pathname),t[26],'pill'))
 }
 const field=(label,name,type='text',value='')=>'<label>'+esc(label)+'<input name="'+name+'" type="'+type+'" value="'+esc(value)+'" required></label>'
 let factor
@@ -124,7 +147,8 @@ async function admin(){
  const all=[...manager.docs,...base.filter(b=>!manager.docs.some(x=>x.id===b.id))]
  const row=all.find(x=>x.id===editing),d=row?.data||{},local=all.filter(x=>x.lang===lang),pub=row?.publish_at?new Date(row.publish_at):new Date()
  const metric=key=>manager.metrics.filter(x=>x.kind===key).reduce((s,x)=>s+x.hits,0)
- return '<h1>'+t[15]+'</h1><p>'+ad[12]+' '+metric('read')+' · '+ad[13]+' '+metric('click')+' · '+t[19]+' '+metric('store')+'</p><div class="desk"><aside>'+button('new','+ '+ad[15])+local.map(x=>button('edit:'+x.id,esc(x.data.title)+' · '+(x.publish_at?new Date(x.publish_at).toLocaleString(lang):x.revision?ad[5]:'BEQVA'))).join('')+'</aside><form id="editor">'+select(ad[0],'kind',[['article',ad[7]],['issue',t[9]],['category',ad[8]]],d.kind)+field(ad[1],'title','text',d.title)+'<label>'+ad[2]+'<textarea name="body" maxlength="12000">'+esc(d.body)+'</textarea></label><label>'+t[43]+'<input name="source" type="url" pattern="https://.*" value="'+esc(d.source)+'"></label>'+button('brief',ad[11])+select(ad[3],'art',art.map((x,i)=>[x,'0'+(i+1)]),d.art)+picture(d.art)+select(ad[8],'cat',[...cats.slice(0,sections[L].length).map((x,i)=>[i,x]),...local.filter(x=>!x.id.startsWith(prefix)&&x.kind==='category').map(x=>[x.id,x.data.title])],d.cat)+select(t[9],'issue',[['02','02'],['01','01'],...local.filter(x=>!x.id.startsWith(prefix)&&x.kind==='issue').map(x=>[x.id,x.data.title])],d.issue)+'<label>'+t[3]+'<input type="search" id="findProduct"><select multiple size="6" name="products">'+products.map(p=>'<option value="'+p.id+'" '+(d.products?.includes(p.id)?'selected':'')+'>'+esc(p.brand+' '+p.name)+'</option>').join('')+'</select></label>'+field(ad[4],'date','datetime-local',new Date(pub.getTime()-pub.getTimezoneOffset()*60000).toISOString().slice(0,16))+'<label><input type="checkbox" name="checked" value="yes">'+ad[9]+'</label><button value="draft">'+ad[5]+'</button><button class="pill" value="publish">'+ad[6]+'</button></form></div><h2>'+t[20]+' / '+ad[14]+'</h2>'+manager.queue.map(x=>'<blockquote>'+esc(x.target)+' · '+x.reports+' ⚑ '+('★'.repeat(x.stars||0))+'<p>'+esc(x.body)+'</p>'+(x.state==='pending'?button('approve:'+x.id,ad[10]):'')+button('delete:'+x.id,t[33])+'</blockquote>').join('')
+ const inbox='<details><summary>'+ops[6]+' · JSON</summary><form id="bulk"><label>product / partner / offer / commission<textarea name="batch" required maxlength="45000"></textarea></label><button>'+ops[6]+'</button></form>'+(manager.intake||[]).map(x=>'<p dir="auto">'+esc([x.kind,x.code,x.brand,x.name,x.host,x.partner,x.url,x.eurCents].filter(Boolean).join(' · '))+'</p>').join('')+'</details>'
+ return '<h1>'+t[15]+'</h1>'+inbox+'<p>'+ad[12]+' '+metric('read')+' · '+ad[13]+' '+metric('click')+' · '+t[19]+' '+metric('store')+'</p><div class="desk"><aside>'+button('new','+ '+ad[15])+local.map(x=>button('edit:'+x.id,esc(x.data.title)+' · '+(x.publish_at?new Date(x.publish_at).toLocaleString(lang):x.revision?ad[5]:'BEQVA'))).join('')+'</aside><form id="editor">'+select(ad[0],'kind',[['article',ad[7]],['issue',t[9]],['category',ad[8]]],d.kind)+field(ad[1],'title','text',d.title)+'<label>'+ad[2]+'<textarea name="body" maxlength="12000">'+esc(d.body)+'</textarea></label><label>'+t[43]+'<input name="source" type="url" pattern="https://.*" value="'+esc(d.source)+'"></label>'+button('brief',ad[11])+select(ad[3],'art',art.map((x,i)=>[x,'0'+(i+1)]),d.art)+picture(d.art)+select(ad[8],'cat',[...cats.slice(0,sections[L].length).map((x,i)=>[i,x]),...local.filter(x=>!x.id.startsWith(prefix)&&x.kind==='category').map(x=>[x.id,x.data.title])],d.cat)+select(t[9],'issue',[['02','02'],['01','01'],...local.filter(x=>!x.id.startsWith(prefix)&&x.kind==='issue').map(x=>[x.id,x.data.title])],d.issue)+'<label>'+t[3]+'<input type="search" id="findProduct"><select multiple size="6" name="products">'+products.map(p=>'<option value="'+p.id+'" '+(d.products?.includes(p.id)?'selected':'')+'>'+esc(p.brand+' '+p.name)+'</option>').join('')+'</select></label>'+field(ad[4],'date','datetime-local',new Date(pub.getTime()-pub.getTimezoneOffset()*60000).toISOString().slice(0,16))+'<label><input type="checkbox" name="checked" value="yes">'+ad[9]+'</label><button value="draft">'+ad[5]+'</button><button class="pill" value="publish">'+ad[6]+'</button></form></div><h2>'+t[20]+' / '+ad[14]+'</h2>'+manager.queue.map(x=>'<blockquote>'+esc(x.target)+' · '+x.reports+' ⚑ '+('★'.repeat(x.stars||0))+extras(x)+'<p>'+esc(x.body)+'</p>'+(x.state==='pending'?button('approve:'+x.id,ad[10]):'')+button('delete:'+x.id,t[33])+'</blockquote>').join('')
 }
 async function render(){
  state=location.pathname.split('/').filter(Boolean).slice(1);[kind='',slug='']=state;page=0;head()
@@ -201,7 +225,17 @@ document.onsubmit=async e=>{
  if(factor){$('#main').innerHTML='<form class="login" id="otp">'+field('MFA','code')+'<button>'+t[26]+'</button></form>';return}
  await afterLogin()
  }else if(form.id==='otp'){const {error}=await db.auth.mfa.challengeAndVerify({factorId:factor.id,code:v.code});if(error)throw error;await afterLogin()}
- else if(form.id==='post'){await rpc('post',{...v,target:slug});form.reset();note(t[31])}
+ else if(form.id==='post'){
+ const target=slug, scores=[0,1,2,3].map(i=>Number(v['score'+i]))
+ if(scores.some(Boolean)){if(!scores.every(Boolean))throw Error();v.scent=scores}
+ const file=$('#attachment')?.files[0]
+ if(file){if(!v.consent)throw Error();v.photo=await photo(file)}
+ await rpc('post',{...v,target});form.reset();note(t[31])}
+ else if(form.id==='bulk'){
+ const batch=JSON.parse(v.batch)
+ if(!Array.isArray(batch)||!batch.every(x=>['product','partner','offer','commission'].includes(x.kind)))throw Error()
+ const count=await rpc('import',{batch});await render();note(t[42]+' · '+count)
+ }
  else if(form.id==='editor'){
  let existing=manager.docs.find(x=>x.id===editing)
  const saved=await rpc('save',{...v,id:editing||crypto.randomUUID(),lang,revision:existing?.revision,products:data.getAll('products'),publish:submit.value==='publish'?new Date(v.date).toISOString():null})

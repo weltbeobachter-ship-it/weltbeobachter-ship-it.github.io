@@ -24,12 +24,12 @@ export function generate(products,byId,store,html,reader){
  console.log({brands:brands.length,beauty:products.filter(beauty).length,assets:assets.length,hashMatch:assets.filter(a=>a.hash).length,variantMatch:assets.filter(a=>a.variant).length})
  for(const rows of [brands.map(key),audit.map(a=>a.slug),audit.map(a=>a.source),products.map(p=>p.brand+'|'+p.name)])assert.equal(new Set(rows).size,rows.length)
  for(const [i,l] of langs.entries()){
- const url=path=>host+'/'+l+'/'+path
+ const url=path=>host+'/'+l+'/'+path+(path?'/':'')
  const a=(path,text)=>'<a href="'+url(path)+'">'+esc(text)+'</a>'
  function save(path,title,body,type,extra={},index=true){
  const dir='dist/'+l+'/'+path;mkdirSync(dir,{recursive:true})
  const meta={'@context':'https://schema.org','@type':type,name:title,url:url(path),...extra}
- let tags='<link rel="canonical" href="'+url(path)+'">'+langs.map(x=>'<link rel="alternate" hreflang="'+x+'" href="'+host+'/'+x+'/'+path+'">').join('')+'<link rel="alternate" hreflang="x-default" href="'+host+'/de/'+path+'">'
+ let tags='<link rel="canonical" href="'+url(path)+'">'+langs.map(x=>'<link rel="alternate" hreflang="'+x+'" href="'+host+'/'+x+'/'+path+(path?'/':'')+'">').join('')+'<link rel="alternate" hreflang="x-default" href="'+host+'/de/'+path+(path?'/':'')+'">'
  if(index&&reader)pages.push(url(path));else tags+='<meta name="robots" content="noindex,follow">'
  tags+='<script type="application/ld+json">'+JSON.stringify(meta).replaceAll('<','\\u003c')+'</script>'
  write(dir+'/index.html',html(l,title,'<h1>'+esc(title)+'</h1>'+body).replace('</head>',tags+'</head>'))
@@ -48,7 +48,7 @@ export function generate(products,byId,store,html,reader){
  const n=notes[p.id],title=p.brand+' · '+p.name
  save('product/'+route(p.id),title,(n?'<p>'+esc(n[i+1])+'</p><a href="'+n[0]+'">'+esc(ui[i][43])+'</a>':'')+(beauty(p)?a('brand/'+key(p.brand),p.brand):''),'Product',{brand:{'@type':'Brand',name:p.brand},...(n?{description:n[i+1]}:{})},!!n)
  }
- for(const [old,id] of Object.entries(aliases))redirects.push('/'+l+'/product/'+old+' /'+l+'/product/'+id+' 301')
+ for(const [old,id] of Object.entries(aliases))redirects.push('/'+l+'/product/'+old+' /'+l+'/product/'+id+'/ 301')
  }
  write('dist/_redirects',redirects.join('\n')+'\n')
  write('dist/robots.txt',reader?'User-agent: *\nAllow: /\nSitemap: '+host+'/sitemap.xml\n':'User-agent: *\nDisallow: /\n')

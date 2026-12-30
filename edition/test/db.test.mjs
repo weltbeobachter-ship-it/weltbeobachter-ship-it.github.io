@@ -15,6 +15,7 @@ test('private database contracts',async t=>{
  insert into auth.users values('${uid(1)}',now(),null),('${uid(2)}',now(),null);
  insert into beqva_launch.named_operators values('${uid(2)}','{owner}',false);`)
  await db.exec(readFileSync('schema.sql','utf8'))
+ await db.exec(readFileSync('operations.sql','utf8'))
  await db.exec("insert into beqva_magazin.refs values ('abc');set role anon")
  const rpc=async(op,p={})=>(await db.query('select public.beqva_magazin_api($1,$2) r',[op,JSON.stringify(p)])).rows[0].r
  const review={target:'abc',stars:4,body:'My honest review'}
@@ -23,7 +24,14 @@ test('private database contracts',async t=>{
  await login(1)
  await t.test('no direct access or privilege escalation',async()=>{await assert.rejects(db.exec('select * from beqva_magazin.posts'),/permission/);await assert.rejects(rpc('admin'),/forbidden/)})
  await t.test('reject invalid rating / spam',async()=>{await assert.rejects(rpc('post',{...review,stars:6}));await assert.rejects(rpc('post',{...review,body:'https://spam'}))})
- await rpc('post',review)
+ await t.test('reject fake provenance, invalid attributes and unauthorised intake',async()=>{
+ await assert.rejects(rpc('import',{batch:[]}),/forbidden/)
+ await assert.rejects(rpc('post',{...review,photo:'/9j/AAAA'}),/consent/)
+ await assert.rejects(rpc('post',{...review,scent:[1,2,3,4]}),/scent/)
+ await db.exec('reset role;update beqva_magazin.refs set fragrance=true;set role authenticated')
+ await assert.rejects(rpc('post',{...review,scent:[6,2,3,4]}))
+ })
+ await rpc('post',{...review,scent:[1,2,3,4]})
  const id=(await rpc('mine'))[0].id
  await t.test('pending hidden, duplicate denied',async()=>{assert.equal((await rpc('posts',review)).length,0);await assert.rejects(rpc('post',review));await db.exec("reset role;update beqva_magazin.posts set created=now()-interval '2 days';set role authenticated");await assert.rejects(rpc('post',review),/duplicate/)})
  await login(2)
@@ -38,6 +46,17 @@ test('private database contracts',async t=>{
  assert.equal(index.docs[0].data.title,'Test');assert(!JSON.stringify(index).includes('Secret draft'))
  await rpc('save',{...row.data,title:'Scheduled',revision:3,publish:'2099-01-01'})
  assert.equal((await rpc('index')).docs[0].data.title,'Test')
+ })
+ await t.test('owner bulk moderation and affiliate draft isolation',async()=>{
+ const x={kind:'product',code:'item',name:'Sample',brand:'XX',gtin:'4006381333931',rights:'mock',source:'https://example.invalid/a'}
+ await assert.rejects(rpc('import',{batch:[{...x,gtin:'4006381333932'}]}))
+ await rpc('import',{batch:[x,{kind:'partner',code:'partner',host:'example.invalid'}]})
+ await assert.rejects(rpc('import',{batch:[{...x,code:'item-b',name:'Other'}]}))
+ const offer={kind:'offer',code:'offer',partner:'partner',eurCents:100,product:'abc',url:'https://example.invalid/a',approved:true}
+ await assert.rejects(rpc('import',{batch:[{...offer,url:'https://example.invalid@other.invalid/path'}]}))
+ await rpc('import',{batch:[offer]})
+ assert.equal((await rpc('admin')).intake.length,3);assert.equal((await rpc('index')).intake,undefined)
+ assert.deepEqual((await rpc('posts',review))[0].scent,[1,2,3,4])
  })
  await rpc('delete',{id});assert.equal((await rpc('posts',review)).length,0);await db.close()
 })
