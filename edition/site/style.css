@@ -98,3 +98,12 @@ main{padding-top:14px}.cover{min-height:475px;padding:24px 19px}.cover img{objec
 article p{font-size:19px}.filters{gap:6px}.filters select{padding-inline:3px}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+.directory{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:0 32px}
+.directory a{display:flex;align-items:center;justify-content:space-between;font:26px Georgia,serif;padding-block:19px;border-bottom:1px solid var(--line);transition:color .25s}
+.directory a:hover,.prod:hover{color:var(--gold)}
+.narrow{margin-block:20px;align-items:start}.narrow label{flex:1;min-width:0}.narrow select{max-width:100%;width:100%}
+.products>div{display:flex;flex-wrap:wrap;align-content:space-between}.products>div .prod{width:100%}
+.products button{font-size:14px;color:var(--gold);padding:10px 12px 10px 0}
+.cover:after{content:"";position:absolute;inset:12px;border:1px solid #fff5;pointer-events:none}
+.turn{box-shadow:0 0 42px #0005}.turn:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#0002,transparent 18%,#fff2 80%,#0001);pointer-events:none}
+@media(prefers-reduced-motion:no-preference){.cover img{transition:transform 1.4s}.cover:hover img{transform:scale(1.035)}.profile,.directory,.tiles{animation:appear .38s ease-out}@keyframes appear{from{opacity:.35;transform:translateY(7px)}}}

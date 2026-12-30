@@ -1,3 +1,4 @@
+import {route} from '../directory.mjs'
 import {readFileSync as read,existsSync} from 'node:fs'
 import {langs,stories,ui,sections,art} from '../content.mjs'
 import assert from 'node:assert/strict'
@@ -15,7 +16,7 @@ for(const [i,l] of langs.entries()){
  for(const id of refs)assert(ids.has(id),id)
  }
  for(const id of ids){
- const html=read('dist/'+l+'/product/'+id+'/index.html','utf8')
+ const html=read('dist/'+l+'/product/'+route(id)+'/index.html','utf8')
  assert(html.includes('lang="'+l+'" dir="'+(l==='ar'?'rtl':'ltr')+'"'))
  }
 }

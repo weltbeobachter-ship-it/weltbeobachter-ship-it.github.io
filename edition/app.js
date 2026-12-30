@@ -1,3 +1,4 @@
+import {route,beauty,key,norm,specs,words,notes} from './directory.mjs'
 import {langs,ui,sections,art,editions,stories} from './content.mjs'
 import {createClient} from '@supabase/supabase-js'
 const db=PUBLIC_READER?null:createClient(CONFIG.url,CONFIG.publishableKey,{auth:{persistSession:false,detectSessionInUrl:false}})
@@ -8,6 +9,9 @@ if(langs.includes(requested)){
  document.documentElement.dir=requested==='ar'?'rtl':'ltr'
 }
 const L=langs.indexOf(document.documentElement.lang),lang=langs[L],t=ui[L],rtl=L===2,root='/'+lang+'/'
+const w=words[L],brands=()=>[...new Set(products.filter(beauty).map(p=>p.brand))].sort((a,b)=>a.localeCompare(b,lang))
+const saved=new Set(JSON.parse(localStorage.getItem('mag-saved')||'[]'))
+const heart=p=>button('heart:'+p.id,(saved.has(p.id)?'♥ ':'♡ ')+w[1])
 const link=(id='',text='',cls='')=>'<a class="'+cls+'" href="'+root+id+'">'+text+'</a>'
 const button=(id,label,cls='')=>'<button type="button" class="'+cls+'" data-act="'+id+'">'+label+'</button>'
 const picture=(id,eager=false)=>'<img '+(eager?'fetchpriority="high"':'loading="lazy"')+' alt="" src="/art/'+(art.includes(id)?id:'cover')+'-editorial.webp">'
@@ -35,20 +39,20 @@ function refreshData(){
 }
 const category=a=>typeof a.cat==='number'?cats[a.cat]:docs.find(d=>d.id===a.cat)?.data.title||cats[Number(a.cat)]||t[15]
 function head(){
- $('#top').innerHTML='<div class="mast">'+button('search','⌕ <span>'+t[5]+'</span>','search')+link('','BEQVA <i>MAGAZIN</i>','logo')+'<div class="tools">'+button('theme','◐')+'<select aria-label="Language" id="lang">'+langs.map((l,i)=>'<option value="'+l+'" '+(i===L?'selected':'')+'>'+l.toUpperCase()+'</option>').join('')+'</select></div></div><nav>'+(PUBLIC_READER?[0,1,2,3]:[0,1,2,3,4]).map((v,i)=>link(['','explore','archive','products','account'][i],t[v],['','explore','archive','products','account'][i]===kind?'active':'')).join('')+(owner?link('admin',t[15]):'')+'</nav>'
+ $('#top').innerHTML='<div class="mast">'+button('search','⌕ <span>'+t[5]+'</span>','search')+link('','BEQVA <i>MAGAZIN</i>','logo')+'<div class="tools">'+button('theme','◐')+'<select aria-label="Language" id="lang">'+langs.map((l,i)=>'<option value="'+l+'" '+(i===L?'selected':'')+'>'+l.toUpperCase()+'</option>').join('')+'</select></div></div><nav>'+(PUBLIC_READER?[0,1,2,3]:[0,1,2,3,4]).map((v,i)=>link(['','explore','archive','products','account'][i],t[v],['','explore','archive','products','account'][i]===kind?'active':'')).join('')+link('brands',w[0])+link('favourites','♡ '+w[1])+(owner?link('admin',t[15]):'')+'</nav>'
  $('[data-act=theme]').ariaLabel=t[6];$('[data-act=search]').ariaLabel=t[5]
  $('#lang').onchange=e=>{let dest=state.join('/');if(slug&&docs.some(d=>d.id===slug))dest='';location.assign('/'+e.target.value+'/'+dest+location.search)}
- $('footer').innerHTML=link('','BEQVA MAGAZIN')+'<a href="https://beqva.de/impressum">'+t[50]+'</a><a href="https://beqva.de/datenschutz">'+t[51]+'</a>'+(PUBLIC_READER?'':link('account',t[4]))
+ $('footer').innerHTML='<a href="https://beqva.de/">'+w[4]+' ↗</a>'+link('','BEQVA MAGAZIN')+'<a href="https://beqva.de/impressum">'+t[50]+'</a><a href="https://beqva.de/datenschutz">'+t[51]+'</a>'+(PUBLIC_READER?'':link('account',t[4]))
 }
 function card(a){return link('article/'+a.id,picture(a.art)+'<small>'+esc(category(a))+'</small><h3>'+esc(a.title)+'</h3>','card')}
 function cover(i){return '<section class="cover">'+picture(i.art,true)+'<div><small>BEQVA &nbsp; / &nbsp; '+t[9]+' '+esc(i.id)+'</small><h1>'+esc(i.title)+'</h1>'+link('book/'+i.id,t[7]+' <b>↗</b>','pill')+link('issue/'+i.id,t[13],'quiet')+'</div></section>'}
 function tiles(list){return '<div class="tiles">'+(list.map(card).join('')||'<p>'+t[39]+'</p>')+'</div>'}
-function product(p){return link('product/'+p.id,(p.image?'<img loading="lazy" alt="" src="/'+p.image+'">':'')+'<small dir="auto">'+esc(p.brand)+'</small><bdi>'+esc(p.name)+'</bdi> <span>↗</span>','prod')}
+function product(p){return link('product/'+route(p.id),(p.image?'<img loading="lazy" alt="" src="/'+p.image+'">':'')+'<small dir="auto">'+esc(p.brand)+'</small><bdi>'+esc(p.name)+'</bdi> <span>↗</span>','prod')}
 const picks=a=>'<div class="products">'+(a.products||[]).map(get).filter(Boolean).map(product).join('')+'</div>'
 const inIssue=i=>articles.filter(a=>a.issue===i.id)
 const reading=a=>'<article><small>'+esc(category(a))+'</small><h1>'+esc(a.title)+'</h1><p>'+esc(a.body)+'</p></article>'
 const feedback=()=>PUBLIC_READER?'':'<section id="community" aria-live="polite"></section>'
-function home(){let i=issues[0];return cover(i)+'<div class="title"><h2>'+t[44]+'</h2>'+link('explore',t[10]+' ↗')+'</div>'+tiles(articles.slice(0,3))+'<section class="ribbon">'+picture('campaign')+'<div><small>'+esc(cats[8])+'</small><h2>'+esc(articles[0].title)+'</h2>'+link('article/'+articles[0].id,t[8]+' ↗','pill')+'</div></section>'+picks(i.products?.length?i:{products:[...new Set(articles.flatMap(a=>a.products))].slice(0,4)})+'<h2>'+t[54]+'</h2>'+issues.slice(1,3).map(cover).join('')}
+function home(){let i=issues[0];return cover(i)+'<div class="title"><h2>'+t[44]+'</h2>'+link('explore',t[10]+' ↗')+'</div>'+tiles(articles.slice(0,3))+'<section class="ribbon">'+picture('campaign')+'<div><small>'+esc(cats[8])+'</small><h2>'+esc(articles[0].title)+'</h2>'+link('article/'+articles[0].id,t[8]+' ↗','pill')+'</div></section>'+picks(i.products?.length?i:{products:[...new Set(articles.flatMap(a=>a.products||[]))].slice(0,4)})+'<h2>'+t[54]+'</h2>'+issues.slice(1,3).map(cover).join('')}
 function book(i){
  const list=[i,...inIssue(i)],a=list[page]
  return '<section class="book"><div class="spread"><div class="leaf">'+picture(a.art,true)+'<small>BEQVA · '+esc(i.id)+'</small></div><div class="paper">'+(page?reading(a)+link('article/'+a.id,t[8]+' ↗'): '<small>'+t[37]+'</small><h1>'+esc(i.title)+'</h1>'+list.slice(1).map((a,j)=>button('goto:'+ (j+1),'0'+(j+1)+'　'+esc(a.title))).join(''))+'</div></div><div class="pager">'+(page?button('prev',t[11]):'')+'<output aria-live="polite">'+(page+1)+' / '+list.length+'</output>'+(page<list.length-1?button('next',t[12]):'')+link('issue/'+i.id,t[13])+'</div></section>'
@@ -60,30 +64,31 @@ function flip(to){
  page=to;$('#main').innerHTML=book(i)
  if(matchMedia('(prefers-reduced-motion: reduce)').matches)return
  leaf.classList.add('turn',back?'back':'forward');leaf.inert=true;$('.spread').append(leaf)
- leaf.animate([{transform:'rotateY(0)'},{transform:'rotateY('+((back!==rtl?1:-1)*85)+'deg)',filter:'brightness(.67)',offset:.52},{transform:'rotateY('+((back!==rtl?1:-1)*179)+'deg)',opacity:0}],{duration:680,easing:'ease-in-out'}).finished.then(()=>leaf.remove())
+ leaf.animate([{transform:'rotateY(0)'},{transform:'rotateY('+((back!==rtl?1:-1)*85)+'deg)',filter:'brightness(.67)',offset:.52},{transform:'rotateY('+((back!==rtl?1:-1)*179)+'deg)',opacity:0}],{duration:770,easing:'ease-in-out'}).finished.then(()=>leaf.remove())
 }
 const groups=['fragrances','beauty-skincare','makeup','k-beauty','personal-care']
 function browse(){
  let amount=24,q=$('#q').value.trim().toLowerCase(),f=$('#filter').value
- const matches=v=>q.split(/\s+/).every(w=>v.toLowerCase().includes(w))
- const rows=products.filter(p=>(!f||kind!=='products'||p.category===f)&&matches([p.brand,p.name,p.alias,catName(p)].join(' ')))
+ const matches=v=>norm(q).split(/\s+/).every(w=>norm(v).includes(w))
+ const rows=products.filter(p=>beauty(p)&&(!$('#brand')?.value||p.brand===$('#brand').value)&&(!$('#format')?.value||specs(p).includes($('#format').value))&&(!f||kind!=='products'||p.category===f)&&matches([p.brand,p.name,p.alias,catName(p)].join(' ')))
  const filtered=articles.filter(a=>(!f||category(a)===f||f===cats[8]&&a.products?.length||f===cats[10]&&[2,3,4,5].includes(a.cat))&&matches([a.title,a.body,category(a)].join(' ')))
  $('#result').innerHTML=(kind==='products'?'':tiles(filtered))+(kind==='products'||q&&!f?'<div id="pairs"></div><div id="list" class="products"></div><div id="more"></div>':'')
  function fill(){if(!$('#list'))return
- $('#list').innerHTML=rows.slice(0,amount).map(p=>'<div>'+product(p)+button('pair:'+p.id,(compare.includes(p.id)?'✓ ':'+ ')+t[18])+'</div>').join('')||t[49]
+ $('#list').innerHTML=rows.slice(0,amount).map(p=>'<div>'+product(p)+heart(p)+button('pair:'+p.id,(compare.includes(p.id)?'✓ ':'+ ')+t[18])+'</div>').join('')||t[49]
  $('#more').innerHTML=rows.length>amount?button('more',t[17],'pill'):''
  $('#pairs').innerHTML=compare.length?'<h2>'+t[18]+'</h2><div class="products">'+compare.map(id=>'<div>'+product(get(id))+'<p>'+esc(catName(get(id)))+'</p><bdi>'+esc(get(id).name.match(/\d+(?:[.,]\d+)?\s*(?:ml|g)\b|eau de (?:parfum|toilette|cologne)|\b(?:edt|edp|extrait|parfum)\b/gi)?.join(' · '))+'</bdi> '+button('pair:'+id,t[33])+'</div>').join('')+'</div>':''
  }
  fill();browse.more=()=>{amount+=24;fill()};browse.fill=fill
 }
 function catName(p){return cats[({fragrances:0,'beauty-skincare':2,makeup:3,'k-beauty':4,'personal-care':5})[p.category]]?.replace(cats[0],cats[0]+' / '+cats[1])||p.category}
-function search(){return '<h1>'+t[kind==='products'?3:1]+'</h1><div class="filters"><input type="search" id="q" aria-label="'+t[5]+'" placeholder="'+t[5]+' …"><select aria-label="'+t[1]+'" id="filter"><option value="">'+t[10]+'</option>'+(kind==='products'?groups.map(g=>'<option value="'+g+'">'+esc(catName({category:g}))+'</option>'):cats.map(c=>'<option>'+esc(c)+'</option>')).join('')+'</select></div><div id="result"></div>'}
+function search(){return '<h1>'+t[kind==='products'?3:1]+'</h1><div class="filters"><input type="search" id="q" aria-label="'+t[5]+'" placeholder="'+t[5]+' …"><select aria-label="'+t[1]+'" id="filter"><option value="">'+t[10]+'</option>'+(kind==='products'?groups.map(g=>'<option value="'+g+'">'+esc(catName({category:g}))+'</option>'):cats.map(c=>'<option>'+esc(c)+'</option>')).join('')+'</select></div>'+(kind==='products'?'<div class="filters narrow">'+select(w[0],'brand',[['',t[10]],...brands().map(x=>[x,x])],'').replace('<select','<select id="brand"')+select(w[3],'format',[['',t[10]],...[...new Set(products.filter(beauty).flatMap(specs))].sort().map(x=>[x,x])],'').replace('<select','<select id="format"')+'</div>':'')+'<div id="result"></div>'}
 function track(target,kind){if(auth&&sessionStorage.getItem('analytics')==='yes')rpc('metric',{target,kind}).catch(()=>{})}
 function detail(p){
+ const n=notes[p.id],similar=products.filter(x=>x.category===p.category&&x.id!==p.id).sort((a,b)=>Number(b.brand===p.brand)-Number(a.brand===p.brand)).slice(0,4)
  const related=articles.filter(a=>a.products?.includes(p.id))
  const family=articles.filter(a=>a.products?.some(id=>get(id)?.category===p.category))
  const lead=related[0]||family[0]
- return '<section class="profile">'+(p.image?'<img alt="" src="/'+p.image+'">':picture(lead?.art||'gift'))+'<div><small>'+esc(catName(p))+'</small><h1><bdi>'+esc(p.brand)+'</bdi></h1><h3><bdi>'+esc(p.name)+'</bdi></h3>'+(catalog.linksEnabled?'<a id="out" class="pill" href="'+BeqvaFeed.productLink(p.id)+'">'+t[19]+'</a>':'<p>'+t[40]+'</p>')+'</div></section>'+(lead?'<h2>'+t[38]+'</h2>'+tiles((related.length?related:family).slice(0,3)):'')+feedback()
+ return '<section class="profile">'+(p.image?'<img alt="" src="/'+p.image+'">':picture(lead?.art||'gift'))+'<div><small>'+esc(catName(p))+'</small><h1><bdi>'+link('brand/'+key(p.brand),esc(p.brand))+'</bdi></h1><h3><bdi>'+esc(p.name)+'</bdi></h3>'+heart(p)+(n?'<p>'+esc(n[L+1])+'</p><a rel="noopener noreferrer" href="'+n[0]+'">'+t[43]+' ↗</a>':'')+(catalog.linksEnabled?'<a id="out" class="pill" href="'+BeqvaFeed.productLink(p.id)+'">'+t[19]+'</a>':'<p>'+t[40]+'</p>')+'</div></section>'+(lead?'<h2>'+t[38]+'</h2>'+tiles((related.length?related:family).slice(0,3)):'')+feedback()+'<h2>'+w[2]+'</h2><div class="products">'+similar.map(product).join('')+'</div>'
 }
 async function community(){
  const holder=$('#community')
@@ -123,7 +128,12 @@ async function admin(){
 }
 async function render(){
  state=location.pathname.split('/').filter(Boolean).slice(1);[kind='',slug='']=state;page=0;head()
- const i=issues.find(x=>x.id===slug),a=articles.find(x=>x.id===slug),p=get(slug)
+ const i=issues.find(x=>x.id===slug),a=articles.find(x=>x.id===slug),p=products.find(x=>route(x.id)===slug||x.id===slug)
+ if(kind==='product'&&p){
+ if(slug!==route(p.id))history.replaceState(null,'',root+'product/'+route(p.id)+location.search)
+ state[1]=route(p.id);slug=p.id
+ }
+ const brand=brands().find(b=>key(b)===slug)
  let out
  if(!PUBLIC_READER&&(kind==='account'||kind==='admin'))out=kind==='admin'&&owner?await admin():await profile()
  else if(kind==='explore'||kind==='products')out=search()
@@ -131,10 +141,15 @@ async function render(){
  else if(kind==='issue'&&i)out=cover(i)+tiles(inIssue(i))+picks(i)
  else if(kind==='book'&&i)out=book(i)
  else if(kind==='article'&&a)out='<div class="lead">'+picture(a.art,true)+'</div>'+reading(a)+(a.source?.startsWith('https://')?'<p><a rel="noopener noreferrer" href="'+esc(a.source)+'">'+t[43]+' ↗</a></p>':'')+picks(a)+feedback()
- else if(kind==='product'&&p)out=detail(p)
+ else if(kind==='brands')out='<h1>'+w[0]+'</h1><div class="directory">'+brands().map(b=>link('brand/'+key(b),'<bdi>'+esc(b)+'</bdi> <small>'+products.filter(p=>p.brand===b).length+'</small>')).join('')+'</div>'
+ else if(kind==='brand'&&brand||kind==='favourites'){
+ const items=products.filter(x=>beauty(x)&&(kind==='brand'?x.brand===brand:saved.has(x.id)))
+ out='<h1>'+esc(brand||w[1])+'</h1><div class="products">'+(items.map(x=>'<div>'+product(x)+heart(x)+'</div>').join('')||t[39])+'</div>'
+ }
+ else if(kind==='product'&&p)out=beauty(p)?detail(p):'<h1>'+esc(p.brand+' · '+p.name)+'</h1>'+link('products',t[3])
  else out=kind?'<h1>'+t[16]+'</h1>'+link('',t[0]):home()
  $('#main').innerHTML=out;document.title=($('#main h1')?.textContent||'BEQVA')+' · BEQVA MAGAZIN'
- if($('#q')){$('#q').oninput=browse;$('#filter').onchange=browse;browse();if(location.search)$('#q').focus()}
+ if($('#q')){$('#q').oninput=browse;for(const el of document.querySelectorAll('.filters select'))el.onchange=browse;browse();if(location.search)$('#q').focus()}
  if($('#community')){track(slug,'read');community().catch(()=>{if($('#community'))$('#community').textContent=t[48]})}
  if($('#editor')){const editor=$('#editor');window.LanguageModel?.availability().then(status=>{if(status==='available'&&editor.isConnected)editor.querySelector('[data-act=brief]').insertAdjacentHTML('afterend',button('generate','AI · '+ad[5]))}).catch(()=>{});if(editing)$('#editor select[name=kind]').onchange=e=>{e.target.value=manager.docs.concat(base).find(x=>x.id===editing).kind};$('#editor select[name=art]').onchange=e=>$('#editor img').src='/art/'+e.target.value+'-editorial.webp';$('#findProduct').oninput=e=>{for(let opt of $('#editor select[multiple]').options)opt.hidden=!opt.selected&&!opt.text.toLowerCase().includes(e.target.value.toLowerCase())}}
 }
@@ -145,7 +160,7 @@ document.onclick=async e=>{
  const a=e.target.closest('a'),b=e.target.closest('[data-act]')
  if(a?.id==='out')track(slug,'store')
  if(a&&a.origin===location.origin&&a.pathname.startsWith(root)&&!e.metaKey&&!e.ctrlKey&&!e.shiftKey){
- e.preventDefault();if(a.pathname.includes('/product/'))track(a.pathname.split('/').pop(),'click')
+ e.preventDefault();if(a.pathname.includes('/product/'))track(products.find(p=>route(p.id)===a.pathname.split('/').pop())?.id,'click')
  return navigate(a.href).catch(()=>note(t[48]))}
  if(!b)return
  const [op,id]=b.dataset.act.split(':')
@@ -154,6 +169,11 @@ document.onclick=async e=>{
  if(op==='theme'){const mode=document.documentElement.dataset.mode==='dark'?'light':'dark';localStorage.setItem('mag-mode',mode);document.documentElement.dataset.mode=mode}
  if(op==='next'||op==='prev'||op==='goto')flip(id?Number(id):page+(op==='next'?1:-1))
  if(op==='more')browse.more()
+ if(op==='heart'){
+ if(saved.has(id))saved.delete(id);else saved.add(id)
+ localStorage.setItem('mag-saved',JSON.stringify([...saved]))
+ if(kind==='favourites')await render();else b.textContent=(saved.has(id)?'♥ ':'♡ ')+w[1]
+ }
  if(op==='pair'){compare=compare.includes(id)?compare.filter(x=>x!==id):[...compare.slice(-1),id];browse.fill()}
  if(op==='helpful'||op==='report'){await rpc(op,{id});if(op==='report')note(t[31]);else await community()}
  if(op==='logout'){await db.auth.signOut({scope:'local'});sessionStorage.removeItem('analytics');location.replace(root)}

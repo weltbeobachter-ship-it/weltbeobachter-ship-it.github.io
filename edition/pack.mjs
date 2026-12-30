@@ -1,0 +1,23 @@
+import {execFileSync} from 'node:child_process'
+import {readFileSync as read,writeFileSync as write, mkdirSync} from 'node:fs'
+import {langs} from './content.mjs'
+import {aliases} from './directory.mjs'
+import assert from 'node:assert/strict'
+const admin=process.argv.includes('--studio')
+const files=['index.html','app.js','feed.js','style.css','feed.json','_headers','_redirects','robots.txt','sitemap.xml','art']
+const xml=read('dist/sitemap.xml','utf8')
+assert.equal(xml.includes('<loc>'),!admin)
+assert.equal(read('dist/app.js','utf8').includes('sb_publishable_'),admin)
+for(const l of langs){
+ files.push(l+'/index.html')
+ if(!admin){
+ files.push(...['brand','brands','article','archive','issue'].map(x=>l+'/'+x))
+ for(const id of Object.values(aliases))files.push(l+'/product/'+id)
+ }
+}
+const archive=admin?'../studio.zip':'../edition.zip'
+execFileSync('tar.exe',['-a','-cf',archive,...files],{cwd:'dist'})
+const entries=execFileSync('tar.exe',['-tf',archive],{cwd:'dist',encoding:'utf8'}).split(/\r?\n/).filter(x=>x&&!x.endsWith('/'))
+assert(entries.length<1000)
+for(const [,p] of xml.matchAll(/<loc>https:\/\/magazin.beqva.de\/([^<]*)<\/loc>/g))assert(entries.includes(p.replace(/\/?$/,'/')+'index.html'))
+console.log(entries.length,archive)
