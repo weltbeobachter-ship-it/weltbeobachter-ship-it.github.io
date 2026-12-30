@@ -1339,5 +1339,149 @@
     "digest": "548a30ea0b88e0695a9ca93156d10465e8255dfefc53c73f5eb2d13eb6d2b0ce",
     "path": "art/products/548a30ea0b88e0695a9c.webp",
     "review": "original-editorial-only"
+  },
+  "beqva-lanc-me-teint-miracle-30-ml-nr-02-lys-rose": {
+    "name": "Teint Miracle · 30 ml · Nr. 02 - Lys Rose",
+    "brand": "Lancôme",
+    "source": "8a21f05747bd6cd31223d63f2d7a4b78d7f074e559f8ea7ce4eac8bb7601d5bc",
+    "panel": 0,
+    "digest": "5403698b1f25db841eb4919003c0bcb50cd561c99f248469293c90bfdebda5e3",
+    "path": "art/products/5403698b1f25db841eb4.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-yves-saint-laurent-touche-clat-concealer-2-5-ml-nr-02-luminous-ivory": {
+    "name": "Touche Éclat Concealer · 2.5 ml · Nr. 02 - Luminous Ivory",
+    "brand": "Yves Saint Laurent",
+    "source": "8a21f05747bd6cd31223d63f2d7a4b78d7f074e559f8ea7ce4eac8bb7601d5bc",
+    "panel": 1,
+    "digest": "a2de21289962af6529ed327ab4354a62e7cc0fa5334b9e62986ecdae627a5097",
+    "path": "art/products/a2de21289962af6529ed.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-lanc-me-lash-id-le-waterproof-mascara-8-ml-nr-01-glossy-black": {
+    "name": "Lash Idôle Waterproof Mascara · 8 ml · Nr. 01 - Glossy Black",
+    "brand": "Lancôme",
+    "source": "8a21f05747bd6cd31223d63f2d7a4b78d7f074e559f8ea7ce4eac8bb7601d5bc",
+    "panel": 3,
+    "digest": "95b252a9d7ddfddd24f24efe2b35231485e0162567335829fb5b25f8290945b2",
+    "path": "art/products/95b252a9d7ddfddd24f2.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-artdeco-all-in-one-mascara-10-ml-nr-03-brown": {
+    "name": "All in One Mascara · 10 ml · Nr. 03 - Brown",
+    "brand": "ARTDECO",
+    "source": "5be4248c1d802fc3230b8f4ad1e8a069be3a64b05f6d466208845cc76da609f4",
+    "panel": 0,
+    "digest": "f1fd76492f94adc1f4078076819ef3ee0e411d96a98ff8afa2a0cb1a4a5e243b",
+    "path": "art/products/f1fd76492f94adc1f407.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-clinique-dramatically-different-lippenstift-3-g-nr-17-strawberry-ice": {
+    "name": "Dramatically Different Lippenstift · 3 g · Nr. 17 - Strawberry Ice",
+    "brand": "Clinique",
+    "source": "5be4248c1d802fc3230b8f4ad1e8a069be3a64b05f6d466208845cc76da609f4",
+    "panel": 2,
+    "digest": "a38ff94a75d67af2d2560ce9bca83a6a95d1ceda0f402632ecfa6a23840f3d58",
+    "path": "art/products/a38ff94a75d67af2d256.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-l-or-al-paris-perfect-match-le-blush-rouge-5-g-nr-165-bonne-mine": {
+    "name": "Perfect Match Le Blush Rouge · 5 g · Nr. 165 - Bonne Mine",
+    "brand": "L'Oréal Paris",
+    "source": "b25a6145b7bfcbf037719b29125c8a185a14f4ce158ebba1c12c205fb63afad9",
+    "panel": 0,
+    "digest": "4483419942e6ebf27205da755688c187692853413b0830752e1e9ff2691424d4",
+    "path": "art/products/4483419942e6ebf27205.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-lanc-me-teint-idole-shaping-foundation-stick-stick-foundation-9-g-nr-2-lys-ros": {
+    "name": "Teint Idole Shaping Foundation Stick Stick Foundation · 9 g · Nr. 2 - Lys Rosé",
+    "brand": "Lancôme",
+    "source": "b25a6145b7bfcbf037719b29125c8a185a14f4ce158ebba1c12c205fb63afad9",
+    "panel": 1,
+    "digest": "ba32183fcd3a3e4698aa300d066e51cfd4e96620fe174f37cd53aeb812f74f15",
+    "path": "art/products/ba32183fcd3a3e4698aa.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-maybelline-super-stay-teddy-tint-lippenstift-5-ml-nr-30-coquettish": {
+    "name": "Super Stay Teddy Tint Lippenstift · 5 ml · Nr. 30 - Coquettish",
+    "brand": "Maybelline",
+    "source": "b25a6145b7bfcbf037719b29125c8a185a14f4ce158ebba1c12c205fb63afad9",
+    "panel": 2,
+    "digest": "bf0c8e74b3b10e11a5fe5b203f1ca86347fb277f2389554088f1046f7709b962",
+    "path": "art/products/bf0c8e74b3b10e11a5fe.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-benefit-cosmetics-fluff-up-brow-wax-augenbrauengel-6-ml": {
+    "name": "Fluff Up Brow Wax Augenbrauengel · 6 ml",
+    "brand": "Benefit Cosmetics",
+    "source": "b25a6145b7bfcbf037719b29125c8a185a14f4ce158ebba1c12c205fb63afad9",
+    "panel": 3,
+    "digest": "6e62a9034e298d0a3496dddc2b2aedb10ca0b5667f11bef5249ea2678d88d4de",
+    "path": "art/products/6e62a9034e298d0a3496.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-benefit-cosmetics-hoola-light-bronzer-8-g-light": {
+    "name": "Hoola Light Bronzer · 8 g · Light",
+    "brand": "Benefit Cosmetics",
+    "source": "5bf43cbf27c671f2857f8cfe32f662cbe814976ddd44aef74a177840b225d712",
+    "panel": 1,
+    "digest": "eeb2e539d9bcec326e9bac396f99ea52568523eebe25d12069d92b8aa3688fed",
+    "path": "art/products/eeb2e539d9bcec326e9b.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-clinique-stay-matte-sheer-kompaktpuder-7-6-g-nr-01-buff": {
+    "name": "Stay Matte Sheer Kompaktpuder · 7.6 g · Nr. 01 - Buff",
+    "brand": "Clinique",
+    "source": "5bf43cbf27c671f2857f8cfe32f662cbe814976ddd44aef74a177840b225d712",
+    "panel": 2,
+    "digest": "3cafa4957f89e363d227a5e7c09ca9944949d90f7c8cb33b2b61dc9f3fbe0f09",
+    "path": "art/products/3cafa4957f89e363d227.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-max-factor-colour-elixir-lippenstift-4-g-nr-025-sunbronze": {
+    "name": "Colour Elixir Lippenstift · 4 g · Nr. 025 - Sunbronze",
+    "brand": "Max Factor",
+    "source": "5bf43cbf27c671f2857f8cfe32f662cbe814976ddd44aef74a177840b225d712",
+    "panel": 3,
+    "digest": "98ab7f8e97327bdb9e0ce777383000404543e354ba1361b80a64037247bc2050",
+    "path": "art/products/98ab7f8e97327bdb9e0c.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-clinique-blended-face-powder-loser-puder-25-g-transparency-3": {
+    "name": "Blended Face Powder Loser Puder · 25 g · Transparency 3",
+    "brand": "Clinique",
+    "source": "b3b0e820737b90ad217df1d8b3bd41d20e5e880fa1d33e824112ae30efa16040",
+    "panel": 0,
+    "digest": "afda93cf94c4016e927fb9e421be40edb70e922017e523735fd2293ff3b15590",
+    "path": "art/products/afda93cf94c4016e927f.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-mac-small-eye-shadow-satin-lidschatten-1-5-g-brul": {
+    "name": "Small Eye Shadow Satin Lidschatten · 1.5 g · Brulé",
+    "brand": "MAC",
+    "source": "b3b0e820737b90ad217df1d8b3bd41d20e5e880fa1d33e824112ae30efa16040",
+    "panel": 2,
+    "digest": "d3caa902ecc3672410bfd7593ed92c1e88bb8219cb8ce13a8245095bcdd1e730",
+    "path": "art/products/d3caa902ecc3672410bf.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-max-factor-facefinity-powder-blush-rouge-1-5-g-nr-025-alluring-rose": {
+    "name": "Facefinity Powder Blush Rouge · 1.5 g · Nr. 025 - Alluring Rose",
+    "brand": "Max Factor",
+    "source": "b3b0e820737b90ad217df1d8b3bd41d20e5e880fa1d33e824112ae30efa16040",
+    "panel": 3,
+    "digest": "625665e6ec876edc67b9098b7abf3e07da01596e654071202d000aeadde3df4f",
+    "path": "art/products/625665e6ec876edc67b9.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-max-factor-facefinity-comapct-kompakt-foundation-10-g-natural-rose": {
+    "name": "Facefinity Comapct Kompakt Foundation · 10 g · Natural Rose",
+    "brand": "Max Factor",
+    "source": "df090f7b24328f2cac1838b0df0ec3461a6cfa202e94edf3301c1eb125cfa5ac",
+    "panel": 0,
+    "digest": "0d753e1b5816bd97f741cdd3323f7dac89c556fe5ce2b61b56e99fbc113fa5c6",
+    "path": "art/products/0d753e1b5816bd97f741.webp",
+    "review": "original-editorial-only"
   }
 }
