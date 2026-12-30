@@ -1,12 +1,12 @@
 import {langs,ui,sections,art,editions,stories} from './content.mjs'
 import {createClient} from '@supabase/supabase-js'
-const db=createClient(CONFIG.url,CONFIG.publishableKey,{auth:{persistSession:false,detectSessionInUrl:false}})
+const db=PUBLIC_READER?null:createClient(CONFIG.url,CONFIG.publishableKey,{auth:{persistSession:false,detectSessionInUrl:false}})
 const $=q=>document.querySelector(q),esc=x=>String(x??'').replace(/[<>&"']/g,c=>'&#'+c.charCodeAt(0)+';')
 const L=langs.indexOf(document.documentElement.lang),lang=langs[L],t=ui[L],rtl=L===2,root='/'+lang+'/'
 const link=(id='',text='',cls='')=>'<a class="'+cls+'" href="'+root+id+'">'+text+'</a>'
 const button=(id,label,cls='')=>'<button type="button" class="'+cls+'" data-act="'+id+'">'+label+'</button>'
 const picture=(id,eager=false)=>'<img '+(eager?'fetchpriority="high"':'loading="lazy"')+' alt="" src="/art/'+(art.includes(id)?id:'cover')+'-editorial.webp">'
-const rpc=async(op,p={})=>{let {data,error}=await db.rpc('beqva_magazin_api',{op,p});if(error)throw error;return data}
+const rpc=async(op,p={})=>{if(PUBLIC_READER){if(op==='index')return {docs:[],owner:false};throw Error('preview only')}let {data,error}=await db.rpc('beqva_magazin_api',{op,p});if(error)throw error;return data}
 let auth=null,owner=false,docs=[],catalog,products=[],cats=[],issues=[],articles=[],account=false,manager,editing,compare=[],page=0
 let state=location.pathname.split('/').filter(Boolean).slice(1),[kind='',slug='']=state
 const get=id=>products.find(x=>x.id===id), note=s=>{$('#notice').textContent=s+' ';let close=document.createElement('button');close.textContent='OK';$('#notice').append(close);$('#notice').showModal()}
@@ -30,10 +30,10 @@ function refreshData(){
 }
 const category=a=>typeof a.cat==='number'?cats[a.cat]:docs.find(d=>d.id===a.cat)?.data.title||cats[Number(a.cat)]||t[15]
 function head(){
- $('#top').innerHTML='<div class="mast">'+button('search','⌕ <span>'+t[5]+'</span>','search')+link('','BEQVA <i>MAGAZIN</i>','logo')+'<div class="tools">'+button('theme','◐')+'<select aria-label="Language" id="lang">'+langs.map((l,i)=>'<option value="'+l+'" '+(i===L?'selected':'')+'>'+l.toUpperCase()+'</option>').join('')+'</select></div></div><nav>'+[0,1,2,3,4].map((v,i)=>link(['','explore','archive','products','account'][i],t[v],['','explore','archive','products','account'][i]===kind?'active':'')).join('')+(owner?link('admin',t[15]):'')+'</nav>'
+ $('#top').innerHTML='<div class="mast">'+button('search','⌕ <span>'+t[5]+'</span>','search')+link('','BEQVA <i>MAGAZIN</i>','logo')+'<div class="tools">'+button('theme','◐')+'<select aria-label="Language" id="lang">'+langs.map((l,i)=>'<option value="'+l+'" '+(i===L?'selected':'')+'>'+l.toUpperCase()+'</option>').join('')+'</select></div></div><nav>'+(PUBLIC_READER?[0,1,2,3]:[0,1,2,3,4]).map((v,i)=>link(['','explore','archive','products','account'][i],t[v],['','explore','archive','products','account'][i]===kind?'active':'')).join('')+(owner?link('admin',t[15]):'')+'</nav>'
  $('[data-act=theme]').ariaLabel=t[6];$('[data-act=search]').ariaLabel=t[5]
  $('#lang').onchange=e=>{let dest=state.join('/');if(slug&&docs.some(d=>d.id===slug))dest='';location.assign('/'+e.target.value+'/'+dest+location.search)}
- $('footer').innerHTML=link('','BEQVA MAGAZIN')+'<a href="https://beqva.de/impressum">'+t[50]+'</a><a href="https://beqva.de/datenschutz">'+t[51]+'</a>'+link('account',t[4])
+ $('footer').innerHTML=link('','BEQVA MAGAZIN')+'<a href="https://beqva.de/impressum">'+t[50]+'</a><a href="https://beqva.de/datenschutz">'+t[51]+'</a>'+(PUBLIC_READER?'':link('account',t[4]))
 }
 function card(a){return link('article/'+a.id,picture(a.art)+'<small>'+esc(category(a))+'</small><h3>'+esc(a.title)+'</h3>','card')}
 function cover(i){return '<section class="cover">'+picture(i.art,true)+'<div><small>BEQVA &nbsp; / &nbsp; '+t[9]+' '+esc(i.id)+'</small><h1>'+esc(i.title)+'</h1>'+link('book/'+i.id,t[7]+' <b>↗</b>','pill')+link('issue/'+i.id,t[13],'quiet')+'</div></section>'}
@@ -42,7 +42,7 @@ function product(p){return link('product/'+p.id,(p.image?'<img loading="lazy" al
 const picks=a=>'<div class="products">'+(a.products||[]).map(get).filter(Boolean).map(product).join('')+'</div>'
 const inIssue=i=>articles.filter(a=>a.issue===i.id)
 const reading=a=>'<article><small>'+esc(category(a))+'</small><h1>'+esc(a.title)+'</h1><p>'+esc(a.body)+'</p></article>'
-const feedback=()=>'<section id="community" aria-live="polite"></section>'
+const feedback=()=>PUBLIC_READER?'':'<section id="community" aria-live="polite"></section>'
 function home(){let i=issues[0];return cover(i)+'<div class="title"><h2>'+t[44]+'</h2>'+link('explore',t[10]+' ↗')+'</div>'+tiles(articles.slice(0,3))+'<section class="ribbon">'+picture('campaign')+'<div><small>'+esc(cats[8])+'</small><h2>'+esc(articles[0].title)+'</h2>'+link('article/'+articles[0].id,t[8]+' ↗','pill')+'</div></section>'+picks(i.products?.length?i:{products:[...new Set(articles.flatMap(a=>a.products))].slice(0,4)})+'<h2>'+t[54]+'</h2>'+issues.slice(1,3).map(cover).join('')}
 function book(i){
  const list=[i,...inIssue(i)],a=list[page]
@@ -120,7 +120,7 @@ async function render(){
  state=location.pathname.split('/').filter(Boolean).slice(1);[kind='',slug='']=state;page=0;head()
  const i=issues.find(x=>x.id===slug),a=articles.find(x=>x.id===slug),p=get(slug)
  let out
- if(kind==='account'||kind==='admin')out=kind==='admin'&&owner?await admin():await profile()
+ if(!PUBLIC_READER&&(kind==='account'||kind==='admin'))out=kind==='admin'&&owner?await admin():await profile()
  else if(kind==='explore'||kind==='products')out=search()
  else if(kind==='archive')out='<h1>'+t[2]+'</h1>'+issues.map(cover).join('')
  else if(kind==='issue'&&i)out=cover(i)+tiles(inIssue(i))+picks(i)
