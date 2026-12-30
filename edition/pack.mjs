@@ -1,7 +1,7 @@
 import {execFileSync} from 'node:child_process'
 import {readFileSync as read,writeFileSync as write, mkdirSync} from 'node:fs'
 import {langs} from './content.mjs'
-import {aliases} from './directory.mjs'
+import {aliases,notes} from './directory.mjs'
 import assert from 'node:assert/strict'
 const admin=process.argv.includes('--studio')
 const files=['index.html','app.js','feed.js','style.css','feed.json','_headers','_redirects','robots.txt','sitemap.xml','art']
@@ -12,7 +12,7 @@ for(const l of langs){
  files.push(l+'/index.html')
  if(!admin){
  files.push(...['brand','brands','article','archive','issue'].map(x=>l+'/'+x))
- for(const id of Object.values(aliases))files.push(l+'/product/'+id)
+ for(const id of [...Object.values(aliases),...Object.keys(notes).filter(x=>!Object.hasOwn(aliases,x))])files.push(l+'/product/'+id)
  }
 }
 const archive=admin?'../studio.zip':'../edition.zip'

@@ -24,8 +24,8 @@ let base=[]
 function refreshData(){
  const custom=docs.filter(d=>d.lang===lang&&!d.id.startsWith(prefix)).map(d=>({...d.data,id:d.id}))
  cats=[...sections[L],...custom.filter(d=>d.kind==='category').map(d=>d.title)]
- issues=[...custom.filter(d=>d.kind==='issue'),...editions[L].map((title,i)=>({title,id:i?'01':'02',art:i?'gift':'cover'}))]
- articles=[...custom.filter(d=>d.kind==='article'),...stories.map(([cat,a,products,title,...body],i)=>({id:'story-'+i,cat,title:title.split('|')[L],body:body[L],products,art:art[a],issue:i<3?'02':'01'}))]
+ issues=[...custom.filter(d=>d.kind==='issue'),...editions[L].map((title,i)=>({title,id:'0'+(3-i),art:['amber','cover','gift'][i]}))]
+ articles=[...custom.filter(d=>d.kind==='article'),...stories.map(([cat,a,products,title,...body],i)=>({id:'story-'+i,cat,title:title.split('|')[L],body:body[L],products,art:art[a],issue:i===7?'03':i<3?'02':'01'})).sort((a,b)=>b.issue.localeCompare(a.issue))]
  base=[]
  function merge(kind,id,defaults){
  const key=prefix+id
@@ -52,7 +52,7 @@ const picks=a=>'<div class="products">'+(a.products||[]).map(get).filter(Boolean
 const inIssue=i=>articles.filter(a=>a.issue===i.id)
 const reading=a=>'<article><small>'+esc(category(a))+'</small><h1>'+esc(a.title)+'</h1><p>'+esc(a.body)+'</p></article>'
 const feedback=()=>PUBLIC_READER?'':'<section id="community" aria-live="polite"></section>'
-function home(){let i=issues[0];return cover(i)+'<div class="title"><h2>'+t[44]+'</h2>'+link('explore',t[10]+' ↗')+'</div>'+tiles(articles.slice(0,3))+'<section class="ribbon">'+picture('campaign')+'<div><small>'+esc(cats[8])+'</small><h2>'+esc(articles[0].title)+'</h2>'+link('article/'+articles[0].id,t[8]+' ↗','pill')+'</div></section>'+picks(i.products?.length?i:{products:[...new Set(articles.flatMap(a=>a.products||[]))].slice(0,4)})+'<h2>'+t[54]+'</h2>'+issues.slice(1,3).map(cover).join('')}
+function home(){let i=issues[0];return cover(i)+'<div class="title"><h2>'+t[44]+'</h2>'+link('explore',t[10]+' ↗')+'</div>'+tiles(articles.slice(0,3))+'<section class="ribbon">'+picture(articles[0].art)+'<div><small>'+esc(cats[8])+'</small><h2>'+esc(articles[0].title)+'</h2>'+link('article/'+articles[0].id,t[8]+' ↗','pill')+'</div></section>'+picks(i.products?.length?i:{products:[...new Set(articles.flatMap(a=>a.products||[]))].slice(0,4)})+'<h2>'+t[54]+'</h2>'+issues.slice(1,3).map(cover).join('')}
 function book(i){
  const list=[i,...inIssue(i)],a=list[page]
  return '<section class="book"><div class="spread"><div class="leaf">'+picture(a.art,true)+'<small>BEQVA · '+esc(i.id)+'</small></div><div class="paper">'+(page?reading(a)+link('article/'+a.id,t[8]+' ↗'): '<small>'+t[37]+'</small><h1>'+esc(i.title)+'</h1>'+list.slice(1).map((a,j)=>button('goto:'+ (j+1),'0'+(j+1)+'　'+esc(a.title))).join(''))+'</div></div><div class="pager">'+(page?button('prev',t[11]):'')+'<output aria-live="polite">'+(page+1)+' / '+list.length+'</output>'+(page<list.length-1?button('next',t[12]):'')+link('issue/'+i.id,t[13])+'</div></section>'
@@ -88,7 +88,7 @@ function detail(p){
  const related=articles.filter(a=>a.products?.includes(p.id))
  const family=articles.filter(a=>a.products?.some(id=>get(id)?.category===p.category))
  const lead=related[0]||family[0]
- return '<section class="profile">'+(p.image?'<img alt="" src="/'+p.image+'">':picture(lead?.art||'gift'))+'<div><small>'+esc(catName(p))+'</small><h1><bdi>'+link('brand/'+key(p.brand),esc(p.brand))+'</bdi></h1><h3><bdi>'+esc(p.name)+'</bdi></h3>'+heart(p)+(n?'<p>'+esc(n[L+1])+'</p><a rel="noopener noreferrer" href="'+n[0]+'">'+t[43]+' ↗</a>':'')+(catalog.linksEnabled?'<a id="out" class="pill" href="'+BeqvaFeed.productLink(p.id)+'">'+t[19]+'</a>':'<p>'+t[40]+'</p>')+'</div></section>'+(lead?'<h2>'+t[38]+'</h2>'+tiles((related.length?related:family).slice(0,3)):'')+feedback()+'<h2>'+w[2]+'</h2><div class="products">'+similar.map(product).join('')+'</div>'
+ return '<section class="profile">'+(p.image?'<img alt="" src="/'+p.image+'">':picture(['laptop-sleeve','bamboo-desk-organiser'].includes(p.id)?'amber':lead?.art==='amber'?'care':lead?.art||'gift'))+'<div><small>'+esc(catName(p))+'</small><h1><bdi>'+link('brand/'+key(p.brand),esc(p.brand))+'</bdi></h1><h3><bdi>'+esc(p.name)+'</bdi></h3>'+heart(p)+(n?'<p>'+esc(n[L+1])+'</p><a rel="noopener noreferrer" href="'+n[0]+'">'+t[43]+' ↗</a>':'')+(catalog.linksEnabled?'<a id="out" class="pill" href="'+BeqvaFeed.productLink(p.id)+'">'+t[19]+'</a>':'<p>'+t[40]+'</p>')+'</div></section>'+(lead?'<h2>'+t[38]+'</h2>'+tiles((related.length?related:family).slice(0,3)):'')+feedback()+'<h2>'+w[2]+'</h2><div class="products">'+similar.map(product).join('')+'</div>'
 }
 const ops=[
 'Haltbarkeit|Projektion|Duft|Preis-Leistung|Eigene Erfahrung|Nur eigene Produktfotos ohne Personen, persönliche Daten oder Werbung. Ich habe die Rechte.|Import zur Prüfung|Testumgebung',

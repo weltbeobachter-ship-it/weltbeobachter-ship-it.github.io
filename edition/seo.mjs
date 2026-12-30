@@ -36,8 +36,8 @@ export function generate(products,byId,store,html,reader){
  }
  const links=stories.map(([,,,titles],j)=>'<p>'+a('article/story-'+j,titles.split('|')[i])+'</p>')
  save('',editions[i][0],links.join('')+a('brands',words[i][0]),'WebPage')
- save('archive',ui[i][2],editions[i].map((x,j)=>a('issue/0'+(2-j),x)).join(' · '),'CollectionPage')
- for(const [j,x] of editions[i].entries())save('issue/0'+(2-j),x,(j?links.slice(3):links.slice(0,3)).join(''),'CollectionPage')
+ save('archive',ui[i][2],editions[i].map((x,j)=>a('issue/0'+(3-j),x)).join(' · '),'CollectionPage')
+ for(const [j,x] of editions[i].entries())save('issue/0'+(3-j),x,(j===0?links.slice(7):j===1?links.slice(0,3):links.slice(3,7)).join(''),'CollectionPage')
  stories.forEach(([,,,titles,...copy],j)=>{const title=titles.split('|')[i];save('article/story-'+j,title,'<p>'+esc(copy[i])+'</p>','Article',{headline:title,inLanguage:l,articleBody:copy[i],author:{'@type':'Organization',name:'BEQVA MAGAZIN'}})})
  save('brands',words[i][0],brands.map(b=>a('brand/'+key(b),b)).join(' · '),'CollectionPage')
  for(const b of brands){

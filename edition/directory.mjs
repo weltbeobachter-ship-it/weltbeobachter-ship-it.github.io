@@ -47,4 +47,10 @@ export const notes={
 'Bu formülde niasinamid ve traneksamik aside gliserin ve pantenol eşlik eder.',
 'Formuła łączy niacynamid i kwas traneksamowy z gliceryną oraz pantenolem.',
 'В формуле ниацинамид и транексамовая кислота сочетаются с глицерином и пантенолом.']}
-
+notes['beqva-jean-paul-gaultier-le-male-eau-de-toilette-75-ml']=['https://www.jeanpaulgaultier.com/us/en_US/p/range-le-male/le-male-eau-de-toilette-000000000065120122',
+'Im Eau de Toilette trifft kühle Minze auf Lavendel und warme Vanille. Beim Vergleich mit Le Parfum auf die genaue Bezeichnung achten.',
+'In the Eau de Toilette, cool mint meets lavender and warm vanilla. Check the concentration when comparing this bottle with Le Parfum.',
+'في نسخة أو دو تواليت يلتقي انتعاش النعناع بالخزامى ودفء الفانيليا. عند المقارنة مع لو بارفان انتبه إلى اسم الإصدار بجوار الحجم.',
+'Eau de Toilette sürümünde serin nane, lavanta ve sıcak vanilya buluşur. Le Parfum ile karşılaştırırken sürüm adına bakın.',
+'W wodzie toaletowej chłodna mięta spotyka lawendę i ciepłą wanilię. Przy porównaniu z Le Parfum sprawdź nazwę wersji.',
+'В туалетной воде прохлада мяты сочетается с лавандой и тёплой ванилью. При сравнении с Le Parfum уточните название версии.']
