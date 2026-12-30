@@ -22,6 +22,11 @@ for(const [engine,width] of [['webkit',390],['chromium',1366]]){
  assert.equal(await cards.count(),1)
  assert.equal(await cards.locator('a').getAttribute('href'),'https://world.openbeautyfacts.org/product/3616303440558')
  assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth))
+ for(const size of ['30ml','150ml','250ml','400ml']){
+ await p.locator('.tin a').getByText(size,{exact:true}).or(p.getByRole('link',{name:size,exact:true})).first().click()
+ assert.equal(await cards.count(),1)
+ assert((await cards.first().textContent()).includes(size+' · GTIN'))
+ }
  await p.reload();await p.waitForSelector('.codes article')
  console.log(lang,width,'OK')
  }

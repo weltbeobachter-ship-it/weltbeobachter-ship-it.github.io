@@ -1,3 +1,4 @@
+import {statementPreview} from './partners.mjs'
 import {printArt} from './print.mjs'
 import {portraits} from './directory.mjs'
 import {route,beauty,key,norm,specs,words,notes} from './directory.mjs'
@@ -158,7 +159,7 @@ async function admin(){
  const all=[...manager.docs,...base.filter(b=>!manager.docs.some(x=>x.id===b.id))]
  const row=all.find(x=>x.id===editing),d=row?.data||{},local=all.filter(x=>x.lang===lang),pub=row?.publish_at?new Date(row.publish_at):new Date()
  const metric=key=>manager.metrics.filter(x=>x.kind===key).reduce((s,x)=>s+x.hits,0)
- const inbox='<details><summary>'+ops[6]+' · JSON</summary><form id="bulk"><label>product / partner / offer / commission<textarea name="batch" required maxlength="45000"></textarea></label><button>'+ops[6]+'</button></form>'+(manager.intake||[]).map(x=>'<p dir="auto">'+esc([x.kind,x.code,x.brand,x.name,x.host,x.partner,x.url,x.eurCents].filter(Boolean).join(' · '))+'</p>').join('')+'</details>'
+ const inbox=statementPreview(manager.intake||[],L,esc)+'<details><summary>'+ops[6]+' · JSON</summary><form id="bulk"><label>product / partner / offer / commission<textarea name="batch" required maxlength="45000"></textarea></label><button>'+ops[6]+'</button></form>'+(manager.intake||[]).map(x=>'<p dir="auto">'+esc([x.kind,x.code,x.brand,x.name,x.host,x.partner,x.url,x.offer,x.report,x.eurCents].filter(v=>v!=null&&v!=='').join(' · '))+'</p>').join('')+'</details>'
  return '<h1>'+t[15]+'</h1>'+inbox+'<p>'+ad[12]+' '+metric('read')+' · '+ad[13]+' '+metric('click')+' · '+t[19]+' '+metric('store')+'</p><div class="desk"><aside>'+button('new','+ '+ad[15])+local.map(x=>button('edit:'+x.id,esc(x.data.title)+' · '+(x.publish_at?new Date(x.publish_at).toLocaleString(lang):x.revision?ad[5]:'BEQVA'))).join('')+'</aside><form id="editor">'+select(ad[0],'kind',[['article',ad[7]],['issue',t[9]],['category',ad[8]]],d.kind)+field(ad[1],'title','text',d.title)+'<label>'+ad[2]+'<textarea name="body" maxlength="12000">'+esc(d.body)+'</textarea></label><label>'+t[43]+'<input name="source" type="url" pattern="https://.*" value="'+esc(d.source)+'"></label>'+button('brief',ad[11])+select(ad[3],'art',art.map((x,i)=>[x,'0'+(i+1)]),d.art)+picture(d.art)+select(ad[8],'cat',[...cats.slice(0,sections[L].length).map((x,i)=>[i,x]),...local.filter(x=>!x.id.startsWith(prefix)&&x.kind==='category').map(x=>[x.id,x.data.title])],d.cat)+select(t[9],'issue',[['02','02'],['01','01'],...local.filter(x=>!x.id.startsWith(prefix)&&x.kind==='issue').map(x=>[x.id,x.data.title])],d.issue)+'<label>'+t[3]+'<input type="search" id="findProduct"><select multiple size="6" name="products">'+products.map(p=>'<option value="'+p.id+'" '+(d.products?.includes(p.id)?'selected':'')+'>'+esc(p.brand+' '+p.name)+'</option>').join('')+'</select></label>'+field(ad[4],'date','datetime-local',new Date(pub.getTime()-pub.getTimezoneOffset()*60000).toISOString().slice(0,16))+'<label><input type="checkbox" name="checked" value="yes">'+ad[9]+'</label><button value="draft">'+ad[5]+'</button><button class="pill" value="publish">'+ad[6]+'</button></form></div><h2>'+t[20]+' / '+ad[14]+'</h2>'+manager.queue.map(x=>'<blockquote>'+esc(x.target)+' · '+x.reports+' ⚑ '+('★'.repeat(x.stars||0))+extras(x)+'<p>'+esc(x.body)+'</p>'+(x.state==='pending'?button('approve:'+x.id,ad[10]):'')+button('delete:'+x.id,t[33])+'</blockquote>').join('')
 }
 async function render(){
@@ -187,7 +188,7 @@ async function render(){
  $('#main').innerHTML=out;document.title=($('#main h1')?.textContent||'BEQVA')+' · BEQVA MAGAZIN'
  if(kind==='labels'){
  const el=$('#gtins')
- try{sourceData??=await fetch('/labels.json').then(r=>r.json());if(el.isConnected){labels(el,sourceData.records,L,esc,norm);document.title=captions[L][0]+' · BEQVA MAGAZIN'}}
+ try{sourceData??=await fetch('/labels.json'+new URL(import.meta.url).search).then(r=>r.json());if(el.isConnected){labels(el,sourceData.records,L,esc,norm);document.title=captions[L][0]+' · BEQVA MAGAZIN'}}
  catch{el.textContent=t[48]}finally{el.removeAttribute('aria-busy')}
  }
  if($('#q')){$('#q').oninput=browse;for(const el of document.querySelectorAll('.filters select'))el.onchange=browse;browse();if(location.search)$('#q').focus()}

@@ -28,3 +28,12 @@ export function reconcile(rows){
  }
  return totals
 }
+export function statementPreview(rows,L,esc){
+ const titles=['Entwürfe · letzte 100 Einträge · keine Auszahlung','Drafts · latest 100 entries · not a payout','مسودات ضمن آخر 100 سجل · لا تمثل دفعة مالية','Taslaklar · son 100 kayıt · ödeme değil','Wersje robocze · ostatnie 100 wpisów · nie wypłata','Черновики · последние 100 записей · не выплата']
+ if(!rows.some(x=>x.kind==='commission'))return ''
+ try{
+ const sums=reconcile(rows)
+ const money=new Intl.NumberFormat(['de','en','ar','tr','pl','ru'][L],{style:'currency',currency:'EUR'})
+ return '<aside><strong>'+titles[L]+'</strong>'+Array.from(sums,([code,total])=>'<p><bdi>'+esc(code)+'</bdi> · '+money.format(total/100)+'</p>').join('')+'</aside>'
+ }catch{return '<p role="alert">'+['Bericht prüfen','Check statement','تحقق من التقرير','Raporu kontrol edin','Sprawdź raport','Проверьте отчёт'][L]+'</p>'}
+}

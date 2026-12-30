@@ -15,3 +15,12 @@ test('statement reversals and duplicate references',()=>{
  assert.equal(reconcile([r,{...r,code:'2',eurCents:-10}]).get('a'),0)
  assert.throws(()=>reconcile([r,r]))
 })
+import {statementPreview} from '../partners.mjs'
+test('statement preview stays hidden without data and never totals duplicate codes',()=>{
+ const r={kind:'commission',report:'test',code:'1',offer:'a',eurCents:321}
+ for(let i=0;i<6;i++){
+ assert.equal(statementPreview([],i,String),'')
+ assert.match(statementPreview([r],i,String),/<aside>/)
+ assert.match(statementPreview([r,r],i,String),/role="alert"/)
+ }
+})
