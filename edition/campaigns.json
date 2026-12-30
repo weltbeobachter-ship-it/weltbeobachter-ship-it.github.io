@@ -1717,5 +1717,167 @@
     "digest": "92ee178adfe33438a2d4072312a3530c2afc1689fb691feb4ba32e83a8de09c2",
     "path": "art/products/92ee178adfe33438a2d4.webp",
     "review": "original-editorial-only"
+  },
+  "beqva-yves-saint-laurent-y-for-men-eau-de-parfum-100-ml": {
+    "name": "Y For Men Eau de Parfum · 100 ml",
+    "brand": "Yves Saint Laurent",
+    "source": "fadc33f7a786e2a4c6549e9a960fc11fef3406754b3ba3dcfe058bbb3d6d2add",
+    "panel": 0,
+    "digest": "248b46bc2a40ad3a86ffab2ee656300a1224df700e86a58cef8e873e1dd8f7c1",
+    "path": "art/products/248b46bc2a40ad3a86ff.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-yves-saint-laurent-libre-berry-crush-eau-de-parfum-30-ml": {
+    "name": "Libre Berry Crush Eau de Parfum · 30 ml",
+    "brand": "Yves Saint Laurent",
+    "source": "fadc33f7a786e2a4c6549e9a960fc11fef3406754b3ba3dcfe058bbb3d6d2add",
+    "panel": 1,
+    "digest": "6d43ab18d3b6ed43bf23089fcfd82f3c9f35f7c1328c00bdadc4661715715e89",
+    "path": "art/products/6d43ab18d3b6ed43bf23.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-lanc-me-miracle-eau-de-parfum-30-ml": {
+    "name": "Miracle Eau de Parfum · 30 ml",
+    "brand": "Lancôme",
+    "source": "fadc33f7a786e2a4c6549e9a960fc11fef3406754b3ba3dcfe058bbb3d6d2add",
+    "panel": 2,
+    "digest": "1a455b9244650708a84c7ba8117bf4d8c1ca869859b5ec7b2003eb2e9e989211",
+    "path": "art/products/1a455b9244650708a84c.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-yves-saint-laurent-libre-l-eau-nue-parfum-50-ml": {
+    "name": "Libre L'Eau Nue Parfum · 50 ml",
+    "brand": "Yves Saint Laurent",
+    "source": "fadc33f7a786e2a4c6549e9a960fc11fef3406754b3ba3dcfe058bbb3d6d2add",
+    "panel": 3,
+    "digest": "7af728a957a69c460d8ad47b124de6da7c32feb9fec792687b3c959dc743a5dc",
+    "path": "art/products/7af728a957a69c460d8a.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-yves-saint-laurent-libre-le-parfum-eau-de-parfum-30-ml": {
+    "name": "Libre Le Parfum Eau de Parfum · 30 ml",
+    "brand": "Yves Saint Laurent",
+    "source": "8cb06eff034f2da66f77b7f2fded96a4b1985319dfc5e39428b94d08800fb3de",
+    "panel": 0,
+    "digest": "a46514814af238a013c46056fd327f636b205f3870ef8a66bf817db2482879ee",
+    "path": "art/products/a46514814af238a013c4.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-giorgio-armani-emporio-armani-because-it-s-you-eau-de-parfum-100-ml": {
+    "name": "Emporio Armani Because it’s You Eau de Parfum · 100 ml",
+    "brand": "Giorgio Armani",
+    "source": "8cb06eff034f2da66f77b7f2fded96a4b1985319dfc5e39428b94d08800fb3de",
+    "panel": 1,
+    "digest": "5d1b822becdab6b245857d74dc9f131c70f3ea48ca8e51d43fd6af73d13223cd",
+    "path": "art/products/5d1b822becdab6b24585.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-yves-saint-laurent-la-nuit-de-l-homme-eau-de-toilette-60-ml": {
+    "name": "La Nuit de L'Homme Eau de Toilette · 60 ml",
+    "brand": "Yves Saint Laurent",
+    "source": "8cb06eff034f2da66f77b7f2fded96a4b1985319dfc5e39428b94d08800fb3de",
+    "panel": 2,
+    "digest": "392c6a2289581bdb3e95bff7f534fc120571ad134d9faf349d59021d7602dc25",
+    "path": "art/products/392c6a2289581bdb3e95.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-giorgio-armani-s-intense-refillable-eau-de-parfum-100-ml": {
+    "name": "Sì Intense Refillable Eau de Parfum · 100 ml",
+    "brand": "Giorgio Armani",
+    "source": "8cb06eff034f2da66f77b7f2fded96a4b1985319dfc5e39428b94d08800fb3de",
+    "panel": 3,
+    "digest": "0826edf260ef2ed56d17b0567866ca9152dff30b75d2fdf7360cd364e3e28f42",
+    "path": "art/products/0826edf260ef2ed56d17.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-giorgio-armani-emporio-armani-stronger-with-you-powerfully-eau-de-parfum-100-ml": {
+    "name": "Emporio Armani Stronger with You Powerfully Eau de Parfum · 100 ml",
+    "brand": "Giorgio Armani",
+    "source": "fc464dd2cc67f0d0ed36a09440491fb9e932441735097576adaaad5da681df39",
+    "panel": 0,
+    "digest": "a797faa6c72a45989f5422ecaabfd8a19021c70a603d084192de1562e0670e5f",
+    "path": "art/products/a797faa6c72a45989f54.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-yves-saint-laurent-l-homme-eau-de-toilette-100-ml": {
+    "name": "L'Homme Eau de Toilette · 100 ml",
+    "brand": "Yves Saint Laurent",
+    "source": "fc464dd2cc67f0d0ed36a09440491fb9e932441735097576adaaad5da681df39",
+    "panel": 1,
+    "digest": "a1e689d800a74e7fc2e1e3b917ca6eab1c843f629035250c5e4b6a7b0aaa67ef",
+    "path": "art/products/a1e689d800a74e7fc2e1.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-mugler-angel-fantasm-refillable-eau-de-parfum-25-ml": {
+    "name": "Angel Fantasm Refillable Eau de Parfum · 25 ml",
+    "brand": "Mugler",
+    "source": "fc464dd2cc67f0d0ed36a09440491fb9e932441735097576adaaad5da681df39",
+    "panel": 2,
+    "digest": "565983a72542d5708d525791f567bad0aa87e70fdaed0890460014126e06935b",
+    "path": "art/products/565983a72542d5708d52.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-jean-paul-gaultier-scandal-elixir-parfum-for-him-parfum-50-ml": {
+    "name": "Scandal Elixir Parfum for Him Parfum · 50 ml",
+    "brand": "Jean Paul Gaultier",
+    "source": "fc464dd2cc67f0d0ed36a09440491fb9e932441735097576adaaad5da681df39",
+    "panel": 3,
+    "digest": "5ddde78ff9617e9f37b0b7afe683f76be5642e00f22dcd0f2f24edf59cc6b418",
+    "path": "art/products/5ddde78ff9617e9f37b0.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-rabanne-olymp-a-parfum-30-ml": {
+    "name": "Olympéa Parfum · 30 ml",
+    "brand": "Rabanne",
+    "source": "807886af0e0d41014afb139e1007dae9d968ab247f3d3d57df94fcb4a7cf14cc",
+    "panel": 0,
+    "digest": "85a6a83293371c4cb897051669be4573c199b372d4ef106a303ffc86973b858b",
+    "path": "art/products/85a6a83293371c4cb897.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-rabanne-olymp-a-absolu-parfum-80-ml": {
+    "name": "Olympéa Absolu Parfum · 80 ml",
+    "brand": "Rabanne",
+    "source": "807886af0e0d41014afb139e1007dae9d968ab247f3d3d57df94fcb4a7cf14cc",
+    "panel": 1,
+    "digest": "505a47ba5528fde17b84ef5c58e8c3fe104910c586d894a6ca3e4d5e695fb30c",
+    "path": "art/products/505a47ba5528fde17b84.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-chlo-nomade-jasmin-naturelle-intense-eau-de-parfum-50-ml": {
+    "name": "Nomade Jasmin Naturelle Intense Eau de Parfum · 50 ml",
+    "brand": "Chloé",
+    "source": "807886af0e0d41014afb139e1007dae9d968ab247f3d3d57df94fcb4a7cf14cc",
+    "panel": 2,
+    "digest": "0e965b015c9a5acf1606dd5e7643df9c3a06042470735ecdd946a3688c159cea",
+    "path": "art/products/0e965b015c9a5acf1606.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-mugler-angel-stellar-eau-de-parfum-100-ml": {
+    "name": "Angel Stellar Eau de Parfum · 100 ml",
+    "brand": "Mugler",
+    "source": "0c86cf1de435a09212e18ffbb36323c5323c245a502c7ec3d11fff92fd5248d0",
+    "panel": 0,
+    "digest": "b73f867662ba924f87c1c192e365aae87f949de2bf4ebb65b6bf896c1031b554",
+    "path": "art/products/b73f867662ba924f87c1.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-rabanne-olymp-a-flora-eau-de-parfum-30-ml": {
+    "name": "Olympéa Flora Eau de Parfum · 30 ml",
+    "brand": "Rabanne",
+    "source": "0c86cf1de435a09212e18ffbb36323c5323c245a502c7ec3d11fff92fd5248d0",
+    "panel": 2,
+    "digest": "9ff3d5973b4d2a1385041a64f796364bad06693a68964ebe52a8a10be9e8dc6e",
+    "path": "art/products/9ff3d5973b4d2a138504.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-givenchy-irr-sistible-nectar-eau-de-parfum-50-ml": {
+    "name": "Irrésistible Nectar Eau de Parfum · 50 ml",
+    "brand": "Givenchy",
+    "source": "0c86cf1de435a09212e18ffbb36323c5323c245a502c7ec3d11fff92fd5248d0",
+    "panel": 3,
+    "digest": "3376d6a19f993fab69289a1b893971c65c63279a46da1eefb2d2d701aa45a8f6",
+    "path": "art/products/3376d6a19f993fab6928.webp",
+    "review": "original-editorial-only"
   }
 }
