@@ -1681,5 +1681,41 @@
     "digest": "bd373d5088417bcf43f283b0f2fe4fbe7c7deaf5a024f2b350fdf2fd0a88f092",
     "path": "art/products/bd373d5088417bcf43f2.webp",
     "review": "original-editorial-only"
+  },
+  "beqva-beauty-of-joseon-ground-rice-and-honey-glow-mask-gesichtsmaske-150-ml": {
+    "name": "Ground Rice and Honey Glow Mask Gesichtsmaske · 150 ml",
+    "brand": "Beauty of Joseon",
+    "source": "b84e100bbeae02b251399ea3c1d09e812ed80628826065efbd1644b5ede662ee",
+    "panel": 1,
+    "digest": "f5d4e9ce4592aaea83f846d1d1fabacf5e56a23d8c4094ef6671bd3fe61cdeba",
+    "path": "art/products/f5d4e9ce4592aaea83f8.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-beauty-of-joseon-red-bean-refreshing-pore-mask-gesichtsmaske-140-ml": {
+    "name": "Red Bean Refreshing Pore Mask Gesichtsmaske · 140 ml",
+    "brand": "Beauty of Joseon",
+    "source": "b84e100bbeae02b251399ea3c1d09e812ed80628826065efbd1644b5ede662ee",
+    "panel": 2,
+    "digest": "22fe9f6d241186686a9490661c1dc4577f3b7f1100ec858480b00e644a1e54f8",
+    "path": "art/products/22fe9f6d241186686a94.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-beauty-of-joseon-radiance-cleansing-balm-reinigungsschaum-100-ml": {
+    "name": "Radiance Cleansing Balm Reinigungsschaum · 100 ml",
+    "brand": "Beauty of Joseon",
+    "source": "b84e100bbeae02b251399ea3c1d09e812ed80628826065efbd1644b5ede662ee",
+    "panel": 3,
+    "digest": "a0b784060209475e853e868044b53979068cb9665980bf23bdb7924467902bc4",
+    "path": "art/products/a0b784060209475e853e.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-cosrx-the-retinol-0-5-oil-gesichts-l-20-ml": {
+    "name": "The Retinol 0.5 Oil Gesichtsöl · 20 ml",
+    "brand": "COSRX",
+    "source": "4fa47e28543485bc42bb14365536f608e8ce3cfb204980616342b9f13aa9bbc9",
+    "panel": 2,
+    "digest": "92ee178adfe33438a2d4072312a3530c2afc1689fb691feb4ba32e83a8de09c2",
+    "path": "art/products/92ee178adfe33438a2d4.webp",
+    "review": "original-editorial-only"
   }
 }
