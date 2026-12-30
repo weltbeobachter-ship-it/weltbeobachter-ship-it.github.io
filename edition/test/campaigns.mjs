@@ -19,7 +19,7 @@ try{
  assert.equal(new URL(await img.getAttribute('src'),site).pathname,'/'+r.path)
  assert.equal(await p.locator('.profile h3').first().textContent(),r.name)
  await img.scrollIntoViewIfNeeded()
- assert(await img.evaluate(async e=>{await e.decode();return e.naturalWidth>=580&&e.naturalWidth===e.naturalHeight&&e.getBoundingClientRect().width>100}))
+ await p.waitForFunction(()=>document.querySelector(".profile img.campaign")?.naturalWidth>0,null,{timeout:8500}).catch(async()=>{throw Error(id+" "+await img.getAttribute("src"))});assert(await img.evaluate(e=>{return e.naturalWidth>=580&&e.naturalWidth===e.naturalHeight&&e.getBoundingClientRect().width>100}))
  const response=await ctx.request.get(new URL(await img.getAttribute('src'),site).href)
  assert.equal(createHash('sha256').update(await response.body()).digest('hex'),r.digest)
  }
