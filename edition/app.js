@@ -2,6 +2,11 @@ import {langs,ui,sections,art,editions,stories} from './content.mjs'
 import {createClient} from '@supabase/supabase-js'
 const db=PUBLIC_READER?null:createClient(CONFIG.url,CONFIG.publishableKey,{auth:{persistSession:false,detectSessionInUrl:false}})
 const $=q=>document.querySelector(q),esc=x=>String(x??'').replace(/[<>&"']/g,c=>'&#'+c.charCodeAt(0)+';')
+const requested=location.pathname.split('/')[1]
+if(langs.includes(requested)){
+ document.documentElement.lang=requested
+ document.documentElement.dir=requested==='ar'?'rtl':'ltr'
+}
 const L=langs.indexOf(document.documentElement.lang),lang=langs[L],t=ui[L],rtl=L===2,root='/'+lang+'/'
 const link=(id='',text='',cls='')=>'<a class="'+cls+'" href="'+root+id+'">'+text+'</a>'
 const button=(id,label,cls='')=>'<button type="button" class="'+cls+'" data-act="'+id+'">'+label+'</button>'

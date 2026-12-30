@@ -6,6 +6,10 @@ try{
  const page=await browser.newPage()
  const external=[]
  page.on('request',req=>{if(!req.url().startsWith('http://127.0.0.1:48172/'))external.push(req.url())})
+ await page.route('**/ar/book/02',route=>route.fulfill({path:'dist/index.html',contentType:'text/html'}))
+ await page.goto('http://127.0.0.1:48172/ar/book/02')
+ await page.waitForSelector('.spread',{timeout:3500})
+ assert.equal(await page.locator('html').getAttribute('dir'),'rtl')
  for(const lang of langs){
  await page.goto('http://127.0.0.1:48172/'+lang+'/')
  await page.click('.cover .pill',{timeout:3000});await page.click('[data-act=next]')
