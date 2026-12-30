@@ -1,3 +1,4 @@
+import art from './muse-art.json' with {type:'json'}
 export const captions=[
 'Barcode-Verzeichnis|Produkt, Marke oder GTIN|Offene Community-Daten. Namen und Mengen können je nach Variante abweichen. Vor der Verwendung das Etikett prüfen.|Quelle ansehen|Alle Marken|Mehr anzeigen|Daten herunterladen|Keine Treffer',
 'Barcode directory|Product, brand or GTIN|Open community data. Names and quantities may differ by version. Check the package before use.|View source|All brands|Show more|Download data|No matches',
@@ -20,7 +21,7 @@ export function labels(host,rows,L,esc,norm){
  const words=norm(q.value).split(' ')
  const items=rows.filter(([code,brand,name,size])=>(!b.value||b.value===brand)&&words.every(w=>norm([code,brand,name,size].join(' ')).includes(w)))
  status.textContent=items.length?items.length+' / '+rows.length:c[7]
- list.innerHTML=items.slice(0,n).map(([code,brand,name,size])=>'<article><small dir="auto">'+esc(brand)+'</small><h3 dir="auto">'+esc(name)+'</h3><bdi>'+esc(size)+' · GTIN '+esc(code)+'</bdi><p><a rel="noreferrer" href="https://world.openbeautyfacts.org/product/'+encodeURIComponent(code)+'">'+c[3]+' ↗</a></p></article>').join('')
+ list.innerHTML=items.slice(0,n).map(([code,brand,name,size])=>'<article>'+(Object.hasOwn(art,code)&&/^\d{8,14}$/.test(code)?'<a href="?gtin='+code+'"><img loading="lazy" decoding="async" style="width:100%;height:auto" width="1024" height="1024" src="/art/muse/obf-'+code+'.webp" alt="'+esc(brand+' '+name+' '+size)+'"></a>':'')+'<small dir="auto">'+esc(brand)+'</small><h3 dir="auto">'+esc(name)+'</h3><bdi>'+esc(size)+' · GTIN '+esc(code)+'</bdi><p><a rel="noreferrer" href="https://world.openbeautyfacts.org/product/'+encodeURIComponent(code)+'">'+c[3]+' ↗</a></p></article>').join('')
  more.hidden=n>=items.length
  }
  host.querySelectorAll('.tin a').forEach(el=>el.onclick=e=>{if(e.ctrlKey||e.metaKey)return;e.preventDefault();e.stopPropagation();q.value=new URL(el.href).searchParams.get('gtin');b.value='';history.replaceState({},'',el.href);n=24;show();status.scrollIntoView({block:'center'})})
