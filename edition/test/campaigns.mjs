@@ -16,11 +16,11 @@ try{
  await p.goto(site+'/ar/product/'+route(id),{waitUntil:'domcontentloaded'})
  const img=p.locator('.profile img.campaign')
  await img.waitFor()
- assert.equal(await img.getAttribute('src'),'/'+r.path)
+ assert.equal(new URL(await img.getAttribute('src'),site).pathname,'/'+r.path)
  assert.equal(await p.locator('.profile h3').first().textContent(),r.name)
  await img.scrollIntoViewIfNeeded()
  assert(await img.evaluate(async e=>{await e.decode();return e.naturalWidth>=580&&e.naturalWidth===e.naturalHeight&&e.getBoundingClientRect().width>100}))
- const response=await ctx.request.get(site+'/'+r.path)
+ const response=await ctx.request.get(new URL(await img.getAttribute('src'),site).href)
  assert.equal(createHash('sha256').update(await response.body()).digest('hex'),r.digest)
  }
  }))
