@@ -3328,5 +3328,122 @@
     "digest": "c85a782376dd47a07ad5befc808725706b8794af1397632006e85c9a9336aa72",
     "path": "art/products/c85a782376dd47a07ad5.webp",
     "review": "original-editorial-only"
+  },
+  "beqva-clinique-moisture-surge-100h-auto-replenishing-hydrator-30-ml": {
+    "name": "Moisture Surge 100H Auto Replenishing Hydrator · 30 ml",
+    "brand": "Clinique",
+    "source": "678e97791d9c719a9324b882914a2a51c81dc386a64627dc7eb4cdf14606dfbd",
+    "panel": 0,
+    "digest": "a2c584ca30f4d896127cffff0cc2bc39c631cf4888870ed83454ab1685cda823",
+    "path": "art/products/a2c584ca30f4d896127c.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-benefit-cosmetics-badgal-bang-mascara-8-5-g-braun": {
+    "name": "BADgal BANG! Mascara · 8.5 g · Braun",
+    "brand": "Benefit Cosmetics",
+    "source": "678e97791d9c719a9324b882914a2a51c81dc386a64627dc7eb4cdf14606dfbd",
+    "panel": 1,
+    "digest": "a886b907648b1d6355aa7c9428c3f37c06d8ee87066895cbcb4596cb6f19e227",
+    "path": "art/products/a886b907648b1d6355aa.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-benefit-cosmetics-badgal-bang-mascara-mini-mascara-4-g-schwarz": {
+    "name": "BADgal BANG! Mascara Mini Mascara · 4 g · Schwarz",
+    "brand": "Benefit Cosmetics",
+    "source": "678e97791d9c719a9324b882914a2a51c81dc386a64627dc7eb4cdf14606dfbd",
+    "panel": 2,
+    "digest": "f6c85ddcc811ba6f2887be45742b95a7cfa820ed599f7489092eb76f9957e036",
+    "path": "art/products/f6c85ddcc811ba6f2887.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-bioderma-sensibio-h2o-ar-250-ml": {
+    "name": "Sensibio H2O AR - Anti-Rötungen Mizellenwasser, sanft reinigend Make-up Entferner · 250 ml",
+    "brand": "Bioderma",
+    "source": "678e97791d9c719a9324b882914a2a51c81dc386a64627dc7eb4cdf14606dfbd",
+    "panel": 3,
+    "digest": "5008a8193ba07b943b0183fba93cea137f6aac1efc60735506c6fa751ae3c4df",
+    "path": "art/products/5008a8193ba07b943b01.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-k-rastase-genesis-s-rum-anti-chute-fortifiant-haarserum-90-ml": {
+    "name": "Genesis Sérum Anti-Chute Fortifiant Haarserum · 90 ml",
+    "brand": "Kérastase",
+    "source": "31de0247400be64b4b4838ed15048f85be51cd1f0395afb2fd814ad5dd80fa88",
+    "panel": 0,
+    "digest": "f39f7b59fc6dbce5a253cd9d97b9ffd78fd0448b05309027af7e5f51cb9f5cfd",
+    "path": "art/products/f39f7b59fc6dbce5a253.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-k-rastase-genesis-bain-hydra-fortifiant-haarshampoo-250-ml": {
+    "name": "Genesis Bain Hydra-Fortifiant Haarshampoo · 250 ml",
+    "brand": "Kérastase",
+    "source": "31de0247400be64b4b4838ed15048f85be51cd1f0395afb2fd814ad5dd80fa88",
+    "panel": 1,
+    "digest": "3b60b64e2d42488725259fe4567cb2021378c6da3f59db722523406d467edb58",
+    "path": "art/products/3b60b64e2d4248872525.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-l-or-al-professionnel-paris-absolut-repair-molecular-haarshampoo-300-ml": {
+    "name": "Absolut Repair Molecular Haarshampoo · 300 ml",
+    "brand": "L'Oréal Professionnel Paris",
+    "source": "31de0247400be64b4b4838ed15048f85be51cd1f0395afb2fd814ad5dd80fa88",
+    "panel": 2,
+    "digest": "76788e1a892fe513f7f629076f8e995e47686a33c774dd7ec646b55e89d8b204",
+    "path": "art/products/76788e1a892fe513f7f6.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-est-e-lauder-double-wear-stay-in-place-makeup-spf10-30-ml-nr-1w2-sand": {
+    "name": "Double Wear Stay-in-place Makeup SPF10 · 30 ml · Nr. 1W2 - Sand",
+    "brand": "Estée Lauder",
+    "source": "fd992a40ee1c2bed622b8fae03d2952437f82cd0381a90e5d6f66bed52218281",
+    "panel": 0,
+    "digest": "54a3e6e9c79d1978713e611a7b8fc25dd15401bd8001508e9b4a1ff8cbb4924b",
+    "path": "art/products/54a3e6e9c79d1978713e.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-est-e-lauder-double-wear-stay-in-place-concealer-concealer-12-ml-nr-2n": {
+    "name": "Double Wear Stay-In-Place Concealer · 12 ml · Nr. 2N",
+    "brand": "Estée Lauder",
+    "source": "fd992a40ee1c2bed622b8fae03d2952437f82cd0381a90e5d6f66bed52218281",
+    "panel": 1,
+    "digest": "dd430b74144c209df0873aeb79cb4e9f7e76138a0d307f80d787cf7706165601",
+    "path": "art/products/dd430b74144c209df087.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-l-or-al-paris-infaillible-32h-fresh-wear-30-ml-nr-100-linen": {
+    "name": "Infaillible 32H Fresh Wear · 30 ml · Nr. 100 - Linen",
+    "brand": "L'Oréal Paris",
+    "source": "fd992a40ee1c2bed622b8fae03d2952437f82cd0381a90e5d6f66bed52218281",
+    "panel": 2,
+    "digest": "31dc13b35167dec4229fa9aef454f9bfbba07c214d5898e1dbd6ab16e5738f02",
+    "path": "art/products/31dc13b35167dec4229f.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-clinique-take-the-day-off-cleansing-balm-reinigungsbalsam-125-ml": {
+    "name": "Take The Day Off Cleansing Balm Reinigungsbalsam · 125 ml",
+    "brand": "Clinique",
+    "source": "916e93aacf08e06354b81a897d217fd2e538871542982ca35ed854e79b92987f",
+    "panel": 1,
+    "digest": "dd9c76ffb28a85de0c5489a9ad9dad9cf8beb379826227c01f0fd5c71a9cc045",
+    "path": "art/products/dd9c76ffb28a85de0c54.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-clinique-take-the-day-off-augenmake-up-entferner-125-ml": {
+    "name": "Take The Day Off Augenmake-up Entferner · 125 ml",
+    "brand": "Clinique",
+    "source": "916e93aacf08e06354b81a897d217fd2e538871542982ca35ed854e79b92987f",
+    "panel": 2,
+    "digest": "42672c7946a2e0e9a86a5e5a445753d7ca5f98d5bf129f07b4223bc2c7d5902e",
+    "path": "art/products/42672c7946a2e0e9a86a.webp",
+    "review": "original-editorial-only"
+  },
+  "foldable-valet-tray": {
+    "name": "Low pH Good Morning · 150 ml",
+    "brand": "COSRX",
+    "source": "916e93aacf08e06354b81a897d217fd2e538871542982ca35ed854e79b92987f",
+    "panel": 3,
+    "digest": "a868c1333d9a300b148539e84f3759e427cd1ce3f22611da8f05f003924b9c02",
+    "path": "art/products/a868c1333d9a300b1485.webp",
+    "review": "original-editorial-only"
   }
 }
