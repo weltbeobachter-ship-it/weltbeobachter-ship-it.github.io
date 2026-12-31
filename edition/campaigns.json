@@ -2626,5 +2626,239 @@
     "digest": "697403b340055cb609fdec2f459e5fe22375e0b84f5c51b6f9b93aa0957fe232",
     "path": "art/products/697403b340055cb609fd.webp",
     "review": "original-editorial-only"
+  },
+  "beqva-cacharel-loulou-eau-de-parfum-50-ml": {
+    "name": "LouLou Eau de Parfum · 50 ml",
+    "brand": "Cacharel",
+    "source": "84e49ae8a33ef2fc02e444c8010078a73940a44bf89cb8e6f985f9fd889303e9",
+    "panel": 0,
+    "digest": "fb56d9c912b29df8ccdb8d129d3203ba258ca0aa12fd0be1903bacd913216d33",
+    "path": "art/products/fb56d9c912b29df8ccdb.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-shiseido-vital-perfection-uplifting-firming-advanced-cream-50-ml": {
+    "name": "Vital Perfection Uplifting & Firming Advanced Cream · 50 ml",
+    "brand": "Shiseido",
+    "source": "84e49ae8a33ef2fc02e444c8010078a73940a44bf89cb8e6f985f9fd889303e9",
+    "panel": 1,
+    "digest": "dbb4c60f32012a2de68abfa1d6d5d76160f9d92a2915ab0ac849e10dc0a8f761",
+    "path": "art/products/dbb4c60f32012a2de68a.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-cacharel-yes-i-am-eau-de-parfum-50-ml": {
+    "name": "Yes I Am Eau de Parfum · 50 ml",
+    "brand": "Cacharel",
+    "source": "84e49ae8a33ef2fc02e444c8010078a73940a44bf89cb8e6f985f9fd889303e9",
+    "panel": 2,
+    "digest": "a00a01a3338d1927281a28bf18078ec238147a2f010ac2ffa6a8482b57e00956",
+    "path": "art/products/a00a01a3338d1927281a.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-revlon-professional-equave-anti-brassiness-instant-detangling-conditioner-200-ml": {
+    "name": "Equave Anti-Brassiness Instant Detangling Conditioner · 200 ml",
+    "brand": "Revlon Professional",
+    "source": "84e49ae8a33ef2fc02e444c8010078a73940a44bf89cb8e6f985f9fd889303e9",
+    "panel": 3,
+    "digest": "bee3c91239b8736aed188513af7e4ab0f55d9f52d88ee66594971bb8f3919be3",
+    "path": "art/products/bee3c91239b8736aed18.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-goldwell-stylesign-texture-formgebende-cr-me-stylingcreme-75-ml": {
+    "name": "Stylesign Texture Formgebende Crème Stylingcreme · 75 ml",
+    "brand": "Goldwell",
+    "source": "05563a81d918fafc9117e85cc9b3991229cd44a6c211820b063345e5541c5377",
+    "panel": 0,
+    "digest": "984b951863da8ea222ca764501992b9c7c8869da8298d85e7a26a9d249c2fe26",
+    "path": "art/products/984b951863da8ea222ca.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-weleda-birke-cellulite-l-k-rper-l-200-ml": {
+    "name": "Birke Cellulite-Öl Körperöl · 200 ml",
+    "brand": "Weleda",
+    "source": "05563a81d918fafc9117e85cc9b3991229cd44a6c211820b063345e5541c5377",
+    "panel": 1,
+    "digest": "e6185ec704c586284ae74ceddcf137cc6aab65acf82c44e84e2c76792cc1d4ea",
+    "path": "art/products/e6185ec704c586284ae7.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-kenzo-world-eau-de-parfum-50-ml": {
+    "name": "World Eau de Parfum · 50 ml",
+    "brand": "Kenzo",
+    "source": "05563a81d918fafc9117e85cc9b3991229cd44a6c211820b063345e5541c5377",
+    "panel": 2,
+    "digest": "6c38d1ded115ec5c9a93e92e89c1f98278b0624bbde2136f70b6c0134e563c15",
+    "path": "art/products/6c38d1ded115ec5c9a93.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-bioderma-pigmentbio-sensitive-areas-75-ml": {
+    "name": "Pigmentbio Sensitive Areas · 75 ml",
+    "brand": "Bioderma",
+    "source": "bdf63f379d1665ac743c2c8c77fad9c190b9d7f629107fd46a0b6d2e91bfbd26",
+    "panel": 0,
+    "digest": "28379aadfa561d39e61ce1340eec5b2358eea4d94c02870b89d0641376d5376d",
+    "path": "art/products/28379aadfa561d39e61c.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-herm-s-24-faubourg-eau-de-parfum-50-ml": {
+    "name": "24 Faubourg Eau de Parfum · 50 ml",
+    "brand": "Hermès",
+    "source": "bdf63f379d1665ac743c2c8c77fad9c190b9d7f629107fd46a0b6d2e91bfbd26",
+    "panel": 1,
+    "digest": "01018a143dd3adcb77d68e4c2decd33a014fe31b4bfccc80ce9fc052baeb6254",
+    "path": "art/products/01018a143dd3adcb77d6.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-weleda-granatapfel-regenerations-l-k-rper-l-100-ml": {
+    "name": "Granatapfel Regenerations-Öl Körperöl · 100 ml",
+    "brand": "Weleda",
+    "source": "bdf63f379d1665ac743c2c8c77fad9c190b9d7f629107fd46a0b6d2e91bfbd26",
+    "panel": 2,
+    "digest": "86f32f1ed7456786832a28331b36d74af1c2969bd508fdb99ff88e1cf5713d25",
+    "path": "art/products/86f32f1ed7456786832a.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-weleda-for-men-feuchtigkeitscreme-30-ml": {
+    "name": "For Men Feuchtigkeitscreme · 30 ml",
+    "brand": "Weleda",
+    "source": "bdf63f379d1665ac743c2c8c77fad9c190b9d7f629107fd46a0b6d2e91bfbd26",
+    "panel": 3,
+    "digest": "f6efcb0dbb8e0482eaf70e129231d1fb4648a9187ecb867846d91f7bfcf6f512",
+    "path": "art/products/f6efcb0dbb8e0482eaf7.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-revlon-professional-equave-sun-protection-instant-detangling-conditioner-100-ml": {
+    "name": "Equave Sun Protection Instant Detangling Conditioner · 100 ml",
+    "brand": "Revlon Professional",
+    "source": "e65eee740f5c8aaed655fb47da2a5c2a1554480f21ee5bc0b47f5103c820465f",
+    "panel": 0,
+    "digest": "ea2aa860e960ef2ab226f937b4f96a150c6f674ad4322df735d969720b4f5071",
+    "path": "art/products/ea2aa860e960ef2ab226.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-weleda-skin-food-k-rpercreme-75-ml": {
+    "name": "Skin Food Körpercreme · 75 ml",
+    "brand": "Weleda",
+    "source": "e65eee740f5c8aaed655fb47da2a5c2a1554480f21ee5bc0b47f5103c820465f",
+    "panel": 1,
+    "digest": "78938f5df7e1d3c719ac3d14f78f1a1f572f31a387b06be7f581a02dd3e03461",
+    "path": "art/products/78938f5df7e1d3c719ac.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-herm-s-eau-des-merveilles-eau-de-toilette-100-ml": {
+    "name": "Eau des Merveilles Eau de Toilette · 100 ml",
+    "brand": "Hermès",
+    "source": "e65eee740f5c8aaed655fb47da2a5c2a1554480f21ee5bc0b47f5103c820465f",
+    "panel": 2,
+    "digest": "04b2e2e8e9701fecf57952ee9ed0455b428cf0bfcaac8709e4534ab5d8a80995",
+    "path": "art/products/04b2e2e8e9701fecf579.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-salvatore-ferragamo-amo-ferragamo-eau-de-parfum-30-ml": {
+    "name": "Amo Ferragamo Eau de Parfum · 30 ml",
+    "brand": "Salvatore Ferragamo",
+    "source": "10cd33cc78a3efb5b4965a0877e761bc203c8f9c56eaa33f9ed0fb5748978303",
+    "panel": 0,
+    "digest": "5f06f978800858edc4abee3696b478cac909a037465d92ecf6ef841803b4ead3",
+    "path": "art/products/5f06f978800858edc4ab.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-goldwell-stylesign-texture-trockenes-spray-wachs-haargel-150-ml": {
+    "name": "Stylesign Texture Trockenes Spray Wachs Haargel · 150 ml",
+    "brand": "Goldwell",
+    "source": "10cd33cc78a3efb5b4965a0877e761bc203c8f9c56eaa33f9ed0fb5748978303",
+    "panel": 1,
+    "digest": "47214dc30a335f335c810efbde4c2a30c71ca11fb8aeb81786b962110088473e",
+    "path": "art/products/47214dc30a335f335c81.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-revlon-professional-equave-strengthening-instant-detangling-conditioner-200-ml": {
+    "name": "Equave Strengthening Instant Detangling Conditioner · 200 ml",
+    "brand": "Revlon Professional",
+    "source": "10cd33cc78a3efb5b4965a0877e761bc203c8f9c56eaa33f9ed0fb5748978303",
+    "panel": 2,
+    "digest": "ff848d61f79bea1bc3acd3bf7bba4aa2016c10f4dc9964322edbc7d8d53ea84f",
+    "path": "art/products/ff848d61f79bea1bc3ac.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-redken-acidic-color-gloss-conditioner-300-ml": {
+    "name": "Acidic Color Gloss Conditioner · 300 ml",
+    "brand": "Redken",
+    "source": "10cd33cc78a3efb5b4965a0877e761bc203c8f9c56eaa33f9ed0fb5748978303",
+    "panel": 3,
+    "digest": "7a6e13cbda0867371bd51d0a172210a23a9bef56d7794a54f61cccc93fac1baa",
+    "path": "art/products/7a6e13cbda0867371bd5.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-jimmy-choo-man-ice-eau-de-toilette-30-ml": {
+    "name": "Man Ice Eau de Toilette · 30 ml",
+    "brand": "Jimmy Choo",
+    "source": "accfc95c8dd984609775d031ef196b74580d2fd03b75a62f750038dadd9cc475",
+    "panel": 1,
+    "digest": "dc0f41bee8798c83b06cb0d871682c6221364cee8f61288be9fef8134b6e7f72",
+    "path": "art/products/dc0f41bee8798c83b06c.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-maybelline-tattoo-liner-gel-pencil-eyeliner-1-3-g-nr-911-smooth-walnut": {
+    "name": "Tattoo Liner Gel Pencil Eyeliner · 1.3 g · Nr. 911 - Smooth Walnut",
+    "brand": "Maybelline",
+    "source": "accfc95c8dd984609775d031ef196b74580d2fd03b75a62f750038dadd9cc475",
+    "panel": 2,
+    "digest": "838317e4d06c15ca9ae3bf92de06940ea1141b1f7a0a4f93986ee0149fddb83c",
+    "path": "art/products/838317e4d06c15ca9ae3.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-benefit-cosmetics-silky-soft-powder-blush-rouge-6-g-starlaa": {
+    "name": "Silky-Soft Powder Blush Rouge · 6 g · Starlaa",
+    "brand": "Benefit Cosmetics",
+    "source": "77197737ac1daa7f61a4572ba61293047706e83c422e78e44455bb7523a7e05e",
+    "panel": 2,
+    "digest": "6d441b98608f531a570d0818d2b9208d637263e9340b234803a0e1c26ed0fbf6",
+    "path": "art/products/6d441b98608f531a570d.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-herm-s-jour-d-herm-s-absolu-eau-de-parfum-50-ml": {
+    "name": "Jour d'Hermès Absolu Eau de Parfum · 50 ml",
+    "brand": "Hermès",
+    "source": "77197737ac1daa7f61a4572ba61293047706e83c422e78e44455bb7523a7e05e",
+    "panel": 3,
+    "digest": "0169ec8633fa52dc767de36c697241b3cd3bc53c7592f3e2db4330573ee8ad14",
+    "path": "art/products/0169ec8633fa52dc767d.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-goldwell-stylesign-heat-styling-gl-ttendes-serum-spray-gl-ttungsspray-100-ml": {
+    "name": "Stylesign Heat Styling Glättendes Serum Spray Glättungsspray · 100 ml",
+    "brand": "Goldwell",
+    "source": "b75b77e09d4d2455bd2a7f5d8456b6ffa6ab40d0cc26d4cd3e1f84db881206e4",
+    "panel": 0,
+    "digest": "c0b92a0d8ec90686aeff475b487a6a9b09d68d898e5b91dfd3d8321276190322",
+    "path": "art/products/c0b92a0d8ec90686aeff.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-jimmy-choo-pour-femme-eau-de-toilette-100-ml": {
+    "name": "Pour Femme Eau de Toilette · 100 ml",
+    "brand": "Jimmy Choo",
+    "source": "b75b77e09d4d2455bd2a7f5d8456b6ffa6ab40d0cc26d4cd3e1f84db881206e4",
+    "panel": 1,
+    "digest": "678a309164cc80238566fec198c32cdfc2632149bfa7b5953708023542d847b7",
+    "path": "art/products/678a309164cc80238566.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-revlon-professional-equave-curls-definition-instant-detangling-conditioner-200-ml": {
+    "name": "Equave Curls Definition Instant Detangling Conditioner · 200 ml",
+    "brand": "Revlon Professional",
+    "source": "b75b77e09d4d2455bd2a7f5d8456b6ffa6ab40d0cc26d4cd3e1f84db881206e4",
+    "panel": 2,
+    "digest": "52368e7694a6330b543fb779d4fceea40b1d05073afd2076daab8c096855eb3c",
+    "path": "art/products/52368e7694a6330b543f.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-goldwell-stylesign-texture-trockenes-textur-spray-texturizing-spray-200-ml": {
+    "name": "Stylesign Texture Trockenes-Textur Spray Texturizing Spray · 200 ml",
+    "brand": "Goldwell",
+    "source": "b75b77e09d4d2455bd2a7f5d8456b6ffa6ab40d0cc26d4cd3e1f84db881206e4",
+    "panel": 3,
+    "digest": "3559f8eb36fe494c758131e5238e8d2b3f79887272e7a573cc527c5ef171ad7f",
+    "path": "art/products/3559f8eb36fe494c7581.webp",
+    "review": "original-editorial-only"
   }
 }
