@@ -2401,5 +2401,230 @@
     "digest": "fe85776d37cf5184344bd638fcc8089f9bcefccf10594082da06feee64d2534b",
     "path": "art/products/fe85776d37cf5184344b.webp",
     "review": "original-editorial-only"
+  },
+  "beqva-american-crew-hair-body-care-anti-dandruff-shampoo-haarshampoo-250-ml": {
+    "name": "Hair & Body Care Anti-Dandruff Shampoo Haarshampoo · 250 ml",
+    "brand": "American Crew",
+    "source": "257adb8ffd1d73a542d094b51a43762393b8e1124ee8e37c64116548e3a8939e",
+    "panel": 0,
+    "digest": "04383fa116197cd00fc75836bf1e5d72fab53c295e4bd96abc46848d8d3a06f1",
+    "path": "art/products/04383fa116197cd00fc7.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-moroccanoil-frizz-shield-spray-haarspray-160-ml": {
+    "name": "Frizz Shield Spray Haarspray · 160 ml",
+    "brand": "Moroccanoil",
+    "source": "257adb8ffd1d73a542d094b51a43762393b8e1124ee8e37c64116548e3a8939e",
+    "panel": 1,
+    "digest": "2a55ab24cfe27bb5c73f416e0e525bfb98c62ecff90e21f0733a4f2c709ada4b",
+    "path": "art/products/2a55ab24cfe27bb5c73f.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-moroccanoil-extra-volume-conditioner-250-ml": {
+    "name": "Extra Volume Conditioner · 250 ml",
+    "brand": "Moroccanoil",
+    "source": "257adb8ffd1d73a542d094b51a43762393b8e1124ee8e37c64116548e3a8939e",
+    "panel": 2,
+    "digest": "5212b24d4cbb744050d996a5d711e8386d6c4c0f80e308751504c16ffb4aac48",
+    "path": "art/products/5212b24d4cbb744050d9.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-american-crew-daily-silver-shampoo-haarshampoo-250-ml": {
+    "name": "Daily Silver Shampoo Haarshampoo · 250 ml",
+    "brand": "American Crew",
+    "source": "257adb8ffd1d73a542d094b51a43762393b8e1124ee8e37c64116548e3a8939e",
+    "panel": 3,
+    "digest": "e8c261a85fe378a4b9a39d9132c29d9dd29f493a5aa015b51accc5c0f87542e7",
+    "path": "art/products/e8c261a85fe378a4b9a3.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-american-crew-styling-light-hold-texture-lotion-haarlotion-250-ml": {
+    "name": "Styling Light Hold Texture Lotion Haarlotion · 250 ml",
+    "brand": "American Crew",
+    "source": "9bffd13f438bc463583cc6ab8528fef786e5f2cc291b5b47b1ae04985986e61c",
+    "panel": 0,
+    "digest": "19b2386fbc178d0dae654c2e06e023bf94da7e0f4f2ef6e0073cd43e504a0ae3",
+    "path": "art/products/19b2386fbc178d0dae65.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-tigi-bed-head-straighten-out-haarserum-100-ml": {
+    "name": "Bed Head Straighten Out Haarserum · 100 ml",
+    "brand": "TIGI",
+    "source": "9bffd13f438bc463583cc6ab8528fef786e5f2cc291b5b47b1ae04985986e61c",
+    "panel": 1,
+    "digest": "794752cbf5fdcf394156be94d70215549b195c44c05e6489f38a288900ce2523",
+    "path": "art/products/794752cbf5fdcf394156.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-giorgio-armani-s-parfum-100-ml": {
+    "name": "Sì Parfum · 100 ml",
+    "brand": "Giorgio Armani",
+    "source": "9bffd13f438bc463583cc6ab8528fef786e5f2cc291b5b47b1ae04985986e61c",
+    "panel": 2,
+    "digest": "4ef68899bc6642d967e2ff1bc16b281e9670becb4053794a19529c3e23ec11b0",
+    "path": "art/products/4ef68899bc6642d967e2.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-artdeco-color-booster-lippenbalsam-3-g-ros": {
+    "name": "Color Booster Lippenbalsam · 3 g · Rosé",
+    "brand": "ARTDECO",
+    "source": "9bffd13f438bc463583cc6ab8528fef786e5f2cc291b5b47b1ae04985986e61c",
+    "panel": 3,
+    "digest": "b1fee8f45e503e4078cb7d3b51b62143f16e9997b1594c7c98ae7548a2a3c322",
+    "path": "art/products/b1fee8f45e503e4078cb.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-redken-extreme-conditioner-300-ml": {
+    "name": "Extreme Conditioner · 300 ml",
+    "brand": "Redken",
+    "source": "1201040ea8f2ed23b1d8a0f3d557e653735a491a53658e57f36eb1b58985b7c0",
+    "panel": 1,
+    "digest": "de2a01595ab91369a5da3c08dd1ddcbb7a37554c6dbb484a345cb94b8f383d31",
+    "path": "art/products/de2a01595ab91369a5da.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-redken-volume-injection-haarshampoo-300-ml": {
+    "name": "Volume Injection Haarshampoo · 300 ml",
+    "brand": "Redken",
+    "source": "1201040ea8f2ed23b1d8a0f3d557e653735a491a53658e57f36eb1b58985b7c0",
+    "panel": 2,
+    "digest": "e23e6edc2b4f9ad672b719c2bf0378e584df7b650d7902cca11b9055434a49b0",
+    "path": "art/products/e23e6edc2b4f9ad672b7.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-redken-extreme-length-haarshampoo-300-ml": {
+    "name": "Extreme Length Haarshampoo · 300 ml",
+    "brand": "Redken",
+    "source": "1201040ea8f2ed23b1d8a0f3d557e653735a491a53658e57f36eb1b58985b7c0",
+    "panel": 3,
+    "digest": "f0322ce604e1ba5ddf54c26721b5431841b8a8a8b18ec013f52609e8ecefb87a",
+    "path": "art/products/f0322ce604e1ba5ddf54.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-guerlain-v-tiver-eau-de-toilette-100-ml": {
+    "name": "Vétiver Eau de Toilette · 100 ml",
+    "brand": "Guerlain",
+    "source": "61d81fcc135c6591902bf8be4307fa4ceb4b915ea2823a5364c6b07c3336851b",
+    "panel": 0,
+    "digest": "a3c024b1d5e613134248b12cf317d337af604229456203f80b6ccad549c6b403",
+    "path": "art/products/a3c024b1d5e613134248.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-kenzo-flower-by-kenzo-new-edition-eau-de-toilette-100-ml": {
+    "name": "Flower by Kenzo New Edition Eau de Toilette · 100 ml",
+    "brand": "Kenzo",
+    "source": "61d81fcc135c6591902bf8be4307fa4ceb4b915ea2823a5364c6b07c3336851b",
+    "panel": 2,
+    "digest": "cc8949ff70082799623deff04846681efda568bef95d1780c1134bede3b1f2eb",
+    "path": "art/products/cc8949ff70082799623d.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-cacharel-anais-anais-eau-de-toilette-30-ml": {
+    "name": "Anais Anais Eau de Toilette · 30 ml",
+    "brand": "Cacharel",
+    "source": "3376978332699427c66c2862dd938de6249d449b99c248771682263b4eaae882",
+    "panel": 0,
+    "digest": "2ec9a16c6c1c2aafbad0f3bf0935ba57b500e72d532a5f9bc6dd1555b4724fba",
+    "path": "art/products/2ec9a16c6c1c2aafbad0.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-artdeco-perfect-volume-waterproof-mascara-10-ml-nr-71-black": {
+    "name": "Perfect Volume Waterproof Mascara · 10 ml · Nr. 71 - Black",
+    "brand": "ARTDECO",
+    "source": "3376978332699427c66c2862dd938de6249d449b99c248771682263b4eaae882",
+    "panel": 1,
+    "digest": "2514ad3ac0ca171bec0536f89018758140484feb855aec6fb24dc6872e6e98d9",
+    "path": "art/products/2514ad3ac0ca171bec05.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-artdeco-amazing-effect-mascara-6-ml-nr-1-black": {
+    "name": "Amazing Effect Mascara · 6 ml · Nr. 1 - Black",
+    "brand": "ARTDECO",
+    "source": "3376978332699427c66c2862dd938de6249d449b99c248771682263b4eaae882",
+    "panel": 2,
+    "digest": "84c117ece087c8916525dca2bfdaa83dc11ab2c1f8ef29dc0cd4d05c13da37d0",
+    "path": "art/products/84c117ece087c8916525.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-jimmy-choo-pour-femme-eau-de-parfum-100-ml": {
+    "name": "Pour Femme Eau de Parfum · 100 ml",
+    "brand": "Jimmy Choo",
+    "source": "3376978332699427c66c2862dd938de6249d449b99c248771682263b4eaae882",
+    "panel": 3,
+    "digest": "db1cff2f8a3646da1491ace6c0e9c085d592fe18568acbed0dfd3b9e860c16e3",
+    "path": "art/products/db1cff2f8a3646da1491.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-artdeco-volume-supreme-mascara-15-ml-nr-1": {
+    "name": "Volume Supreme Mascara · 15 ml · Nr. 1",
+    "brand": "ARTDECO",
+    "source": "d8fa7a2b3295e79db48feb4ee9e01c33e5d938c472b0fd90480d4d143c68a39e",
+    "panel": 0,
+    "digest": "e1ea69f641067f90bd169790ffdedf28dc04048350edbfaf6206b3018dfc57a8",
+    "path": "art/products/e1ea69f641067f90bd16.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-jimmy-choo-illicit-eau-de-parfum-40-ml": {
+    "name": "Illicit Eau de Parfum · 40 ml",
+    "brand": "Jimmy Choo",
+    "source": "d8fa7a2b3295e79db48feb4ee9e01c33e5d938c472b0fd90480d4d143c68a39e",
+    "panel": 1,
+    "digest": "27bea092eae4fa4da996b3f5f6e47b3ddc1dbb1179d317d56a0f1cc1701527c0",
+    "path": "art/products/27bea092eae4fa4da996.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-nuxe-huile-prodigieuse-or-spray-trocken-l-100-ml": {
+    "name": "Huile Prodigieuse Or Spray Trockenöl · 100 ml",
+    "brand": "Nuxe",
+    "source": "d8fa7a2b3295e79db48feb4ee9e01c33e5d938c472b0fd90480d4d143c68a39e",
+    "panel": 2,
+    "digest": "b86fa42002e678799ef7fadbdf087f47f83f8efbb9c6b5a58efff04f67876601",
+    "path": "art/products/b86fa42002e678799ef7.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-herm-s-eau-des-merveilles-elixir-des-merveilles-edp-spray-eau-de-parfum-100-ml": {
+    "name": "Eau des Merveilles Elixir des Merveilles EdP Spray Eau de Parfum · 100 ml",
+    "brand": "Hermès",
+    "source": "d8fa7a2b3295e79db48feb4ee9e01c33e5d938c472b0fd90480d4d143c68a39e",
+    "panel": 3,
+    "digest": "54b698bb8c404c1d26b5d404510ced952e617a2f1476518b8aa60edb23747f91",
+    "path": "art/products/54b698bb8c404c1d26b5.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-jimmy-choo-blossom-eau-de-parfum-40-ml": {
+    "name": "Blossom Eau de Parfum · 40 ml",
+    "brand": "Jimmy Choo",
+    "source": "2c8a70da7766c59e10f068d21d10de120c44a3cd05b92dd0788652cec70eef7c",
+    "panel": 0,
+    "digest": "a0a2ea4e3185a801c3c601c4bd2e3769ea4292cf5cf7f2d6318a4d0780afd9f8",
+    "path": "art/products/a0a2ea4e3185a801c3c6.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-redken-volume-injection-conditioner-300-ml": {
+    "name": "Volume Injection Conditioner · 300 ml",
+    "brand": "Redken",
+    "source": "2c8a70da7766c59e10f068d21d10de120c44a3cd05b92dd0788652cec70eef7c",
+    "panel": 2,
+    "digest": "1c09821eace9f3df22ac7ab741b10cab797d61b1cc1bd4add30a832c0e2f9971",
+    "path": "art/products/1c09821eace9f3df22ac.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-clinique-anti-blemish-solutions-reinigungsschaum-125-ml": {
+    "name": "Anti-Blemish Solutions Reinigungsschaum · 125 ml",
+    "brand": "Clinique",
+    "source": "2c8a70da7766c59e10f068d21d10de120c44a3cd05b92dd0788652cec70eef7c",
+    "panel": 3,
+    "digest": "f21062c116bafca5b5c0c7f8aac655f3b6bbb19014f676de03412ad51e239600",
+    "path": "art/products/f21062c116bafca5b5c0.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-cacharel-eden-eau-de-parfum-30-ml": {
+    "name": "Eden Eau de Parfum · 30 ml",
+    "brand": "Cacharel",
+    "source": "d344b5478dc40557aa2df76a5eb7145a729a1ff8a47341190aea72e28345aeea",
+    "panel": 0,
+    "digest": "697403b340055cb609fdec2f459e5fe22375e0b84f5c51b6f9b93aa0957fe232",
+    "path": "art/products/697403b340055cb609fd.webp",
+    "review": "original-editorial-only"
   }
 }
