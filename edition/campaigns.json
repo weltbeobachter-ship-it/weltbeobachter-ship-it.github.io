@@ -2383,5 +2383,23 @@
     "digest": "ad73d98cbe91379a53b57c3716d70f2ea5b0baf59cc0079de81fa06a40cf8245",
     "path": "art/products/ad73d98cbe91379a53b5.webp",
     "review": "original-editorial-only"
+  },
+  "beqva-clinique-lash-power-long-wearing-mascara-6-ml-nr-01-black-onyx": {
+    "name": "Lash Power Long Wearing Mascara · 6 ml · Nr. 01 - Black Onyx",
+    "brand": "Clinique",
+    "source": "65d9f140f0c5b11ea555dab55e6677636eab49b76588be444e8bc2b696998575",
+    "panel": 2,
+    "digest": "ae76ea221da611ea9700e9cb38c07a2654494f811f551b82566e2a95eb9a0001",
+    "path": "art/products/ae76ea221da611ea9700.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-cacharel-noa-eau-de-toilette-50-ml": {
+    "name": "Noa Eau de Toilette · 50 ml",
+    "brand": "Cacharel",
+    "source": "65d9f140f0c5b11ea555dab55e6677636eab49b76588be444e8bc2b696998575",
+    "panel": 3,
+    "digest": "fe85776d37cf5184344bd638fcc8089f9bcefccf10594082da06feee64d2534b",
+    "path": "art/products/fe85776d37cf5184344b.webp",
+    "review": "original-editorial-only"
   }
 }
