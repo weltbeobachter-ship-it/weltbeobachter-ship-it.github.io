@@ -3445,5 +3445,104 @@
     "digest": "a868c1333d9a300b148539e84f3759e427cd1ce3f22611da8f05f003924b9c02",
     "path": "art/products/a868c1333d9a300b1485.webp",
     "review": "original-editorial-only"
+  },
+  "beqva-marvis-classic-strong-mint-zahnpasta-85-ml": {
+    "name": "Classic Strong Mint Zahnpasta · 85 ml",
+    "brand": "Marvis",
+    "source": "d64107e055b50cc153d09847d2793aa40189fb6642a34331194a1faaff08d8f8",
+    "panel": 0,
+    "digest": "3caae4e397d86552be1f420ade06e12ede362a7a2501f9ae2d98c14aec874cea",
+    "path": "art/products/3caae4e397d86552be1f.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-lanc-me-lash-id-le-curl-goddess-mascara-8-ml-nr-01-black": {
+    "name": "Lash Idôle Curl Goddess Mascara · 8 ml · Nr. 01 - Black",
+    "brand": "Lancôme",
+    "source": "d64107e055b50cc153d09847d2793aa40189fb6642a34331194a1faaff08d8f8",
+    "panel": 1,
+    "digest": "4369da199bc5b6b677f1b0c79adf1a5f9d007ac308019b434c7d2c4b042b3058",
+    "path": "art/products/4369da199bc5b6b677f1.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-lanc-me-hypn-se-waterproof-mascara-6-ml-nr-01-black": {
+    "name": "Hypnôse Waterproof Mascara · 6 ml · Nr. 01 - Black",
+    "brand": "Lancôme",
+    "source": "d64107e055b50cc153d09847d2793aa40189fb6642a34331194a1faaff08d8f8",
+    "panel": 2,
+    "digest": "c24957902789076d6a8a61546b19733641388ec0ad35102a41d900af90bb6b75",
+    "path": "art/products/c24957902789076d6a8a.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-redken-acidic-bonding-concentrate-150-ml": {
+    "name": "Acidic Bonding Concentrate · 150 ml",
+    "brand": "Redken",
+    "source": "546e0ea85bdf1b8733852d22456873595c6f0b214947ccd6f33dcc25783e54ad",
+    "panel": 1,
+    "digest": "c5a96c89aa4e90b631803863665495d546100ccb7761b7eed8bcb4869fceb75e",
+    "path": "art/products/c5a96c89aa4e90b63180.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-wella-professionals-fusion-intense-repair-conditioner-200-ml": {
+    "name": "Fusion Intense Repair Conditioner · 200 ml",
+    "brand": "Wella Professionals",
+    "source": "546e0ea85bdf1b8733852d22456873595c6f0b214947ccd6f33dcc25783e54ad",
+    "panel": 2,
+    "digest": "6ce0f7c2734e8e3a84d515e6e7633ed00cead10f4a862dcaeb23a0780efacf9b",
+    "path": "art/products/6ce0f7c2734e8e3a84d5.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-l-or-al-paris-infaillible-matte-resistance-16h-liquid-lipstick-5-ml-nr-420-le-rouge-paris": {
+    "name": "Infaillible Matte Resistance 16H Liquid Lipstick · 5 ml · Nr. 420 - Le Rouge Paris",
+    "brand": "L'Oréal Paris",
+    "source": "546e0ea85bdf1b8733852d22456873595c6f0b214947ccd6f33dcc25783e54ad",
+    "panel": 3,
+    "digest": "6c972c80ba7cae8f4de1a7b06db46dbea9ae8b3b2972b54756a06153f1afcd27",
+    "path": "art/products/6c972c80ba7cae8f4de1.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-artdeco-magic-fix-lip-coat-5-ml": {
+    "name": "Magic Fix Lip Coat · 5 ml",
+    "brand": "ARTDECO",
+    "source": "57a38d5cd54f29e486c420db7eccf29e3d60d6794d068e522cdf586df47edafc",
+    "panel": 2,
+    "digest": "c63c1361e8e576fe20faada4a4a8c13390000377c699e7725a7094b2b33390cf",
+    "path": "art/products/c63c1361e8e576fe20fa.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-est-e-lauder-advanced-night-repair-synchronized-multi-recovery-complex-30-ml": {
+    "name": "Advanced Night Repair Synchronized Multi-Recovery Complex · 30 ml",
+    "brand": "Estée Lauder",
+    "source": "57a38d5cd54f29e486c420db7eccf29e3d60d6794d068e522cdf586df47edafc",
+    "panel": 3,
+    "digest": "f71bdc6c6ae67bf4d27a5aec3fdf5bbfde7d2caf66934731140191c06641a031",
+    "path": "art/products/f71bdc6c6ae67bf4d27a.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-k-rastase-nutritive-bain-satin-haarshampoo-250-ml": {
+    "name": "Nutritive Bain Satin Haarshampoo · 250 ml",
+    "brand": "Kérastase",
+    "source": "947d553a4e29e142f36d4c71400ff5f3c3e6c573a84c9a99748d883ea39a4a60",
+    "panel": 0,
+    "digest": "dba5f9c7c7ce2188fec96c5d66a4269ec56c39da3094d8efadaa50814906595e",
+    "path": "art/products/dba5f9c7c7ce2188fec9.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-k-rastase-nutritive-bain-satin-riche-haarshampoo-250-ml": {
+    "name": "Nutritive Bain Satin Riche Haarshampoo · 250 ml",
+    "brand": "Kérastase",
+    "source": "947d553a4e29e142f36d4c71400ff5f3c3e6c573a84c9a99748d883ea39a4a60",
+    "panel": 1,
+    "digest": "789d22ba114deb291e441e8664165de215a1eba5c8bd09cb1b7270f7d0159203",
+    "path": "art/products/789d22ba114deb291e44.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-gucci-bloom-intense-eau-de-parfum-30-ml": {
+    "name": "Bloom Intense Eau de Parfum · 30 ml",
+    "brand": "Gucci",
+    "source": "947d553a4e29e142f36d4c71400ff5f3c3e6c573a84c9a99748d883ea39a4a60",
+    "panel": 2,
+    "digest": "7d4005c11441c1bba71e34cb0000af6a6244d5d929d938f6fdae858f1ee2d777",
+    "path": "art/products/7d4005c11441c1bba71e.webp",
+    "review": "original-editorial-only"
   }
 }
