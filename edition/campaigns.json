@@ -2167,5 +2167,122 @@
     "digest": "cdde7915d96444c39289220419bb7925a72d16bd5a49ca70e279525e5486401f",
     "path": "art/products/cdde7915d96444c39289.webp",
     "review": "original-editorial-only"
+  },
+  "beqva-jimmy-choo-i-want-choo-eau-de-parfum-100-ml": {
+    "name": "I Want Choo Eau de Parfum · 100 ml",
+    "brand": "Jimmy Choo",
+    "source": "5b1dab10acf135a292c51867c2890548cf7acca036478bdaa414b58839f3709a",
+    "panel": 0,
+    "digest": "4cbb451575c559ce69774c2333dfc8ab6d0c8c2cf76b6259f41c352f79b276f3",
+    "path": "art/products/4cbb451575c559ce6977.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-jimmy-choo-i-want-choo-le-parfum-eau-de-parfum-100-ml": {
+    "name": "I Want Choo Le Parfum Eau de Parfum · 100 ml",
+    "brand": "Jimmy Choo",
+    "source": "5b1dab10acf135a292c51867c2890548cf7acca036478bdaa414b58839f3709a",
+    "panel": 2,
+    "digest": "e121ba001f7f37a1afbe5f0c94f6eddfa9de5fc736ed597e3fff3ff8906b134c",
+    "path": "art/products/e121ba001f7f37a1afbe.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-guerlain-les-l-gendaires-l-instant-magic-eau-de-parfum-75-ml": {
+    "name": "Les Légendaires L'Instant Magic Eau de Parfum · 75 ml",
+    "brand": "Guerlain",
+    "source": "5b1dab10acf135a292c51867c2890548cf7acca036478bdaa414b58839f3709a",
+    "panel": 3,
+    "digest": "bae0076b9f303c99b634e9919e3b19f2ced04503ffc05d70e5734038609dd718",
+    "path": "art/products/bae0076b9f303c99b634.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-kenzo-l-eau-pure-eau-de-parfum-100-ml": {
+    "name": "L’Eau Pure Eau de Parfum · 100 ml",
+    "brand": "Kenzo",
+    "source": "645f78420ad040ae71d1a457dc143ccc4475fc3c4a4940a99ef5afcf3bf2af32",
+    "panel": 0,
+    "digest": "f9dd7a1ac732a8698587e43b65839d2d06c7029eceed5468d609baf56669b88f",
+    "path": "art/products/f9dd7a1ac732a8698587.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-herm-s-le-jardin-de-monsieur-li-eau-de-toilette-100-ml": {
+    "name": "Le Jardin De Monsieur Li Eau de Toilette · 100 ml",
+    "brand": "Hermès",
+    "source": "645f78420ad040ae71d1a457dc143ccc4475fc3c4a4940a99ef5afcf3bf2af32",
+    "panel": 1,
+    "digest": "4ab634d0664896e00c17124f7df3a04cec45820d68468323b89e2d5fa23bbc2d",
+    "path": "art/products/4ab634d0664896e00c17.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-herm-s-terre-d-herm-s-eau-de-parfum-intense-eau-de-parfum-100-ml": {
+    "name": "Terre d'Hermès Eau de Parfum Intense Eau de Parfum · 100 ml",
+    "brand": "Hermès",
+    "source": "645f78420ad040ae71d1a457dc143ccc4475fc3c4a4940a99ef5afcf3bf2af32",
+    "panel": 3,
+    "digest": "a3c234f8297acfaca665b38141b2fd56e0f33c82befdc8d820f86bee8a53e475",
+    "path": "art/products/a3c234f8297acfaca665.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-herm-s-twilly-d-herm-s-eau-de-parfum-50-ml": {
+    "name": "Twilly d'Hermès Eau de Parfum · 50 ml",
+    "brand": "Hermès",
+    "source": "e33e4526b6c2657ad39f2cb00699266ee1c47de54f4427a4685d67b3d5549119",
+    "panel": 1,
+    "digest": "99c5c04afd9bc4d684b0608c71c665fdbd8c096924d74c54e733c0d32fa88c10",
+    "path": "art/products/99c5c04afd9bc4d684b0.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-herm-s-bar-nia-eau-de-parfum-intense-eau-de-parfum-100-ml": {
+    "name": "Barénia Eau de Parfum Intense Eau de Parfum · 100 ml",
+    "brand": "Hermès",
+    "source": "e33e4526b6c2657ad39f2cb00699266ee1c47de54f4427a4685d67b3d5549119",
+    "panel": 2,
+    "digest": "11e85f255d44750b70f19277441005f1a9b119f0f9e34e4fa4658ad4e1db6804",
+    "path": "art/products/11e85f255d44750b70f1.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-kenzo-flower-ikebana-by-kenzo-eau-de-parfum-75-ml": {
+    "name": "Flower Ikebana by Kenzo Eau de Parfum · 75 ml",
+    "brand": "Kenzo",
+    "source": "e33e4526b6c2657ad39f2cb00699266ee1c47de54f4427a4685d67b3d5549119",
+    "panel": 3,
+    "digest": "757b5cfe653e4d40e4db6c28eb7128daaa85710beaa59f26e163f928959890cb",
+    "path": "art/products/757b5cfe653e4d40e4db.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-guerlain-l-homme-id-al-extreme-eau-de-parfum-50-ml": {
+    "name": "L'Homme Idéal Extreme Eau de Parfum · 50 ml",
+    "brand": "Guerlain",
+    "source": "049531b465bcaef0085a18f94235b375b874571efdb767973791ed9fecd40e77",
+    "panel": 0,
+    "digest": "07de6a7fcace1319f7f50dfc587986e0d769ecb41e75e6b51229d8154932e9d7",
+    "path": "art/products/07de6a7fcace1319f7f5.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-lacoste-original-eau-de-parfum-100-ml": {
+    "name": "Original Eau de Parfum · 100 ml",
+    "brand": "Lacoste",
+    "source": "049531b465bcaef0085a18f94235b375b874571efdb767973791ed9fecd40e77",
+    "panel": 1,
+    "digest": "a12d830b661a65885b5c7ad49cbe458888fae287667c146431fc4693cd0dbf0a",
+    "path": "art/products/a12d830b661a65885b5c.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-kenzo-flower-by-kenzo-cherry-poppy-eau-de-parfum-50-ml": {
+    "name": "Flower by Kenzo Cherry Poppy Eau de Parfum · 50 ml",
+    "brand": "Kenzo",
+    "source": "049531b465bcaef0085a18f94235b375b874571efdb767973791ed9fecd40e77",
+    "panel": 2,
+    "digest": "1802e99007d541ea23d1b203b90e03a25fde9afcd9cb1d3c61058c51d20bbb0f",
+    "path": "art/products/1802e99007d541ea23d1.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-dolce-gabbana-devotion-for-men-parfum-100-ml": {
+    "name": "Devotion For Men Parfum · 100 ml",
+    "brand": "Dolce & Gabbana",
+    "source": "049531b465bcaef0085a18f94235b375b874571efdb767973791ed9fecd40e77",
+    "panel": 3,
+    "digest": "cfaac6085f5f33c957712488e1b238049a0de480bf7c7cbbe96c3481ca8bb699",
+    "path": "art/products/cfaac6085f5f33c95771.webp",
+    "review": "original-editorial-only"
   }
 }
