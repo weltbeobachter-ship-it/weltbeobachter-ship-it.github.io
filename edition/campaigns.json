@@ -2041,5 +2041,50 @@
     "digest": "c9d2e62edca3dd4590c44a05dc83131e37b53669bb649744b030d6d91b7b3245",
     "path": "art/products/c9d2e62edca3dd4590c4.webp",
     "review": "original-editorial-only"
+  },
+  "beqva-real-techniques-mini-expert-face-brush-foundationpinsel-1-stk-no-color": {
+    "name": "Mini Expert Face Brush Foundationpinsel · 1 Stk · No_Color",
+    "brand": "Real Techniques",
+    "source": "bcabd30888eaa3246da43c0712427d6ecca92671597e064736d7dcf952743e35",
+    "panel": 0,
+    "digest": "03b09a448634939883c24208478ba7be56996738eb0af4e4e2f48ee3792aa782",
+    "path": "art/products/03b09a448634939883c2.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-real-techniques-finish-setting-brush-highlighter-pinsel-1-stk-no-color": {
+    "name": "Finish Setting Brush Highlighter Pinsel · 1 Stk · No_Color",
+    "brand": "Real Techniques",
+    "source": "bcabd30888eaa3246da43c0712427d6ecca92671597e064736d7dcf952743e35",
+    "panel": 2,
+    "digest": "98ebd5c6ce4010b4195038230c48ae2901c3e9398e48f16927b38ba41e0ee197",
+    "path": "art/products/98ebd5c6ce4010b41950.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-real-techniques-base-powder-brush-puderpinsel-1-stk-no-color": {
+    "name": "Base Powder Brush Puderpinsel · 1 Stk · No_Color",
+    "brand": "Real Techniques",
+    "source": "6ae98cdd1a3b4f391bd0c883fce0b58b0b43a6dee322399f59ddab465ebcdff9",
+    "panel": 0,
+    "digest": "105dc73738fe9aec5dbc688c321e61ae0c143d6fef0488296df12af8a30c0253",
+    "path": "art/products/105dc73738fe9aec5dbc.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-real-techniques-glow-round-base-brush-pinsel-1-stk": {
+    "name": "Glow Round Base Brush Pinsel · 1 Stk",
+    "brand": "Real Techniques",
+    "source": "6ae98cdd1a3b4f391bd0c883fce0b58b0b43a6dee322399f59ddab465ebcdff9",
+    "panel": 1,
+    "digest": "615ea44231a8c32c75a4ae35f990474d70447e0b588007fdbb600e0a4ca76f50",
+    "path": "art/products/615ea44231a8c32c75a4.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-guerlain-mon-guerlain-eau-de-parfum-30-ml": {
+    "name": "Mon Guerlain Eau de Parfum · 30 ml",
+    "brand": "Guerlain",
+    "source": "6ae98cdd1a3b4f391bd0c883fce0b58b0b43a6dee322399f59ddab465ebcdff9",
+    "panel": 3,
+    "digest": "9a1340a6d053e5a7d3b17b6a27a4df6cc0d16a4e91c3a90475046cb4d39bab5e",
+    "path": "art/products/9a1340a6d053e5a7d3b1.webp",
+    "review": "original-editorial-only"
   }
 }
