@@ -2365,5 +2365,23 @@
     "digest": "481cea5fa921b4f21cbc4fde06007319801f471ffc72b35f9fdf4e1edcbd7027",
     "path": "art/products/481cea5fa921b4f21cbc.webp",
     "review": "original-editorial-only"
+  },
+  "beqva-tigi-bed-head-ego-boost-237-ml": {
+    "name": "Bed Head Ego Boost · 237 ml",
+    "brand": "TIGI",
+    "source": "239ed4a12da0ad058abba550aef2912c900289a73250320d1d6d3b8c0a60e941",
+    "panel": 2,
+    "digest": "4d2245a4e8f4d89427894bfe0194f5666f62ed28b557ea2e93b8dbcdbc942aa0",
+    "path": "art/products/4d2245a4e8f4d8942789.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-tangle-teezer-the-ultimate-detangler-mini-digital-lavender-no-tangle-b-rste-1-stk": {
+    "name": "The Ultimate Detangler Mini Digital Lavender No Tangle Bürste · 1 Stk",
+    "brand": "Tangle Teezer",
+    "source": "239ed4a12da0ad058abba550aef2912c900289a73250320d1d6d3b8c0a60e941",
+    "panel": 3,
+    "digest": "ad73d98cbe91379a53b57c3716d70f2ea5b0baf59cc0079de81fa06a40cf8245",
+    "path": "art/products/ad73d98cbe91379a53b5.webp",
+    "review": "original-editorial-only"
   }
 }
