@@ -13,7 +13,7 @@ export function generate(products,byId,store,html,reader){
  const q=byId.get(p.id),variant=new URL(q.source_page).searchParams.get('variant')
  assert(new URL(q.source_page).protocol==='https:')
  const files=q.assets.map(a=>{
- const file=join(store,'public',a.path)
+ const file=p.id.startsWith('obf-')?a.reference:join(store,'public',a.path)
  return {variant:!variant||a.path.includes(variant),hash:existsSync(file)&&createHash('sha256').update(read(file)).digest('hex')===a.sha256}
  })
  audit.push({id:p.id,slug:route(p.id),beauty:beauty(p),category:p.category,assets:files,source:q.source_page,verifiedText:!!notes[p.id],imageApproved:false})

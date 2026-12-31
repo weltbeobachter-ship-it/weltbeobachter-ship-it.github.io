@@ -16,6 +16,16 @@ const products=allowed.products.map(({id,name,brand,category})=>{
  assert(q&&q.title===name&&q.brand===brand&&q.category===category&&/^[a-z0-9-]{1,160}$/.test(id),id)
  return {id,name:q.title,brand:q.brand,category:q.category}
 })
+import {extra} from './editorial.mjs'
+for(const {id,name,brand,category,code,sha256,notes} of extra){
+ assert(/^\d{13}$/.test(code)&&id==='obf-'+code.padStart(14,'0')&&!byId.has(id)&&notes.length===langs.length)
+ const art=JSON.parse(read('campaigns.json'))[id]
+ assert(art?.review==='original-editorial-only'&&/^[a-f0-9]{64}$/.test(sha256))
+ const file='site/'+art.path
+ assert.equal((await import('node:crypto')).createHash('sha256').update(read(file)).digest('hex'),art.digest)
+ byId.set(id,{title:name,brand,category,source_page:'https://world.openbeautyfacts.org/product/'+code,assets:[{reference:file,sha256:art.digest}]})
+ products.push({id,name,brand,category})
+}
 assert.equal(new Set(products.map(p=>p.id)).size,products.length)
 for(const s of stories)for(const id of s[2])assert(products.some(p=>p.id===id))
 assert(!existsSync('dist')||read('dist/.magazin','utf8')==='magazin')

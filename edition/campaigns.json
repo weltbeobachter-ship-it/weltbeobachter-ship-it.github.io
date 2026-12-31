@@ -3103,5 +3103,41 @@
     "digest": "658761d6c4ba63ddc39bb03cdeb21ec14e8798cd34e3a732d18fe078e15a3465",
     "path": "art/products/658761d6c4ba63ddc39b.webp",
     "review": "original-editorial-only"
+  },
+  "obf-00022796916129": {
+    "name": "Renewing + Argan Oil of Morocco Conditioner · 385 ml",
+    "brand": "OGX",
+    "source": "ff4d636af2d04e764ca0831e8410d8d6c2ab2bf07a23c755497413a41e1f9994",
+    "panel": 0,
+    "digest": "697b704db528e97617a61d63a1e001b2472a1dca75154608fff3776bf155a6de",
+    "path": "art/products/697b704db528e97617a6.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-00022796916167": {
+    "name": "Renewing + Argan Oil of Morocco Extra Penetrating Oil · 100 ml",
+    "brand": "OGX",
+    "source": "ff4d636af2d04e764ca0831e8410d8d6c2ab2bf07a23c755497413a41e1f9994",
+    "panel": 1,
+    "digest": "ed8f4f8a3123ca9e0e8316fd5ddad5e6f0a2901c96bf9c7282418a3f336dc05a",
+    "path": "art/products/ed8f4f8a3123ca9e0e83.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-00022796970060": {
+    "name": "Nourishing + Coconut Milk Conditioner · 385 ml",
+    "brand": "OGX",
+    "source": "ff4d636af2d04e764ca0831e8410d8d6c2ab2bf07a23c755497413a41e1f9994",
+    "panel": 2,
+    "digest": "ab6902070530341d2a8493533d984ea07a13cbd7c4bd25d2925d875ef378e358",
+    "path": "art/products/ab6902070530341d2a84.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-00022796932204": {
+    "name": "Damage Remedy + Coconut Miracle Oil Shampoo · 385 ml",
+    "brand": "OGX",
+    "source": "ff4d636af2d04e764ca0831e8410d8d6c2ab2bf07a23c755497413a41e1f9994",
+    "panel": 3,
+    "digest": "e3316cd515313cd56f626f00aa4e37e02b9f2d66d048fcd3941636f6ac4242f1",
+    "path": "art/products/e3316cd515313cd56f62.webp",
+    "review": "original-editorial-only"
   }
 }

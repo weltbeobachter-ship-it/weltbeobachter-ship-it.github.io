@@ -18,7 +18,9 @@ export const words=[
 'Бренды|Избранное|Похожие продукты|Формат|Магазин BEQVA|Реклама|Аромат'
 ].map(x=>x.split('|'))
 export const specs=p=>p.name.match(/\d+(?:[.,]\d+)?\s*(?:ml|g|stk)\b|eau de (?:parfum|toilette|cologne)|\b(?:edt|edp|extrait|parfum)\b/gi)||[]
+import {extra} from './editorial.mjs'
 export const notes={
+ ...Object.fromEntries(extra.map(p=>[p.id,['https://world.openbeautyfacts.org/product/'+p.code,...p.notes.map(s=>s+' · Open Beauty Facts (ODbL)')]])),
 'laptop-sleeve':['https://www.cosrx.com/collections/snail-mucin/products/advanced-snail-96-mucin-power-essence-new-original',
 'Eine feuchtigkeitsspendende Essenz mit 96 % Schneckensekretfiltrat. Nach dem Toner dünn auftragen und vor der Creme sanft einklopfen.',
 'A hydrating essence with 96% snail secretion filtrate. Spread a thin layer after toner and gently pat it in before moisturiser.',
