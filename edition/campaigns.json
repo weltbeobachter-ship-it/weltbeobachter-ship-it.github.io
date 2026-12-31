@@ -3229,5 +3229,104 @@
     "digest": "0d7638f2e40e6ed2979b51049e3e996b6a0ff9524b0fdbd7322c76e9c27c5f18",
     "path": "art/products/0d7638f2e40e6ed2979b.webp",
     "review": "original-editorial-only"
+  },
+  "bamboo-desk-organiser": {
+    "name": "Glow Serum Propolis + Niacinamide Gesichtsserum · 30 ml",
+    "brand": "Beauty of Joseon",
+    "source": "8b2be30d0bc96d853c5df4c814e1e75db7f5f23ad521d64bd7fc882a9ef4a343",
+    "panel": 0,
+    "digest": "3893867ba0f22662b4e8f22ee392882856e6428cdfb958fe538af561f6020a09",
+    "path": "art/products/3893867ba0f22662b4e8.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-cerave-foaming-cleanser-236-ml": {
+    "name": "Foaming Cleanser · 236 ml",
+    "brand": "CeraVe",
+    "source": "8b2be30d0bc96d853c5df4c814e1e75db7f5f23ad521d64bd7fc882a9ef4a343",
+    "panel": 1,
+    "digest": "63ebc5e1732dd9861feecce2ac75137b15424287fbc42bb8af9cc9d10bac4d6a",
+    "path": "art/products/63ebc5e1732dd9861fee.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-beauty-of-joseon-green-plum-refreshing-cleanser-100-ml": {
+    "name": "Green Plum Refreshing Cleanser · 100 ml",
+    "brand": "Beauty of Joseon",
+    "source": "8b2be30d0bc96d853c5df4c814e1e75db7f5f23ad521d64bd7fc882a9ef4a343",
+    "panel": 3,
+    "digest": "b4a1ffd10d58f960fe49c874ee7e6b956288e19d91d1e5d8e6b0ff3b016b2756",
+    "path": "art/products/b4a1ffd10d58f960fe49.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-moroccanoil-hydrating-shampoo-haarshampoo-250-ml": {
+    "name": "Hydrating Shampoo Haarshampoo · 250 ml",
+    "brand": "Moroccanoil",
+    "source": "3426c167ba5023911265ec6c6f04d6be523d35d29b74a488facb32a094c9916c",
+    "panel": 1,
+    "digest": "cb5bac7219971a4f2c273282eb851af8eaebae6f37515322be9374be1ff722cc",
+    "path": "art/products/cb5bac7219971a4f2c27.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-moroccanoil-hydrating-conditioner-conditioner-250-ml": {
+    "name": "Hydrating Conditioner Conditioner · 250 ml",
+    "brand": "Moroccanoil",
+    "source": "3426c167ba5023911265ec6c6f04d6be523d35d29b74a488facb32a094c9916c",
+    "panel": 2,
+    "digest": "d60c30b4089a32823bacfd1280121d3e1e082f1afa7a4dc247648ede88f254b2",
+    "path": "art/products/d60c30b4089a32823bac.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-wella-professionals-ultimate-repair-haarshampoo-250-ml": {
+    "name": "Ultimate Repair Haarshampoo · 250 ml",
+    "brand": "Wella Professionals",
+    "source": "3426c167ba5023911265ec6c6f04d6be523d35d29b74a488facb32a094c9916c",
+    "panel": 3,
+    "digest": "4898a0a425d3851b4f3da1590c14764103ffd8e15932e5124f7bada49f6379bb",
+    "path": "art/products/4898a0a425d3851b4f3d.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-l-or-al-paris-false-lash-telescopic-gold-mascara-8-4-ml-nr-00-schwarz": {
+    "name": "False Lash Telescopic Gold Mascara · 8.4 ml · Nr. 00 - Schwarz",
+    "brand": "L'Oréal Paris",
+    "source": "502b0a275e367b83d0282ceb75ca9bb86afb145d6538d84510f7dae3368d5e2e",
+    "panel": 2,
+    "digest": "2124ee44745c2621437e3f4cdfe18dd258c6fa53c69eafa1de4a82e4691a8e42",
+    "path": "art/products/2124ee44745c2621437e.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-lanc-me-monsieur-big-waterproof-mascara-10-ml-nr-118": {
+    "name": "Monsieur Big Waterproof Mascara · 10 ml · Nr. 118",
+    "brand": "Lancôme",
+    "source": "502b0a275e367b83d0282ceb75ca9bb86afb145d6538d84510f7dae3368d5e2e",
+    "panel": 3,
+    "digest": "64a3e312dd491821455ae371a8ee387a8a467a44755d36d9202d31242d7180b6",
+    "path": "art/products/64a3e312dd491821455a.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-lanc-me-bi-facil-augenmake-up-entferner-125-ml": {
+    "name": "Bi-Facil Augenmake-up Entferner · 125 ml",
+    "brand": "Lancôme",
+    "source": "9ba280916347a8db35fb03153301d05c5a428b8987afd659647ebcfc5a566943",
+    "panel": 0,
+    "digest": "8e1c9d571824bb4f301bdef2ccd4584152a0303c318fa9a8319b4395b266c579",
+    "path": "art/products/8e1c9d571824bb4f301b.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-anua-heartleaf-77-hyaluron-soothing-toner-250-ml": {
+    "name": "Heartleaf 77+ Hyaluron Soothing Toner · 250 ml",
+    "brand": "Anua",
+    "source": "9ba280916347a8db35fb03153301d05c5a428b8987afd659647ebcfc5a566943",
+    "panel": 2,
+    "digest": "b723ccbcfbfb6cce61c9303589ed455b5762ff42814796ff9aed1cfbfbf0fa39",
+    "path": "art/products/b723ccbcfbfb6cce61c9.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-beauty-of-joseon-red-bean-water-gel-gesichtsgel-100-ml": {
+    "name": "Red Bean Water Gel Gesichtsgel · 100 ml",
+    "brand": "Beauty of Joseon",
+    "source": "9ba280916347a8db35fb03153301d05c5a428b8987afd659647ebcfc5a566943",
+    "panel": 3,
+    "digest": "c85a782376dd47a07ad5befc808725706b8794af1397632006e85c9a9336aa72",
+    "path": "art/products/c85a782376dd47a07ad5.webp",
+    "review": "original-editorial-only"
   }
 }
