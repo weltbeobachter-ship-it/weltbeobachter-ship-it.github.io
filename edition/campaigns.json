@@ -3544,5 +3544,131 @@
     "digest": "7d4005c11441c1bba71e34cb0000af6a6244d5d929d938f6fdae858f1ee2d777",
     "path": "art/products/7d4005c11441c1bba71e.webp",
     "review": "original-editorial-only"
+  },
+  "beqva-redken-acidic-bonding-concentrate-haarshampoo-300-ml": {
+    "name": "Acidic Bonding Concentrate Haarshampoo · 300 ml",
+    "brand": "Redken",
+    "source": "f6804b8a0f23a934bf7955838d3b2db8dc1039fd49742adcb7714028cbb3d642",
+    "panel": 0,
+    "digest": "77f2bde135d123a5eb61019cc469fbfca49d0bc1d2b29f8508ed57144e51c951",
+    "path": "art/products/77f2bde135d123a5eb61.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-redken-acidic-bonding-concentrate-conditioner-300-ml": {
+    "name": "Acidic Bonding Concentrate Conditioner · 300 ml",
+    "brand": "Redken",
+    "source": "f6804b8a0f23a934bf7955838d3b2db8dc1039fd49742adcb7714028cbb3d642",
+    "panel": 1,
+    "digest": "bd33ee993678238e5ca7ff1b20a6998f7cf5031b82716d8f84a735d61a94734b",
+    "path": "art/products/bd33ee993678238e5ca7.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-clinique-dramatically-different-moisturizing-gel-125-ml": {
+    "name": "Dramatically Different Moisturizing Gel · 125 ml",
+    "brand": "Clinique",
+    "source": "f6804b8a0f23a934bf7955838d3b2db8dc1039fd49742adcb7714028cbb3d642",
+    "panel": 2,
+    "digest": "8d4f7bb5bc1075adf54235491b1a2609f2ce640a238614fc38502319e7da33b3",
+    "path": "art/products/8d4f7bb5bc1075adf542.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-artdeco-mineral-powder-mineral-make-up-15-g-nr-6-honey": {
+    "name": "Mineral Powder Mineral Make-up · 15 g · Nr. 6 - Honey",
+    "brand": "ARTDECO",
+    "source": "ba033f6e3a0c5ba0356c2b865d0e3c5cda91575a7051a395b0bf60bb823d84bd",
+    "panel": 0,
+    "digest": "51d7779c0ff8936a6f50cbb3235660ce17cb19384159fea8ab0c18dd55877ac9",
+    "path": "art/products/51d7779c0ff8936a6f50.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-artdeco-high-definition-kompaktpuder-10-g-nr-6-soft-fawn": {
+    "name": "High Definition Kompaktpuder · 10 g · Nr. 6 - Soft Fawn",
+    "brand": "ARTDECO",
+    "source": "ba033f6e3a0c5ba0356c2b865d0e3c5cda91575a7051a395b0bf60bb823d84bd",
+    "panel": 1,
+    "digest": "36f5f6482bd009dc5f9da8d7d6f08823b34990a36498bc5aded60236ddd24ad4",
+    "path": "art/products/36f5f6482bd009dc5f9d.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-artdeco-perfect-stick-abdeckstift-4-g-nr-3-bright-apricot": {
+    "name": "Perfect Stick Abdeckstift · 4 g · Nr. 3 - Bright Apricot",
+    "brand": "ARTDECO",
+    "source": "ba033f6e3a0c5ba0356c2b865d0e3c5cda91575a7051a395b0bf60bb823d84bd",
+    "panel": 3,
+    "digest": "d9c78c4463e02c20842c3793b0a4fac4ce689c33febdc8296399f3d3a8da7003",
+    "path": "art/products/d9c78c4463e02c20842c.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-clinique-even-better-spf-15-30-ml-cn-70-vanilla": {
+    "name": "Even Better SPF 15 · 30 ml · CN 70 Vanilla",
+    "brand": "Clinique",
+    "source": "e798a710c55f3fbeadf982549a5e6be43bccf45f2656664b204598fde3df423f",
+    "panel": 0,
+    "digest": "5de0fe78597cb3e0474cd6e85b902d37d4a04622ede8fc184c712fb88cf46c13",
+    "path": "art/products/5de0fe78597cb3e0474c.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-clinique-even-better-all-over-concealer-eraser-concealer-6-ml-nr-cn-74-beige": {
+    "name": "Even Better All Over Concealer + Eraser Concealer · 6 ml · Nr. Cn 74 - Beige",
+    "brand": "Clinique",
+    "source": "e798a710c55f3fbeadf982549a5e6be43bccf45f2656664b204598fde3df423f",
+    "panel": 1,
+    "digest": "91d2f1106265d19ac65942c42810ea4fe1485519e97429f8034587ba0f93f8b5",
+    "path": "art/products/91d2f1106265d19ac659.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-benefit-cosmetics-the-porefessional-power-powder-mattierendes-loses-puder-zum-fixieren-loser-puder-8-g": {
+    "name": "The POREfessional Power Powder - Mattierendes loses Puder zum Fixieren Loser Puder · 8 g",
+    "brand": "Benefit Cosmetics",
+    "source": "e798a710c55f3fbeadf982549a5e6be43bccf45f2656664b204598fde3df423f",
+    "panel": 2,
+    "digest": "3dd756650a1e18f8ba53acf9b8cbf7f49c0b0e9f0d69dd0efce643f4148d2055",
+    "path": "art/products/3dd756650a1e18f8ba53.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-est-e-lauder-advanced-night-repair-eye-gel-augengel-15-ml": {
+    "name": "Advanced Night Repair Eye Gel Augengel · 15 ml",
+    "brand": "Estée Lauder",
+    "source": "e798a710c55f3fbeadf982549a5e6be43bccf45f2656664b204598fde3df423f",
+    "panel": 3,
+    "digest": "b06a2a402fda6a01e3f5634e2fe30a383d9a9c35f64332af514f8025d1e2935a",
+    "path": "art/products/b06a2a402fda6a01e3f5.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-est-e-lauder-daywear-multi-protection-anti-oxidant-24h-50-ml": {
+    "name": "DayWear Multi-Protection Anti-Oxidant 24H · 50 ml",
+    "brand": "Estée Lauder",
+    "source": "e4783457a49d4d3a2cd543058ce9d8df7f0f5bd62a68b1e522a0d0955a7c50c8",
+    "panel": 0,
+    "digest": "78e9f97619fb0c408eefb36f34bc84a93e7f3bbe51ffd2b93d92409707ecc626",
+    "path": "art/products/78e9f97619fb0c408eef.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-lanc-me-hydra-zen-day-creme-tagescreme-50-ml": {
+    "name": "Hydra Zen Day Creme Tagescreme · 50 ml",
+    "brand": "Lancôme",
+    "source": "e4783457a49d4d3a2cd543058ce9d8df7f0f5bd62a68b1e522a0d0955a7c50c8",
+    "panel": 1,
+    "digest": "62ba19c6ea902da94e678ce4c37c7ccda770629f1fab6d1e702fb2df79b8aff9",
+    "path": "art/products/62ba19c6ea902da94e67.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-lanc-me-hydra-zen-anti-stress-glow-gesichtsfluid-50-ml": {
+    "name": "Hydra Zen Anti-Stress Glow Gesichtsfluid · 50 ml",
+    "brand": "Lancôme",
+    "source": "e4783457a49d4d3a2cd543058ce9d8df7f0f5bd62a68b1e522a0d0955a7c50c8",
+    "panel": 2,
+    "digest": "36f381f9c575b37e794d1c3fa31cc64c8d2958419a7dc41aa476cbf35fd1b300",
+    "path": "art/products/36f381f9c575b37e794d.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-bioderma-s-bium-hydra-intensiv-feuchtigkeitsspendende-anti-akne-pflege-ausgleichend-40-ml": {
+    "name": "Sébium Hydra - intensiv feuchtigkeitsspendende Anti-Akne-Pflege, ausgleichend · 40 ml",
+    "brand": "Bioderma",
+    "source": "e4783457a49d4d3a2cd543058ce9d8df7f0f5bd62a68b1e522a0d0955a7c50c8",
+    "panel": 3,
+    "digest": "25b2278471bd1dbac9d57821624d218e6dd0e52ff6639f3604667b5d75175ed3",
+    "path": "art/products/25b2278471bd1dbac9d5.webp",
+    "review": "original-editorial-only"
   }
 }

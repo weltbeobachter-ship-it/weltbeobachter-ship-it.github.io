@@ -11,7 +11,12 @@ assert.equal(read('dist/app.js','utf8').includes('sb_publishable_'),admin)
 for(const l of langs){
  files.push(l+'/index.html')
  if(!admin){
- files.push(...['brand','brands','article','archive','issue'].map(x=>l+'/'+x))
+ // Non-indexed small brands use the same noindex SPA fallback as product routes.
+ assert(read('dist/index.html','utf8').includes('noindex,follow'))
+ files.push(...['brands','article','archive','issue'].map(x=>l+'/'+x))
+ for(const [,path] of xml.matchAll(/<loc>https:\/\/magazin\.beqva\.de\/([a-z]+\/brand\/[^/<]+)/g)){
+   if(path.startsWith(l+'/'))files.push(path)
+ }
  for(const id of [...Object.values(aliases),...Object.keys(notes).filter(x=>!Object.hasOwn(aliases,x))])files.push(l+'/product/'+id)
  }
 }
