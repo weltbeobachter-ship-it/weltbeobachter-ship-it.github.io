@@ -2284,5 +2284,86 @@
     "digest": "cfaac6085f5f33c957712488e1b238049a0de480bf7c7cbbe96c3481ca8bb699",
     "path": "art/products/cfaac6085f5f33c95771.webp",
     "review": "original-editorial-only"
+  },
+  "beqva-herm-s-un-jardin-cyth-re-eau-de-toilette-100-ml": {
+    "name": "Un Jardin à Cythère Eau de Toilette · 100 ml",
+    "brand": "Hermès",
+    "source": "4d89dae2c3944a248f5dd9daf0202b216b71bacf4e7ba0260c41a09bce87b7e7",
+    "panel": 1,
+    "digest": "2167119963115591303f7820922aff3155979943d9b5ea92d5622d3a560a1c09",
+    "path": "art/products/2167119963115591303f.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-herm-s-concentr-d-orange-verte-eau-de-toilette-100-ml": {
+    "name": "Concentré d'Orange Verte Eau de Toilette · 100 ml",
+    "brand": "Hermès",
+    "source": "4d89dae2c3944a248f5dd9daf0202b216b71bacf4e7ba0260c41a09bce87b7e7",
+    "panel": 2,
+    "digest": "d01ba1975184306cca79862863b7d74d35b68faa30543a3c461ba5e37c6c1c09",
+    "path": "art/products/d01ba1975184306cca79.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-herm-s-h24-eau-de-toilette-100-ml": {
+    "name": "H24 Eau de Toilette · 100 ml",
+    "brand": "Hermès",
+    "source": "4d89dae2c3944a248f5dd9daf0202b216b71bacf4e7ba0260c41a09bce87b7e7",
+    "panel": 3,
+    "digest": "dc6700c996af5dc647e31caf11fc840a65636882b5b168187e2cc688f4e069ba",
+    "path": "art/products/dc6700c996af5dc647e3.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-kenzo-homme-eau-marine-eau-de-toilette-60-ml": {
+    "name": "Homme Eau Marine Eau de Toilette · 60 ml",
+    "brand": "Kenzo",
+    "source": "209905416c559e35559f17118e4c7ef66ad71030096c178f1e8cbee38ca76ff2",
+    "panel": 0,
+    "digest": "2bfa448c139dd8899ce59d60d7775aa8e6064891cda3f70e48b029729e3010f9",
+    "path": "art/products/2bfa448c139dd8899ce5.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-kenzo-le-rouge-flower-by-kenzo-eau-de-parfum-50-ml": {
+    "name": "LE ROUGE FLOWER by KENZO Eau de Parfum · 50 ml",
+    "brand": "Kenzo",
+    "source": "209905416c559e35559f17118e4c7ef66ad71030096c178f1e8cbee38ca76ff2",
+    "panel": 1,
+    "digest": "97cc52e9ea552be6b6e4aa92a610f143b83c0462b8358e9ef03bc133ab58c9bf",
+    "path": "art/products/97cc52e9ea552be6b6e4.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-kenzo-flower-ikebana-mimosa-by-kenzo-eau-de-parfum-40-ml": {
+    "name": "Flower Ikebana Mimosa by Kenzo Eau de Parfum · 40 ml",
+    "brand": "Kenzo",
+    "source": "209905416c559e35559f17118e4c7ef66ad71030096c178f1e8cbee38ca76ff2",
+    "panel": 2,
+    "digest": "b3702d76df3bf4cbadc14516416794bf3755302ca8903a344a51c8bc47160400",
+    "path": "art/products/b3702d76df3bf4cbadc1.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-kenzo-kenzo-homme-indigo-eau-de-parfum-60-ml": {
+    "name": "Kenzo Homme Indigo Eau de Parfum · 60 ml",
+    "brand": "Kenzo",
+    "source": "713147d53cb2b8153c938ae910949615820a9d87f96c2abfbd999bc58cefe858",
+    "panel": 0,
+    "digest": "eab56a2f466b3d6d512cd0942336bd14246e95ee52ad9d04b95262ece082ed4b",
+    "path": "art/products/eab56a2f466b3d6d512c.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-purito-wonder-releaf-centella-spot-patch-pimple-patches-51-stk": {
+    "name": "Wonder Releaf Centella Spot Patch Pimple Patches · 51 Stk",
+    "brand": "Purito",
+    "source": "bc303f0614ed44edf8f432b7d7d0f62234efe72cf357c4a16c10650941765778",
+    "panel": 2,
+    "digest": "9b439c937cbd1d35673c5076c67209320d2bb6186ea15db5cc1c26261f1cf5a6",
+    "path": "art/products/9b439c937cbd1d35673c.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-tangle-teezer-the-large-ultimate-detangler-black-gloss-no-tangle-b-rste-1-stk": {
+    "name": "The Large Ultimate Detangler Black Gloss No Tangle Bürste · 1 Stk",
+    "brand": "Tangle Teezer",
+    "source": "bc303f0614ed44edf8f432b7d7d0f62234efe72cf357c4a16c10650941765778",
+    "panel": 3,
+    "digest": "481cea5fa921b4f21cbc4fde06007319801f471ffc72b35f9fdf4e1edcbd7027",
+    "path": "art/products/481cea5fa921b4f21cbc.webp",
+    "review": "original-editorial-only"
   }
 }
