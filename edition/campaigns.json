@@ -2086,5 +2086,86 @@
     "digest": "9a1340a6d053e5a7d3b17b6a27a4df6cc0d16a4e91c3a90475046cb4d39bab5e",
     "path": "art/products/9a1340a6d053e5a7d3b1.webp",
     "review": "original-editorial-only"
+  },
+  "beqva-herm-s-terre-d-herm-s-eau-de-toilette-50-ml": {
+    "name": "Terre d'Hermès Eau de Toilette · 50 ml",
+    "brand": "Hermès",
+    "source": "7068b6ceecd7c39a4e55200b5ba5097c1f05fd455be9a156c213a41053ec13b3",
+    "panel": 0,
+    "digest": "a0def09e66bbda619f6f6806398e66a7271640b05c7e74697115805b794ce6f1",
+    "path": "art/products/a0def09e66bbda619f6f.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-kenzo-flower-by-kenzo-eau-de-parfum-100-ml": {
+    "name": "Flower by Kenzo Eau de Parfum · 100 ml",
+    "brand": "Kenzo",
+    "source": "7068b6ceecd7c39a4e55200b5ba5097c1f05fd455be9a156c213a41053ec13b3",
+    "panel": 1,
+    "digest": "924aaecea7e17a4a9aa6643d0ec3f1ef01d431edf58a63743962bddc29ad8c8c",
+    "path": "art/products/924aaecea7e17a4a9aa6.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-herm-s-bar-nia-eau-de-parfum-100-ml": {
+    "name": "Barénia Eau de Parfum · 100 ml",
+    "brand": "Hermès",
+    "source": "7068b6ceecd7c39a4e55200b5ba5097c1f05fd455be9a156c213a41053ec13b3",
+    "panel": 2,
+    "digest": "e0c98bf5a537179fdce05ee002a667980bc79895ee024d41f1d0315638898af7",
+    "path": "art/products/e0c98bf5a537179fdce0.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-guerlain-l-homme-id-al-eau-de-parfum-50-ml": {
+    "name": "L'Homme Idéal Eau de Parfum · 50 ml",
+    "brand": "Guerlain",
+    "source": "095a7a9f41decf1cf4d9d8baeaa140f659dfb9cd6162803904287e482927d09f",
+    "panel": 0,
+    "digest": "cfdc714f1e2259d2fad0ab97e3d9d4139d2e4c6b5a53a8db3648ab5ce1f9d2a7",
+    "path": "art/products/cfdc714f1e2259d2fad0.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-guerlain-aqua-allegoria-pamplelune-eau-de-toilette-75-ml": {
+    "name": "Aqua Allegoria Pamplelune Eau de Toilette · 75 ml",
+    "brand": "Guerlain",
+    "source": "095a7a9f41decf1cf4d9d8baeaa140f659dfb9cd6162803904287e482927d09f",
+    "panel": 1,
+    "digest": "a329f84a8fa539eb4d6bc7cb721d52c71008484b48b0c97a968ec0d92f6a34a3",
+    "path": "art/products/a329f84a8fa539eb4d6b.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-lacoste-l-12-12-blanc-eau-de-parfum-50-ml": {
+    "name": "L.12.12 Blanc Eau de Parfum · 50 ml",
+    "brand": "Lacoste",
+    "source": "095a7a9f41decf1cf4d9d8baeaa140f659dfb9cd6162803904287e482927d09f",
+    "panel": 3,
+    "digest": "1da4865438d0f89cf327390944bab4642c2351e3cb61ec1f5b78e196430d2e4b",
+    "path": "art/products/1da4865438d0f89cf327.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-kenzo-homme-intense-eau-de-toilette-60-ml": {
+    "name": "HOMME Intense Eau de Toilette · 60 ml",
+    "brand": "Kenzo",
+    "source": "e502148f1f1279dabb123d4f55bae9cc442f0f8d386cbb01a550e74335b6df98",
+    "panel": 0,
+    "digest": "078aa01b474a691d47debeb7757abb2e317f37ed97be9cdb85b9a3d8949926ec",
+    "path": "art/products/078aa01b474a691d47de.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-cacharel-amor-amor-eau-de-toilette-100-ml": {
+    "name": "Amor Amor Eau de Toilette · 100 ml",
+    "brand": "Cacharel",
+    "source": "e502148f1f1279dabb123d4f55bae9cc442f0f8d386cbb01a550e74335b6df98",
+    "panel": 2,
+    "digest": "0df598f5a3bb13b7e69f09a204bd79c80b9f0cc5c232dbb827b0b7192f9e77b9",
+    "path": "art/products/0df598f5a3bb13b7e69f.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-guerlain-les-l-gendaires-insolence-eau-de-parfum-75-ml": {
+    "name": "Les Légendaires Insolence Eau de Parfum · 75 ml",
+    "brand": "Guerlain",
+    "source": "e502148f1f1279dabb123d4f55bae9cc442f0f8d386cbb01a550e74335b6df98",
+    "panel": 3,
+    "digest": "cdde7915d96444c39289220419bb7925a72d16bd5a49ca70e279525e5486401f",
+    "path": "art/products/cdde7915d96444c39289.webp",
+    "review": "original-editorial-only"
   }
 }
