@@ -2995,5 +2995,113 @@
     "digest": "2363de2ccf5becbd594a3c09b050aff298c21ac7ec436e848394af7f11b153bf",
     "path": "art/products/2363de2ccf5becbd594a.webp",
     "review": "original-editorial-only"
+  },
+  "beqva-revlon-professional-d-fi-d-struct-stylingcreme-75-g": {
+    "name": "d:fi D:Struct Stylingcreme · 75 g",
+    "brand": "Revlon Professional",
+    "source": "3370793554b0c0c1eadea731e4397866171f95841daeec6098b701e9c2bd25ca",
+    "panel": 0,
+    "digest": "dee8d722a3ca411a88ac7b95b4ec7489b155ed73d71e6a382aaee584d41f99bc",
+    "path": "art/products/dee8d722a3ca411a88ac.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-moroccanoil-weightless-mask-haarmaske-75-ml": {
+    "name": "Weightless Mask Haarmaske · 75 ml",
+    "brand": "Moroccanoil",
+    "source": "3370793554b0c0c1eadea731e4397866171f95841daeec6098b701e9c2bd25ca",
+    "panel": 1,
+    "digest": "d673861c1c3b8a740b0aab11ff01d8d9155ad1e0b7dca9dd913f7e9e2a9a5ee9",
+    "path": "art/products/d673861c1c3b8a740b0a.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-moroccanoil-dry-shampoo-light-trockenshampoo-65-ml": {
+    "name": "Dry Shampoo Light Trockenshampoo · 65 ml",
+    "brand": "Moroccanoil",
+    "source": "3370793554b0c0c1eadea731e4397866171f95841daeec6098b701e9c2bd25ca",
+    "panel": 2,
+    "digest": "80db1654e4ac0e49cb0056a067316ddb8422aea9c87597996088365c05bd10f6",
+    "path": "art/products/80db1654e4ac0e49cb00.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-real-techniques-miracle-complexion-sponge-light-to-medium-coverage-make-up-schwamm-1-stk": {
+    "name": "Miracle Complexion Sponge light to medium coverage Make-Up Schwamm · 1 Stk",
+    "brand": "Real Techniques",
+    "source": "3370793554b0c0c1eadea731e4397866171f95841daeec6098b701e9c2bd25ca",
+    "panel": 3,
+    "digest": "cef99cd3176c40c5243142d2a7699eefb6f2ab3c2c8cff8601de8b04f905586b",
+    "path": "art/products/cef99cd3176c40c52431.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-real-techniques-artist-essentials-pinselset-1-stk": {
+    "name": "Artist Essentials Pinselset · 1 Stk",
+    "brand": "Real Techniques",
+    "source": "70de52e37acb4a2ba590adc340e11f7e511904c5c20395be0d734c492e03d894",
+    "panel": 0,
+    "digest": "bac1533990e5d76aa43798c9ba9ef5969e364d66c83e22d34dfd5d22fdb8b089",
+    "path": "art/products/bac1533990e5d76aa437.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-revlon-professional-re-start-color-protective-jelly-mask-haarmaske-250-ml": {
+    "name": "Re/Start COLOR Protective Jelly Mask Haarmaske · 250 ml",
+    "brand": "Revlon Professional",
+    "source": "70de52e37acb4a2ba590adc340e11f7e511904c5c20395be0d734c492e03d894",
+    "panel": 1,
+    "digest": "8b78f942b869099ea2b4048bd861aa4962c107d40692e29cc201e323e0046c06",
+    "path": "art/products/8b78f942b869099ea2b4.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-moroccanoil-moisture-repair-conditioner-250-ml": {
+    "name": "Moisture Repair Conditioner · 250 ml",
+    "brand": "Moroccanoil",
+    "source": "70de52e37acb4a2ba590adc340e11f7e511904c5c20395be0d734c492e03d894",
+    "panel": 2,
+    "digest": "1a4cb9e7ebd00338c54a1675d9c68dd4a3423832c63d267dd486ce56400f97b5",
+    "path": "art/products/1a4cb9e7ebd00338c54a.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-real-techniques-mini-brush-drama-kit-pinselset-1-stk": {
+    "name": "Mini Brush Drama Kit Pinselset · 1 Stk",
+    "brand": "Real Techniques",
+    "source": "70de52e37acb4a2ba590adc340e11f7e511904c5c20395be0d734c492e03d894",
+    "panel": 3,
+    "digest": "c03ec0b83b5345507e503067c5ad90e762a224423c16e6287e820042837afe79",
+    "path": "art/products/c03ec0b83b5345507e50.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-jean-paul-gaultier-le-male-eau-de-toilette-75-ml": {
+    "name": "Le Male Eau de Toilette · 75 ml",
+    "brand": "Jean Paul Gaultier",
+    "source": "3906feaef66c47a1439582bf91af1dadf19fc7c59f07a67fff4d10c7ed643974",
+    "panel": 1,
+    "digest": "17043ca0c4bb9675979c81005279c46c5fe478a9e246eeeffbfccec51c0268ab",
+    "path": "art/products/17043ca0c4bb9675979c.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-lanc-me-la-vie-est-belle-eau-de-parfum-50-ml": {
+    "name": "La vie est belle Eau de Parfum · 50 ml",
+    "brand": "Lancôme",
+    "source": "3906feaef66c47a1439582bf91af1dadf19fc7c59f07a67fff4d10c7ed643974",
+    "panel": 2,
+    "digest": "f3de4bd4eddc820dbe834d090966b0e1b349ccdf2cf8016d0d955fc090e01065",
+    "path": "art/products/f3de4bd4eddc820dbe83.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-jean-paul-gaultier-la-belle-eau-de-parfum-50-ml": {
+    "name": "La Belle Eau de Parfum · 50 ml",
+    "brand": "Jean Paul Gaultier",
+    "source": "9ae9a6ac1e3c1e3042f32cf4d3fdf6e44e6c05f98ff4a08c05c98478a22af187",
+    "panel": 0,
+    "digest": "9d240520cf7b7ce5f7382b18bf54bea3a0c8237c6c65afed5bb521a2b983634d",
+    "path": "art/products/9d240520cf7b7ce5f738.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-giorgio-armani-my-way-eau-de-parfum-50-ml": {
+    "name": "My Way Eau de Parfum · 50 ml",
+    "brand": "Giorgio Armani",
+    "source": "9ae9a6ac1e3c1e3042f32cf4d3fdf6e44e6c05f98ff4a08c05c98478a22af187",
+    "panel": 3,
+    "digest": "658761d6c4ba63ddc39bb03cdeb21ec14e8798cd34e3a732d18fe078e15a3465",
+    "path": "art/products/658761d6c4ba63ddc39b.webp",
+    "review": "original-editorial-only"
   }
 }
