@@ -3139,5 +3139,95 @@
     "digest": "e3316cd515313cd56f626f00aa4e37e02b9f2d66d048fcd3941636f6ac4242f1",
     "path": "art/products/e3316cd515313cd56f62.webp",
     "review": "original-editorial-only"
+  },
+  "beqva-valentino-born-in-roma-donna-eau-de-parfum-50-ml": {
+    "name": "Born in Roma Donna Eau de Parfum · 50 ml",
+    "brand": "Valentino",
+    "source": "c97789b4ca729c185648c2c52ae198c7b17f73e4c1aa0c04dec3f7f182a1f034",
+    "panel": 2,
+    "digest": "94ff14845b9adca28417fd81426475029a140d305bac7dfd6b7ab3a62f27c558",
+    "path": "art/products/94ff14845b9adca28417.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-carolina-herrera-good-girl-edp-50-ml": {
+    "name": "Good Girl Eau de Parfum · 50 ml",
+    "brand": "Carolina Herrera",
+    "source": "c97789b4ca729c185648c2c52ae198c7b17f73e4c1aa0c04dec3f7f182a1f034",
+    "panel": 3,
+    "digest": "b212bbda4898112fe7744753803f1da7bdc46b8699e427141989d9318f12ba7f",
+    "path": "art/products/b212bbda4898112fe774.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-maybelline-super-stay-vinyl-ink-lippenstift-4-2-ml-nr-25-red-hot": {
+    "name": "Super Stay Vinyl Ink Lippenstift · 4.2 ml · Nr. 25 - Red-Hot",
+    "brand": "Maybelline",
+    "source": "0d4e74c6ea1cc471314f3aafd9995d1be6bded8315a5048db65035247b52015f",
+    "panel": 0,
+    "digest": "4bd06d2bd6bf380fd16699f319241598547da49d3d1e49b7d525b8cef30a61a5",
+    "path": "art/products/4bd06d2bd6bf380fd166.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-artdeco-soft-eye-liner-waterproof-1-2-g-nr-11-deep-forest-brown": {
+    "name": "Soft Eye Liner Waterproof · 1.2 g · Nr. 11 - Deep Forest Brown",
+    "brand": "ARTDECO",
+    "source": "07ca615cb9c2df429178608bddb10c2336fa6d60e67e272baef9572792ddb50d",
+    "panel": 0,
+    "digest": "f0606df6f80d7d11e7f4493390ad39837c58bcb570112882abf686aa3ec15ee4",
+    "path": "art/products/f0606df6f80d7d11e7f4.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-l-or-al-paris-true-match-30-ml-nr-1-5n": {
+    "name": "True Match · 30 ml · Nr. 1.5N",
+    "brand": "L'Oréal Paris",
+    "source": "07ca615cb9c2df429178608bddb10c2336fa6d60e67e272baef9572792ddb50d",
+    "panel": 1,
+    "digest": "eb2456c89a9506eb5a998990e1d2f9d2df898a6d28a9c947b8e492f42c0771e8",
+    "path": "art/products/eb2456c89a9506eb5a99.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-cosrx-advanced-snail-92-all-in-one-100-g": {
+    "name": "Advanced Snail 92 All in One · 100 g",
+    "brand": "COSRX",
+    "source": "07ca615cb9c2df429178608bddb10c2336fa6d60e67e272baef9572792ddb50d",
+    "panel": 2,
+    "digest": "fd630030be37c0de66763ccdade8c442d0c41171d0955e4757b28487021049b8",
+    "path": "art/products/fd630030be37c0de6676.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-beauty-of-joseon-ginseng-essence-water-150-ml": {
+    "name": "Ginseng Essence Water · 150 ml",
+    "brand": "Beauty of Joseon",
+    "source": "8b657ab1343db389d7e4c965c75078c7e8e0a58d9c7d028715a197f19a3ee806",
+    "panel": 0,
+    "digest": "da20efe6ec88cfc55c39dde837d3aac67ac656838a0b3e7ebc85967878f03aa5",
+    "path": "art/products/da20efe6ec88cfc55c39.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-k-rastase-nutritive-nectar-thermique-150-ml": {
+    "name": "Nutritive Nectar Thermique · 150 ml",
+    "brand": "Kérastase",
+    "source": "8b657ab1343db389d7e4c965c75078c7e8e0a58d9c7d028715a197f19a3ee806",
+    "panel": 1,
+    "digest": "897e395e00e4eafe7c04c520e3e0d253982a3491731ca5e90c22a17e01a55294",
+    "path": "art/products/897e395e00e4eafe7c04.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-beauty-of-joseon-revive-serum-ginseng-snail-mucin-gesichtsserum-30-ml": {
+    "name": "Revive Serum Ginseng + Snail Mucin Gesichtsserum · 30 ml",
+    "brand": "Beauty of Joseon",
+    "source": "8b657ab1343db389d7e4c965c75078c7e8e0a58d9c7d028715a197f19a3ee806",
+    "panel": 2,
+    "digest": "efbdb62022f85b81db9f43d585c1afc51cb6218f2f4d0aa7a6592c9b3d57d730",
+    "path": "art/products/efbdb62022f85b81db9f.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-skin1004-madagascar-centella-ampoule-55-ml": {
+    "name": "Madagascar Centella Ampoule Gesichtsserum · 55 ml",
+    "brand": "SKIN1004",
+    "source": "8b657ab1343db389d7e4c965c75078c7e8e0a58d9c7d028715a197f19a3ee806",
+    "panel": 3,
+    "digest": "0d7638f2e40e6ed2979b51049e3e996b6a0ff9524b0fdbd7322c76e9c27c5f18",
+    "path": "art/products/0d7638f2e40e6ed2979b.webp",
+    "review": "original-editorial-only"
   }
 }
