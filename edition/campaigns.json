@@ -3670,5 +3670,122 @@
     "digest": "25b2278471bd1dbac9d57821624d218e6dd0e52ff6639f3604667b5d75175ed3",
     "path": "art/products/25b2278471bd1dbac9d5.webp",
     "review": "original-editorial-only"
+  },
+  "beqva-artdeco-perfect-teint-concealer-2-ml-nr-9-ivory": {
+    "name": "Perfect Teint Concealer · 2 ml · Nr. 9 - Ivory",
+    "brand": "ARTDECO",
+    "source": "d0baf40d0b814258e0709685d8f4093ac1229e2bf7e2fae00a76371b95029f7c",
+    "panel": 0,
+    "digest": "2ea9f32ef0911679294ef594dfed017ac5facf118fe58385118ffdb2ac1c7165",
+    "path": "art/products/2ea9f32ef0911679294e.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-k-rastase-nutritive-lait-vital-conditioner-200-ml": {
+    "name": "Nutritive Lait Vital Conditioner · 200 ml",
+    "brand": "Kérastase",
+    "source": "d0baf40d0b814258e0709685d8f4093ac1229e2bf7e2fae00a76371b95029f7c",
+    "panel": 1,
+    "digest": "48dc3a6357b07c1c56267db956a1a9e959b7a265f2e003f3b116f463455ce395",
+    "path": "art/products/48dc3a6357b07c1c5626.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-redken-all-soft-heavy-cream-haarmaske-250-ml": {
+    "name": "All Soft Heavy Cream Haarmaske · 250 ml",
+    "brand": "Redken",
+    "source": "d0baf40d0b814258e0709685d8f4093ac1229e2bf7e2fae00a76371b95029f7c",
+    "panel": 2,
+    "digest": "40c68e0b64604b2506f676ed8768c8cc417e4ece3130661fbf349a71cee03a95",
+    "path": "art/products/40c68e0b64604b2506f6.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-redken-all-soft-conditioner-500-ml": {
+    "name": "All Soft Conditioner · 500 ml",
+    "brand": "Redken",
+    "source": "d0baf40d0b814258e0709685d8f4093ac1229e2bf7e2fae00a76371b95029f7c",
+    "panel": 3,
+    "digest": "0596b230a68d47fe61746197fc99a36eba1ad1757741f2199ecec732436288d0",
+    "path": "art/products/0596b230a68d47fe6174.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-redken-all-soft-mega-curls-hydramelt-treatment-haarlotion-150-ml": {
+    "name": "All Soft Mega Curls Hydramelt Treatment Haarlotion · 150 ml",
+    "brand": "Redken",
+    "source": "4be3a495ab46292b6bd41a268a4383798c63d989bb19fb80f3371527a16947e9",
+    "panel": 2,
+    "digest": "d3f72928989468d834d16ad639388e0728d19a842ce296e77d9b41f9ae59ea50",
+    "path": "art/products/d3f72928989468d834d1.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-redken-all-soft-moisture-restore-leave-in-150-ml": {
+    "name": "All Soft Moisture Restore Leave-In · 150 ml",
+    "brand": "Redken",
+    "source": "12366ea36d0b1f67b7ef0306b90719a881f3a3579a32be3f8553d283396282c6",
+    "panel": 0,
+    "digest": "37fcb4824c0819a2054676e0ef9b422380cb78dd50dbfa7ea69498f430ac21d8",
+    "path": "art/products/37fcb4824c0819a20546.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-marvis-aquatic-mint-zahnpasta-85-ml": {
+    "name": "Aquatic Mint Zahnpasta · 85 ml",
+    "brand": "Marvis",
+    "source": "12366ea36d0b1f67b7ef0306b90719a881f3a3579a32be3f8553d283396282c6",
+    "panel": 1,
+    "digest": "b77e0ae6eb1a1c57cd58ddcca61792f8286286b2a6f9fd76b628094cca8686fa",
+    "path": "art/products/b77e0ae6eb1a1c57cd58.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-est-e-lauder-sumptuous-extreme-lash-multiplying-volume-mascara-8-ml-nr-01-extreme-black": {
+    "name": "Sumptuous Extreme Lash Multiplying Volume Mascara · 8 ml · Nr. 01 Extreme Black",
+    "brand": "Estée Lauder",
+    "source": "12366ea36d0b1f67b7ef0306b90719a881f3a3579a32be3f8553d283396282c6",
+    "panel": 2,
+    "digest": "8489da0b4bdee8807b75d038881fe5ae8914eb89673196f31747159fcf4bf0e7",
+    "path": "art/products/8489da0b4bdee8807b75.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-benefit-cosmetics-benetint-lip-tint-6-ml-rosenrot": {
+    "name": "Benetint Lip Tint · 6 ml · Rosenrot",
+    "brand": "Benefit Cosmetics",
+    "source": "12366ea36d0b1f67b7ef0306b90719a881f3a3579a32be3f8553d283396282c6",
+    "panel": 3,
+    "digest": "7522f9ee0cfadd913c37236684a12a5dfa5918b6355a09c204d5bb7efa4f3034",
+    "path": "art/products/7522f9ee0cfadd913c37.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-artdeco-perfect-teint-20-ml-nr-35-natural": {
+    "name": "Perfect Teint · 20 ml · Nr. 35 - Natural",
+    "brand": "ARTDECO",
+    "source": "7e62ab242f5ed27cae987f434c5339723fde92bdbe61f8ff0d45e97acf096ba0",
+    "panel": 0,
+    "digest": "e187d99a44f7039b7e70b9dae73b580839cc80d01a2d29e3eceb109fd8f844e2",
+    "path": "art/products/e187d99a44f7039b7e70.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-clinique-even-better-clinical-serum-spf20-30-ml-nr-cn-58-honey": {
+    "name": "Even Better Clinical Serum SPF20 · 30 ml · Nr. CN 58 - Honey",
+    "brand": "Clinique",
+    "source": "7e62ab242f5ed27cae987f434c5339723fde92bdbe61f8ff0d45e97acf096ba0",
+    "panel": 1,
+    "digest": "408b62853bb9fd1a5dba05dc8b56e358dee95879ede6fd14a4a3054e7c01f04c",
+    "path": "art/products/408b62853bb9fd1a5dba.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-jean-paul-gaultier-gaultier-divine-eau-de-parfum-100-ml": {
+    "name": "Gaultier Divine Eau de Parfum · 100 ml",
+    "brand": "Jean Paul Gaultier",
+    "source": "7e62ab242f5ed27cae987f434c5339723fde92bdbe61f8ff0d45e97acf096ba0",
+    "panel": 2,
+    "digest": "afea4c04b2b555bf7788dc79720283de16a70ae61f52814d62bb17c4562fe87c",
+    "path": "art/products/afea4c04b2b555bf7788.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-jean-paul-gaultier-scandal-eau-de-parfum-80-ml": {
+    "name": "Scandal Eau de Parfum · 80 ml",
+    "brand": "Jean Paul Gaultier",
+    "source": "7e62ab242f5ed27cae987f434c5339723fde92bdbe61f8ff0d45e97acf096ba0",
+    "panel": 3,
+    "digest": "855f2f65cdf93612cac2d019dd74e0d70ff7eddc320e2192d9f80141f53a4508",
+    "path": "art/products/855f2f65cdf93612cac2.webp",
+    "review": "original-editorial-only"
   }
 }
