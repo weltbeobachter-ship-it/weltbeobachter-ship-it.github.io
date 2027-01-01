@@ -51,6 +51,29 @@ function card(a){return link('article/'+a.id,picture(a.art)+'<small>'+esc(catego
 function cover(i){return '<section class="cover">'+picture(i.art,true)+'<div><small>BEQVA &nbsp; / &nbsp; '+t[9]+' '+esc(i.id)+'</small><h1>'+esc(i.title)+'</h1>'+link('book/'+i.id,t[7]+' <b>↗</b>','pill')+link('issue/'+i.id,t[13],'quiet')+'</div></section>'}
 function tiles(list){return '<div class="tiles">'+(list.map(card).join('')||'<p>'+t[39]+'</p>')+'</div>'}
 const blueIds=["beqva-yves-saint-laurent-libre-eau-de-parfum-50-ml","beqva-giorgio-armani-my-way-eau-de-parfum-50-ml","beqva-valentino-born-in-roma-donna-eau-de-parfum-50-ml"]
+const imageGroups=PACKS, pendingGroups=new Map()
+const queueImage=new IntersectionObserver(entries=>{
+ for(const {target:img,isIntersecting} of entries){
+  if(!isIntersecting)continue
+  queueImage.unobserve(img)
+  const path=img.dataset.art, url='/'+imageGroups[path]
+  async function load(attempt=0){
+   if(!pendingGroups.has(url)) pendingGroups.set(url,fetch(url).then(r=>{if(!r.ok)throw Error();return r.json()}).finally(()=>pendingGroups.delete(url)))
+   try{
+    const data=(await pendingGroups.get(url))[path]
+    if(!data)throw Error()
+    img.src='data:image/webp;base64,'+data
+   }catch{if(attempt<2&&img.isConnected)setTimeout(()=>load(attempt+1),500*(attempt+1))}
+  }
+  load()
+ }
+},{rootMargin:'350px'})
+new MutationObserver(records=>{
+ for(const rec of records)for(const node of rec.addedNodes)if(node.nodeType===1){
+  if(node.matches('img[data-art]'))queueImage.observe(node)
+  node.querySelectorAll('img[data-art]').forEach(x=>queueImage.observe(x))
+ }
+}).observe(document.documentElement,{childList:true,subtree:true})
 const portraitPath=p=>ARTWORK[p.id]&&ARTWORK[p.id]+'?img=1'
 document.addEventListener('error',e=>{
  const img=e.target
@@ -60,7 +83,7 @@ document.addEventListener('error',e=>{
  const attempt=Number(url.searchParams.get('img'))
  if(attempt<3){url.searchParams.set('img',attempt+1);img.src=url.href}
 },true)
-const portrait=p=>portraitPath(p)?'<img class="campaign" width="615" height="615" loading="lazy" decoding="async" alt="'+esc(p.brand+' · '+p.name)+'" src="/'+portraitPath(p)+'">':blueIds.includes(p.id)?'<span aria-hidden="true" class="still azure a'+blueIds.indexOf(p.id)+'"></span>':portraits.includes(p.id)?'<span aria-hidden="true" class="still shot'+portraits.indexOf(p.id)+'"></span>':p.image?'':printArt(p,esc)
+const portrait=p=>portraitPath(p)?'<img class="campaign" width="615" height="615" loading="lazy" decoding="async" alt="'+esc(p.brand+' · '+p.name)+'" '+(imageGroups[ARTWORK[p.id]]?'data-art="'+ARTWORK[p.id]:'src="/'+portraitPath(p))+'">':blueIds.includes(p.id)?'<span aria-hidden="true" class="still azure a'+blueIds.indexOf(p.id)+'"></span>':portraits.includes(p.id)?'<span aria-hidden="true" class="still shot'+portraits.indexOf(p.id)+'"></span>':p.image?'':printArt(p,esc)
 const credit=['Redaktionelle Illustration','Editorial illustration','رسم تحريري','Editoryal illüstrasyon','Ilustracja redakcyjna','Редакционная иллюстрация'][L]+' · BEQVA'
 function product(p){return link('product/'+route(p.id),portrait(p)+(p.image&&!portraitPath(p)?'<img loading="lazy" alt="" src="/'+p.image+'">':'')+'<small dir="auto">'+esc(p.brand)+'</small><bdi>'+esc(p.name)+'</bdi> <span>↗</span>','prod')}
 const picks=a=>'<div class="products">'+(a.products||[]).map(get).filter(Boolean).map(product).join('')+'</div>'

@@ -4,7 +4,9 @@ import {langs} from './content.mjs'
 import {aliases,notes} from './directory.mjs'
 import assert from 'node:assert/strict'
 const admin=process.argv.includes('--studio')
-const files=['index.html','app.js','feed.js','style.css','feed.json','labels.json','_headers','_redirects','robots.txt','sitemap.xml','art']
+const files=['index.html','app.js','feed.js','style.css','feed.json','labels.json','_headers','_redirects','robots.txt','sitemap.xml']
+const packs=JSON.parse(read('dist/.packs'))
+files.push(...new Set(Object.values(packs)),...Object.values(JSON.parse(read('campaigns.json'))).map(r=>r.path).filter(p=>!packs[p]),...(await import('node:fs')).readdirSync('site/art').filter(p=>p!=='products').map(p=>'art/'+p))
 const xml=read('dist/sitemap.xml','utf8')
 assert.equal(xml.includes('<loc>'),!admin)
 assert.equal(read('dist/app.js','utf8').includes('sb_publishable_'),admin)
