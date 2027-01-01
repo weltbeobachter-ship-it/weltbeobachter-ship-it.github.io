@@ -4084,5 +4084,158 @@
     "digest": "8d76511803c578fa8c5e5453baa5e5f5b2253671aeed1af6ca497a3af6687b65",
     "path": "art/products/8d76511803c578fa8c5e.webp",
     "review": "original-editorial-only"
+  },
+  "beqva-maybelline-fit-me-matt-poreless-30-ml-nr-95-fair-porcelain": {
+    "name": "Fit Me Matt+Poreless · 30 ml · Nr. 95 - Fair Porcelain",
+    "brand": "Maybelline",
+    "source": "7e28f2a49d534e57a80f56b3a044d25d160befcf89e1e99a6cdca1f2f6a23f1d",
+    "panel": 0,
+    "digest": "c8f4d282456e79d1f97d4e833a9d382c23dac74c1d5d6d904ed716085ffaa2b6",
+    "path": "art/products/c8f4d282456e79d1f97d.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-artdeco-light-luminous-foundation-25-ml-cool-gentle-mahogany": {
+    "name": "Light Luminous Foundation · 25 ml · Cool - Gentle Mahogany",
+    "brand": "ARTDECO",
+    "source": "bafc5d22244bb6ea6c0777d5750d4f57e3949fd27980d66455e7a678fe7ba467",
+    "panel": 0,
+    "digest": "f2fd590bbbf1e932f009fb57989e21ee109b0044bf59e2014932525f3b0eec33",
+    "path": "art/products/f2fd590bbbf1e932f009.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-artdeco-invisible-lipliner-0-3-g-rosy": {
+    "name": "Invisible Lipliner · 0.3 g · Rosy",
+    "brand": "ARTDECO",
+    "source": "bafc5d22244bb6ea6c0777d5750d4f57e3949fd27980d66455e7a678fe7ba467",
+    "panel": 1,
+    "digest": "62cd9133236b1df9107e65bdebff59241921398e1d97ec9fce9d6f9d6e225117",
+    "path": "art/products/62cd9133236b1df9107e.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-artdeco-sensitive-fine-eyeliner-1-ml-nr-1-black": {
+    "name": "Sensitive Fine Eyeliner · 1 ml · Nr. 1 Black",
+    "brand": "ARTDECO",
+    "source": "bafc5d22244bb6ea6c0777d5750d4f57e3949fd27980d66455e7a678fe7ba467",
+    "panel": 2,
+    "digest": "206139301d838f75824ed6892fe04b4ff6afb55be6e83bc806289d26367df4b4",
+    "path": "art/products/206139301d838f75824e.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-est-e-lauder-double-wear-smooth-and-blur-primer-primer-40-ml": {
+    "name": "Double Wear Smooth and Blur Primer Primer · 40 ml",
+    "brand": "Estée Lauder",
+    "source": "bafc5d22244bb6ea6c0777d5750d4f57e3949fd27980d66455e7a678fe7ba467",
+    "panel": 3,
+    "digest": "b5d9ad9897de4f6785131241bd2db4be5266e2133704880cf6864b2897ec5bd8",
+    "path": "art/products/b5d9ad9897de4f678513.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-clarins-d-maquillant-express-yeux-augenmake-up-entferner-125-ml": {
+    "name": "Démaquillant Express Yeux Augenmake-up Entferner · 125 ml",
+    "brand": "Clarins",
+    "source": "e22b710a1ee5bb78c58339746efc24ac8509ddf7ea84ab4936112db4fc095ef2",
+    "panel": 0,
+    "digest": "5487538d20135176c1443211cfecbeda4bfc6d635196a6a700bd2c6c8f16ad7a",
+    "path": "art/products/5487538d20135176c144.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-artdeco-wonder-lash-mascara-10-ml-nr-1-black": {
+    "name": "Wonder Lash Mascara · 10 ml · Nr. 1 - Black",
+    "brand": "ARTDECO",
+    "source": "e22b710a1ee5bb78c58339746efc24ac8509ddf7ea84ab4936112db4fc095ef2",
+    "panel": 1,
+    "digest": "f48ce014399d3023f507c49533305b700a22c544798bb0d2adce8418a8d11684",
+    "path": "art/products/f48ce014399d3023f507.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-artdeco-translucent-loose-powder-fixierpuder-8-g-translucent-medium": {
+    "name": "Translucent Loose Powder Fixierpuder · 8 g · translucent medium",
+    "brand": "ARTDECO",
+    "source": "e22b710a1ee5bb78c58339746efc24ac8509ddf7ea84ab4936112db4fc095ef2",
+    "panel": 3,
+    "digest": "818d4e3e2ce41f75fcfe06ba1861e4f089d258191f99071e9ef2132821eb0243",
+    "path": "art/products/818d4e3e2ce41f75fcfe.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-artdeco-look-brows-are-the-new-lashes-pro-tip-brow-liner-augenbrauenstift-1-ml-nr-15-brown-tip": {
+    "name": "Look, Brows are the new Lashes Pro Tip Brow Liner Augenbrauenstift · 1 ml · Nr. 15 - Brown Tip",
+    "brand": "ARTDECO",
+    "source": "19b8939aa639ee48419de3edfd3ad9896f250c2dde3170f7d11702fa4f072778",
+    "panel": 0,
+    "digest": "facba57167c48177a7cf3287fcc0e3a6f975f762267b4a8a58f70611685530ca",
+    "path": "art/products/facba57167c48177a7cf.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-max-factor-masterpiece-nude-palette-lidschatten-6-5-g-nr-004-peacock-nudes": {
+    "name": "Masterpiece Nude Palette Lidschatten · 6.5 g · Nr. 004 - Peacock Nudes",
+    "brand": "Max Factor",
+    "source": "19b8939aa639ee48419de3edfd3ad9896f250c2dde3170f7d11702fa4f072778",
+    "panel": 1,
+    "digest": "d6afac4a991c6d7246e5452ba125c14da7bc996e0367791cbba8aa54fe562e36",
+    "path": "art/products/d6afac4a991c6d7246e5.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-max-factor-epic-false-lash-effect-mascara-13-ml-black": {
+    "name": "Epic False Lash Effect Mascara · 13 ml · Black",
+    "brand": "Max Factor",
+    "source": "19b8939aa639ee48419de3edfd3ad9896f250c2dde3170f7d11702fa4f072778",
+    "panel": 2,
+    "digest": "4285de7f333e392cf7ccb070b5efecd6b5a58dc4b8f591e6bb785f8ae0bf9368",
+    "path": "art/products/4285de7f333e392cf7cc.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-max-factor-miracle-pure-skin-reset-30-ml-30-40-fair-to-light": {
+    "name": "Miracle Pure Skin Reset · 30 ml · 30-40 fair to light",
+    "brand": "Max Factor",
+    "source": "19b8939aa639ee48419de3edfd3ad9896f250c2dde3170f7d11702fa4f072778",
+    "panel": 3,
+    "digest": "1df56ecf55fb99ab92d7cea68d426a5c97c09ab8c81315d402e077a1fbda1906",
+    "path": "art/products/1df56ecf55fb99ab92d7.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-max-factor-masterpiece-max-mascara-7-2-ml-black": {
+    "name": "Masterpiece Max Mascara · 7.2 ml · Black",
+    "brand": "Max Factor",
+    "source": "f01ed16be0731fe73a92a72e7ebe04c2d1018686e9beb307b2a4e848c922982e",
+    "panel": 3,
+    "digest": "6191042efc1115da8807c6d4a3aef3079634facacb38bcc271f9c75018921c24",
+    "path": "art/products/6191042efc1115da8807.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-max-factor-masterpiece-mascara-4-5-ml-rich-black": {
+    "name": "Masterpiece Mascara · 4.5 ml · Rich Black",
+    "brand": "Max Factor",
+    "source": "96728ca991a235c4f64fe894f7ee23b441f86cb7fc5621e5ccbce14ec13a9a15",
+    "panel": 0,
+    "digest": "0a5bb209da368bd7ec83d7b9b372d7fc846d99b597fc50aa4988616d40794848",
+    "path": "art/products/0a5bb209da368bd7ec83.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-artdeco-perfect-color-eyeliner-4-5-ml-nr-01-black": {
+    "name": "Perfect Color Eyeliner · 4.5 ml · Nr. 01 - Black",
+    "brand": "ARTDECO",
+    "source": "96728ca991a235c4f64fe894f7ee23b441f86cb7fc5621e5ccbce14ec13a9a15",
+    "panel": 1,
+    "digest": "629944f34fe8fc97cb5617940bc4b6649b6c7ad973cecc41f394ccb2714ac64f",
+    "path": "art/products/629944f34fe8fc97cb56.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-artdeco-high-performance-eyeshadow-stylo-lidschatten-1-4-g-nr-58-deep-blue-sea": {
+    "name": "High Performance Eyeshadow Stylo Lidschatten · 1.4 g · Nr. 58 - Deep Blue Sea",
+    "brand": "ARTDECO",
+    "source": "96728ca991a235c4f64fe894f7ee23b441f86cb7fc5621e5ccbce14ec13a9a15",
+    "panel": 2,
+    "digest": "db715acb740d3778fe46934b2dc0556eb88fbe1ccd541b58ef8095cdf64d9816",
+    "path": "art/products/db715acb740d3778fe46.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-max-factor-kohl-kajal-1-2-g-nr-010-white": {
+    "name": "Kohl Kajal · 1.2 g · Nr. 010 - White",
+    "brand": "Max Factor",
+    "source": "96728ca991a235c4f64fe894f7ee23b441f86cb7fc5621e5ccbce14ec13a9a15",
+    "panel": 3,
+    "digest": "d3cc608dc60f0e30e17bf7d2c3aa7e8c715a96061026e286a175f67d5d01be27",
+    "path": "art/products/d3cc608dc60f0e30e17b.webp",
+    "review": "original-editorial-only"
   }
 }
