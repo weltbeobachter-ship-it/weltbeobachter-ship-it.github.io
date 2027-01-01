@@ -5065,5 +5065,266 @@
     "digest": "ab833b181dd51e48d420b297009a362af392feb1879104a48f8da04892e4738b",
     "path": "art/products/ab833b181dd51e48d420.webp",
     "review": "original-editorial-only"
+  },
+  "beqva-calvin-klein-euphoria-bold-elixir-eau-de-parfum-50-ml": {
+    "name": "Euphoria Bold Elixir Eau de Parfum · 50 ml",
+    "brand": "Calvin Klein",
+    "source": "029a1e93626ee5c2acd5da3ad32f627e220fbdb6884a1ad47a59a31f7fa4cbaf",
+    "panel": 1,
+    "digest": "44bcd178eb58052f6c8ddf6e2bdef7754fed4e73ea5d449cc1bba7481922f8d3",
+    "path": "art/products/44bcd178eb58052f6c8d.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-bioderma-pigmentbio-h2o-250-ml": {
+    "name": "Pigmentbio H2O · 250 ml",
+    "brand": "Bioderma",
+    "source": "029a1e93626ee5c2acd5da3ad32f627e220fbdb6884a1ad47a59a31f7fa4cbaf",
+    "panel": 2,
+    "digest": "18a3bcea2423c9a685208945b8550317b138090b8f834baea40bf25dc83ff647",
+    "path": "art/products/18a3bcea2423c9a68520.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-bioderma-hydrabio-h2o-250-ml": {
+    "name": "Hydrabio H2O · 250 ml",
+    "brand": "Bioderma",
+    "source": "029a1e93626ee5c2acd5da3ad32f627e220fbdb6884a1ad47a59a31f7fa4cbaf",
+    "panel": 3,
+    "digest": "85ea1d126636fd828f268ce7b7807c4080e8a7633e825d061c44870fa3eb48e7",
+    "path": "art/products/85ea1d126636fd828f26.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-cosrx-the-peptide-collagen-hydrogel-eye-patch-augenpads-60-stk": {
+    "name": "The Peptide Collagen Hydrogel Eye Patch Augenpads · 60 Stk",
+    "brand": "COSRX",
+    "source": "91d4e24f7053df772521fcc3a6f13a2e379af22946a4a4ec403cffa6207c4f7c",
+    "panel": 0,
+    "digest": "fc3d40fadfa11daa6057cb71c9ed95ee56b38e110b2b8af6f67ebbc215cc3ff9",
+    "path": "art/products/fc3d40fadfa11daa6057.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-cosrx-calming-foam-cleanser-reinigungsschaum-150-ml": {
+    "name": "Calming Foam Cleanser Reinigungsschaum · 150 ml",
+    "brand": "COSRX",
+    "source": "91d4e24f7053df772521fcc3a6f13a2e379af22946a4a4ec403cffa6207c4f7c",
+    "panel": 1,
+    "digest": "5b33cc4ca4a28c2ef9333e89bad71e6858bf1f5d166fd9973be47d90b2d7e103",
+    "path": "art/products/5b33cc4ca4a28c2ef933.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-missha-vita-c-plus-eraser-toning-cream-30-ml": {
+    "name": "Vita C Plus Eraser Toning Cream · 30 ml",
+    "brand": "Missha",
+    "source": "91d4e24f7053df772521fcc3a6f13a2e379af22946a4a4ec403cffa6207c4f7c",
+    "panel": 2,
+    "digest": "045669e86b1292adc24c7fba7f0adc6521a44fea94fab7fd28ded9c295ad78f1",
+    "path": "art/products/045669e86b1292adc24c.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-l-or-al-professionnel-paris-absolut-repair-molecular-100-ml": {
+    "name": "Absolut Repair Molecular · 100 ml",
+    "brand": "L'Oréal Professionnel Paris",
+    "source": "91d4e24f7053df772521fcc3a6f13a2e379af22946a4a4ec403cffa6207c4f7c",
+    "panel": 3,
+    "digest": "ec1af224f30b4105ee6fe953e454a2e2e4c3601fd74e0ac8d1e8c992ed4be27c",
+    "path": "art/products/ec1af224f30b4105ee6f.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-redken-acidic-color-gloss-heat-protection-treatment-190-ml": {
+    "name": "Acidic Color Gloss heat protection treatment · 190 ml",
+    "brand": "Redken",
+    "source": "b12b9ab3fe4c435070847d247403520315e5fa25fa978729126b6e82197dc7c6",
+    "panel": 0,
+    "digest": "8966f4d3e534b20ea5654444d4716d804c017e9e2de9db92ca79dde7c376008d",
+    "path": "art/products/8966f4d3e534b20ea565.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-l-or-al-professionnel-paris-serie-expert-scalp-advanced-anti-oiliness-dermo-purifier-haarshampoo-300-ml": {
+    "name": "Serie Expert Scalp Advanced Anti-Oiliness Dermo-Purifier Haarshampoo · 300 ml",
+    "brand": "L'Oréal Professionnel Paris",
+    "source": "b12b9ab3fe4c435070847d247403520315e5fa25fa978729126b6e82197dc7c6",
+    "panel": 1,
+    "digest": "9591eab71ef6f4066dc8d32e7540e6d10ea0bbb14e0d759375e02f5530c501ca",
+    "path": "art/products/9591eab71ef6f4066dc8.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-l-or-al-professionnel-paris-serie-expert-curl-expression-intense-moisturizing-cleansing-cream-haarshampoo-300-ml": {
+    "name": "Serie Expert Curl Expression Intense Moisturizing Cleansing Cream Haarshampoo · 300 ml",
+    "brand": "L'Oréal Professionnel Paris",
+    "source": "b12b9ab3fe4c435070847d247403520315e5fa25fa978729126b6e82197dc7c6",
+    "panel": 2,
+    "digest": "5464dd95f19267480b20389b9eb642aca97642b225fb4ef5dd461ed3970b4632",
+    "path": "art/products/5464dd95f19267480b20.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-moroccanoil-treatment-for-fine-and-light-colored-hair-100-ml": {
+    "name": "Treatment For Fine and Light-colored hair · 100 ml",
+    "brand": "Moroccanoil",
+    "source": "b12b9ab3fe4c435070847d247403520315e5fa25fa978729126b6e82197dc7c6",
+    "panel": 3,
+    "digest": "8937f3fe79deee21c3e819a58d6c6fe200cbdc003295f9916a7ba0fc0f49cc32",
+    "path": "art/products/8937f3fe79deee21c3e8.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-l-or-al-professionnel-paris-serie-expert-serioxyl-advanced-purifier-bodifier-haarshampoo-300-ml": {
+    "name": "Serie Expert Serioxyl Advanced Purifier & Bodifier Haarshampoo · 300 ml",
+    "brand": "L'Oréal Professionnel Paris",
+    "source": "84bb521cec5c015eafc72905078e49801edbbdc7c54bb50043520db631042741",
+    "panel": 0,
+    "digest": "60fd0247effa876828333d2f7f6433285100ae1ce6c89ea3adc0f411d8f1865c",
+    "path": "art/products/60fd0247effa87682833.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-redken-acidic-color-gloss-gloss-in-mask-haarmaske-250-ml": {
+    "name": "Acidic Color Gloss Gloss-In-Mask Haarmaske · 250 ml",
+    "brand": "Redken",
+    "source": "84bb521cec5c015eafc72905078e49801edbbdc7c54bb50043520db631042741",
+    "panel": 1,
+    "digest": "62aac37f6867d3b6116c7b8f612de05d19588f07a00668c609ecad6b2a7cfed8",
+    "path": "art/products/62aac37f6867d3b6116c.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-redken-hair-cleansing-cream-haarshampoo-250-ml": {
+    "name": "Hair Cleansing Cream Haarshampoo · 250 ml",
+    "brand": "Redken",
+    "source": "84bb521cec5c015eafc72905078e49801edbbdc7c54bb50043520db631042741",
+    "panel": 3,
+    "digest": "b88f47b464bcc8129938c496fbb6deba76204ec0e6ebc00b801f6c2ab361e3ce",
+    "path": "art/products/b88f47b464bcc8129938.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-marvis-smokers-whitening-mint-zahnpasta-85-ml": {
+    "name": "Smokers Whitening Mint Zahnpasta · 85 ml",
+    "brand": "Marvis",
+    "source": "5a0c7cfa1dc6e842851df5db5cd9418e3b16902c219cd21f42caff03d3fc34ac",
+    "panel": 0,
+    "digest": "5915e2233e503b1b98b941bbd16d5dd265d89988dade8d1a171a9c6e91d98e70",
+    "path": "art/products/5915e2233e503b1b98b9.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-moroccanoil-curl-defining-cream-stylingcreme-250-ml": {
+    "name": "Curl Defining Cream Stylingcreme · 250 ml",
+    "brand": "Moroccanoil",
+    "source": "5a0c7cfa1dc6e842851df5db5cd9418e3b16902c219cd21f42caff03d3fc34ac",
+    "panel": 1,
+    "digest": "116b5f2d7d294a104eac5c1b4978f1b554a378c46722cf1b9f57cb62fc1c7678",
+    "path": "art/products/116b5f2d7d294a104eac.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-redken-acidic-grow-full-system-haarshampoo-300-ml": {
+    "name": "Acidic Grow Full System Haarshampoo · 300 ml",
+    "brand": "Redken",
+    "source": "5a0c7cfa1dc6e842851df5db5cd9418e3b16902c219cd21f42caff03d3fc34ac",
+    "panel": 2,
+    "digest": "5c5247fea506a162c5feccff14263120713007fbf79d33e1bc9330d56bcfbb63",
+    "path": "art/products/5c5247fea506a162c5fe.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-redken-acidic-bonding-curls-conditioner-300-ml": {
+    "name": "Acidic Bonding Curls Conditioner · 300 ml",
+    "brand": "Redken",
+    "source": "5a0c7cfa1dc6e842851df5db5cd9418e3b16902c219cd21f42caff03d3fc34ac",
+    "panel": 3,
+    "digest": "2a48a598f190fbc20e3400517f8201e52966618eb67c424509fb01756f14c55b",
+    "path": "art/products/2a48a598f190fbc20e34.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-marvis-amarelli-licorice-zahnpasta-85-ml": {
+    "name": "Amarelli Licorice Zahnpasta · 85 ml",
+    "brand": "Marvis",
+    "source": "b804e6a0ef26044c59e07314b3912b55117557a0540e87aa3b9f5effe7000162",
+    "panel": 0,
+    "digest": "7610e38e334b8ce92b701cb85697f12434b606abb283c1f446226809d45718d1",
+    "path": "art/products/7610e38e334b8ce92b70.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-moroccanoil-extra-volume-shampoo-haarshampoo-250-ml": {
+    "name": "Extra Volume Shampoo Haarshampoo · 250 ml",
+    "brand": "Moroccanoil",
+    "source": "b804e6a0ef26044c59e07314b3912b55117557a0540e87aa3b9f5effe7000162",
+    "panel": 1,
+    "digest": "14183cb0f930ea541f501d45751ff5da73fec5111792e361c8527175b3ff2162",
+    "path": "art/products/14183cb0f930ea541f50.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-moroccanoil-moisture-repair-shampoo-haarshampoo-250-ml": {
+    "name": "Moisture Repair Shampoo Haarshampoo · 250 ml",
+    "brand": "Moroccanoil",
+    "source": "b804e6a0ef26044c59e07314b3912b55117557a0540e87aa3b9f5effe7000162",
+    "panel": 2,
+    "digest": "061d0189f870b5d7310afe86ecfcf8de0142a6e68396c9774136034075fc0e8c",
+    "path": "art/products/061d0189f870b5d7310a.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-redken-acidic-grow-full-system-conditioner-300-ml": {
+    "name": "Acidic Grow Full System Conditioner · 300 ml",
+    "brand": "Redken",
+    "source": "b804e6a0ef26044c59e07314b3912b55117557a0540e87aa3b9f5effe7000162",
+    "panel": 3,
+    "digest": "e558e8152a6c00fc1b42c4224737bab063918b4e45c6f9645df4bd716418f173",
+    "path": "art/products/e558e8152a6c00fc1b42.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-moroccanoil-smoothing-lotion-haarcreme-300-ml": {
+    "name": "Smoothing Lotion Haarcreme · 300 ml",
+    "brand": "Moroccanoil",
+    "source": "8809378b3d8aee85c7df9dee7f7fb1269031077775c30bb1fce25196402dc109",
+    "panel": 0,
+    "digest": "3f0ba2c47e384ddc6f4482ae9c58da9919ab17c0576831a841871f373ae3afc1",
+    "path": "art/products/3f0ba2c47e384ddc6f44.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-real-techniques-everyday-essentials-pinselset-1-stk": {
+    "name": "Everyday Essentials Pinselset · 1 Stk",
+    "brand": "Real Techniques",
+    "source": "8809378b3d8aee85c7df9dee7f7fb1269031077775c30bb1fce25196402dc109",
+    "panel": 1,
+    "digest": "dc404c2763bd04d2ef305a22eb3bfe403f364fade9a5d9037b5c7cfa14a29d8c",
+    "path": "art/products/dc404c2763bd04d2ef30.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-real-techniques-miracle-complexion-sponge-case-make-up-schwamm-1-stk-no-color": {
+    "name": "Miracle Complexion Sponge + Case Make-Up Schwamm · 1 Stk · No_Color",
+    "brand": "Real Techniques",
+    "source": "8809378b3d8aee85c7df9dee7f7fb1269031077775c30bb1fce25196402dc109",
+    "panel": 2,
+    "digest": "a3ae3d7a1dc0a15b1f1a1526b46317900b7732c145650807b654dcf2f5984d0f",
+    "path": "art/products/a3ae3d7a1dc0a15b1f1a.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-real-techniques-everyday-eye-essentials-pinselset-1-stk": {
+    "name": "Everyday Eye Essentials Pinselset · 1 Stk",
+    "brand": "Real Techniques",
+    "source": "8809378b3d8aee85c7df9dee7f7fb1269031077775c30bb1fce25196402dc109",
+    "panel": 3,
+    "digest": "cdd373cc9d87717e493d8f3e377816c4851ed3e3428ad79109d62c0ba8c15238",
+    "path": "art/products/cdd373cc9d87717e493d.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-real-techniques-bubble-blending-brush-pinsel-1-stk": {
+    "name": "Bubble Blending Brush Pinsel · 1 Stk",
+    "brand": "Real Techniques",
+    "source": "b9aa4c3e0b8f8b3c2bfeef032b35026034fd89a9dfc41104a87f1e2f2f9f3175",
+    "panel": 0,
+    "digest": "810def67a3e1b6eb6a621a44369699efb336125fa146f57129d2e198c25c3925",
+    "path": "art/products/810def67a3e1b6eb6a62.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-kenzo-amour-eau-de-parfum-100-ml": {
+    "name": "Amour Eau de Parfum · 100 ml",
+    "brand": "Kenzo",
+    "source": "b9aa4c3e0b8f8b3c2bfeef032b35026034fd89a9dfc41104a87f1e2f2f9f3175",
+    "panel": 1,
+    "digest": "752bfa980251af27e0227869b7e2a007146c186cb12d59bfd733d111a2854d39",
+    "path": "art/products/752bfa980251af27e022.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-herm-s-voyage-d-herm-s-eau-de-toilette-100-ml": {
+    "name": "Voyage d'Hermès Eau de Toilette · 100 ml",
+    "brand": "Hermès",
+    "source": "b9aa4c3e0b8f8b3c2bfeef032b35026034fd89a9dfc41104a87f1e2f2f9f3175",
+    "panel": 3,
+    "digest": "ab0b6c241269dbc3a4c3f370bc619219842aa5909ef81dffad434dedbd166d26",
+    "path": "art/products/ab0b6c241269dbc3a4c3.webp",
+    "review": "original-editorial-only"
   }
 }
