@@ -3787,5 +3787,302 @@
     "digest": "855f2f65cdf93612cac2d019dd74e0d70ff7eddc320e2192d9f80141f53a4508",
     "path": "art/products/855f2f65cdf93612cac2.webp",
     "review": "original-editorial-only"
+  },
+  "beqva-redken-all-soft-mega-curls-haarshampoo-300-ml": {
+    "name": "All Soft Mega Curls Haarshampoo · 300 ml",
+    "brand": "Redken",
+    "source": "f11c9a1ef7abf5d6f621f453ac8ca0152bb2e3b4afc28b2018cfd3916ad3c805",
+    "panel": 0,
+    "digest": "9d24a1a7fae07034556f8fe1f49311bf456d7979c60292c807859e06a9c3256e",
+    "path": "art/products/9d24a1a7fae07034556f.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-redken-all-soft-mega-curls-conditioner-300-ml": {
+    "name": "All Soft Mega Curls Conditioner · 300 ml",
+    "brand": "Redken",
+    "source": "f11c9a1ef7abf5d6f621f453ac8ca0152bb2e3b4afc28b2018cfd3916ad3c805",
+    "panel": 1,
+    "digest": "9243774d5735f771c3c60948cd278c30fa9faa0f284dc556d8d00e9b09e45047",
+    "path": "art/products/9243774d5735f771c3c6.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-redken-extreme-length-conditioner-300-ml": {
+    "name": "Extreme Length Conditioner · 300 ml",
+    "brand": "Redken",
+    "source": "f11c9a1ef7abf5d6f621f453ac8ca0152bb2e3b4afc28b2018cfd3916ad3c805",
+    "panel": 2,
+    "digest": "c1f61adaeab48d96643e4c3947a4fa76814ffe1aaabc9b40a07b45b441f2d057",
+    "path": "art/products/c1f61adaeab48d96643e.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-joop-homme-eau-de-toilette-125-ml": {
+    "name": "Homme Eau de Toilette · 125 ml",
+    "brand": "Joop!",
+    "source": "f11c9a1ef7abf5d6f621f453ac8ca0152bb2e3b4afc28b2018cfd3916ad3c805",
+    "panel": 3,
+    "digest": "68c1c4b451218c3618c733d370c571e7d84f63a9aa2b59ef3851f9650689cfa7",
+    "path": "art/products/68c1c4b451218c3618c7.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-marc-jacobs-perfect-eau-de-parfum-50-ml": {
+    "name": "Perfect Eau de Parfum · 50 ml",
+    "brand": "Marc Jacobs",
+    "source": "82f91eaab2b89a8ed0680525b060433332ab861fc22c4c32452e7ce999cd283c",
+    "panel": 1,
+    "digest": "6bbaae0db3859c5da575eb8861374d3ccdbe463ec59c2bdd542564a9d66da929",
+    "path": "art/products/6bbaae0db3859c5da575.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-jean-paul-gaultier-gaultier-divine-le-parfum-eau-de-parfum-100-ml": {
+    "name": "Gaultier Divine Le Parfum Eau de Parfum · 100 ml",
+    "brand": "Jean Paul Gaultier",
+    "source": "82f91eaab2b89a8ed0680525b060433332ab861fc22c4c32452e7ce999cd283c",
+    "panel": 3,
+    "digest": "f4e07461de391cb067ab54790508929f7531523463db186425218ef8ccaa8df4",
+    "path": "art/products/f4e07461de391cb067ab.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-est-e-lauder-double-wear-maximum-cover-30-ml-nr-3n1-ivory-beige": {
+    "name": "Double Wear Maximum Cover · 30 ml · Nr. 3N1 - Ivory Beige",
+    "brand": "Estée Lauder",
+    "source": "173056ba2f2ba7e749ff8da4f2f09f576f27903e66a2faea08348008ba0b64a1",
+    "panel": 2,
+    "digest": "0a049c57eb5f0c8ad352e3bc8915ad6cc752a1bb13506054454a091fe5952be0",
+    "path": "art/products/0a049c57eb5f0c8ad352.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-lanc-me-effacernes-longue-tenue-lsf-30-concealer-15-ml-nr-01-beige-pastel": {
+    "name": "Effacernes Longue Tenue LSF 30 Concealer · 15 ml · Nr. 01 - Beige Pastel",
+    "brand": "Lancôme",
+    "source": "3b9d64eb4fb0cdd5014edd878245a084f8f0860a529391bad85c97fb28036789",
+    "panel": 0,
+    "digest": "465b221991c9a9eae2910692f8bc5e98ccd990e98fc9578467906f503e45a522",
+    "path": "art/products/465b221991c9a9eae291.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-l-or-al-paris-bb-c-est-magique-bb-cream-30-ml-hell": {
+    "name": "BB C'EST MAGIQUE BB Cream · 30 ml · Hell",
+    "brand": "L'Oréal Paris",
+    "source": "3b9d64eb4fb0cdd5014edd878245a084f8f0860a529391bad85c97fb28036789",
+    "panel": 1,
+    "digest": "62c539bb520e6d1b6f3129368adc170d6783f96110268e28f7a947780f85aaaf",
+    "path": "art/products/62c539bb520e6d1b6f31.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-maybelline-fit-me-concealer-6-8-ml-nr-20-sand": {
+    "name": "Fit Me Concealer · 6.8 ml · Nr. 20 - Sand",
+    "brand": "Maybelline",
+    "source": "3b9d64eb4fb0cdd5014edd878245a084f8f0860a529391bad85c97fb28036789",
+    "panel": 2,
+    "digest": "c9268d7485c0c1d14a48fd6fad5e5c3819126aed8aa2b7bc2c747c2a0870ea0a",
+    "path": "art/products/c9268d7485c0c1d14a48.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-artdeco-all-in-one-mascara-waterproof-mascara-10-ml-nr-71-black": {
+    "name": "All in One Mascara Waterproof Mascara · 10 ml · Nr. 71 - Black",
+    "brand": "ARTDECO",
+    "source": "3b9d64eb4fb0cdd5014edd878245a084f8f0860a529391bad85c97fb28036789",
+    "panel": 3,
+    "digest": "ec3864cdbc63e96dfdd2b9597013e18d2a438f040ac7dd1204b2c782c6c23a0f",
+    "path": "art/products/ec3864cdbc63e96dfdd2.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-benefit-cosmetics-precisely-my-brow-wax-augenbrauenfarbe-5-g-nr-2": {
+    "name": "Precisely My Brow Wax Augenbrauenfarbe · 5 g · Nr. 2",
+    "brand": "Benefit Cosmetics",
+    "source": "cc994d98d658f89a888ce0f2beb40696817edc853c6d697717292d8e8c6630c8",
+    "panel": 0,
+    "digest": "1b2c15e431950a3e4231bf78c817627d3646893d856c92c2cadcde85ba6f3498",
+    "path": "art/products/1b2c15e431950a3e4231.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-l-or-al-paris-perfect-match-concealer-6-8-ml-nr-4n-beige": {
+    "name": "Perfect Match Concealer · 6.8 ml · Nr. 4N - Beige",
+    "brand": "L'Oréal Paris",
+    "source": "cc994d98d658f89a888ce0f2beb40696817edc853c6d697717292d8e8c6630c8",
+    "panel": 2,
+    "digest": "8c829d4b9b3cf692688b35bd1e77a2391fb3d16b8bf77e28ac4827b3b45be3ab",
+    "path": "art/products/8c829d4b9b3cf692688b.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-l-or-al-paris-infaillible-24h-fresh-wear-kompakt-foundation-9-g-nr-130-neutral": {
+    "name": "Infaillible 24H Fresh Wear Kompakt Foundation · 9 g · Nr. 130 - Neutral",
+    "brand": "L'Oréal Paris",
+    "source": "808be909bf53cabea7bd768158194b0b0243db6c6a79612fb5cae4383d429aac",
+    "panel": 0,
+    "digest": "e570e24db9aff9d206e180f7c82b43497362665a85968db969fa93fb8b26d8f5",
+    "path": "art/products/e570e24db9aff9d206e1.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-l-or-al-paris-prime-lab-24h-pore-minimizer-primer-30-ml-pore-minimizer": {
+    "name": "Prime Lab 24h Pore Minimizer Primer · 30 ml · Pore Minimizer",
+    "brand": "L'Oréal Paris",
+    "source": "808be909bf53cabea7bd768158194b0b0243db6c6a79612fb5cae4383d429aac",
+    "panel": 1,
+    "digest": "3e2af67073a7c57d576ad9ae1d858544ede2c1976f3031d0a6632ee0f72cf552",
+    "path": "art/products/3e2af67073a7c57d576a.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-l-or-al-paris-infaillible-faux-brow-augenbrauenstift-1-ml-dark-blonde": {
+    "name": "Infaillible Faux Brow Augenbrauenstift · 1 ml · Dark Blonde",
+    "brand": "L'Oréal Paris",
+    "source": "808be909bf53cabea7bd768158194b0b0243db6c6a79612fb5cae4383d429aac",
+    "panel": 3,
+    "digest": "24ce080bf0f8177c0088b49d6dfb3c7ef09d6366b955f1d1fad18a83b5eb1ed1",
+    "path": "art/products/24ce080bf0f8177c0088.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-maybelline-poreless-jelly-blurring-primer-primer-30-ml": {
+    "name": "Poreless Jelly Blurring Primer Primer · 30 ml",
+    "brand": "Maybelline",
+    "source": "4e15f8aa03cd695b2f67db8ea5ee309de590715d71885090eaf8848c56f1fb91",
+    "panel": 0,
+    "digest": "187a54f1b88f176ef568a11397ff572b6c641b0c0bba18b5e42b3506d8bb9abf",
+    "path": "art/products/187a54f1b88f176ef568.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-maybelline-master-fix-lasting-fixing-spray-100-ml": {
+    "name": "Master Fix Lasting Fixing Spray · 100 ml",
+    "brand": "Maybelline",
+    "source": "4e15f8aa03cd695b2f67db8ea5ee309de590715d71885090eaf8848c56f1fb91",
+    "panel": 1,
+    "digest": "46b5d015853d7d80f3297a98516006b59609867977a11c8113ff6657e23337d1",
+    "path": "art/products/46b5d015853d7d80f329.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-clinique-superbalanced-30-ml-cn-72-sunny": {
+    "name": "Superbalanced · 30 ml · CN 72 SUNNY",
+    "brand": "Clinique",
+    "source": "4e15f8aa03cd695b2f67db8ea5ee309de590715d71885090eaf8848c56f1fb91",
+    "panel": 2,
+    "digest": "62aec3807b964c382f67bbfd51ae24b6324d081a29c9eb85fdef5b5aa7917d7a",
+    "path": "art/products/62aec3807b964c382f67.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-clinique-beyond-perfecting-2-in-1-foundation-concealer-30-ml-cn-28-ivory": {
+    "name": "Beyond Perfecting 2-in-1: Foundation + Concealer · 30 ml · CN 28 Ivory",
+    "brand": "Clinique",
+    "source": "4e15f8aa03cd695b2f67db8ea5ee309de590715d71885090eaf8848c56f1fb91",
+    "panel": 3,
+    "digest": "ebbb31077d7dd1e7106f02ddbe3f89f97ba4516c7ae12c528002ccce2b493de9",
+    "path": "art/products/ebbb31077d7dd1e7106f.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-clarins-lip-perfector-lipgloss-12-ml-nr-06-rosewood-shimmer": {
+    "name": "Lip Perfector Lipgloss · 12 ml · Nr. 06 - Rosewood Shimmer",
+    "brand": "Clarins",
+    "source": "dafc49f8bef0d03b9934c288e9b59f931ce567c255b16d285f317f2e1fe679f8",
+    "panel": 0,
+    "digest": "92f7e1eb51a6161a582ac59b50cbacb07d1b8fee380e51ff752c528b10b13e9d",
+    "path": "art/products/92f7e1eb51a6161a582a.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-est-e-lauder-futurist-hydra-rescue-moisturizing-spf-45-35-ml-nr-1n2-ecru": {
+    "name": "Futurist Hydra Rescue Moisturizing SPF 45 · 35 ml · Nr. 1N2 - Ecru",
+    "brand": "Estée Lauder",
+    "source": "dafc49f8bef0d03b9934c288e9b59f931ce567c255b16d285f317f2e1fe679f8",
+    "panel": 1,
+    "digest": "2650d069846d62472f4879fe4c9082029df13e5485366350523151decd6f1f69",
+    "path": "art/products/2650d069846d62472f48.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-est-e-lauder-double-wear-zero-smudge-lengthening-mascara-6-ml-nr-01-black": {
+    "name": "Double Wear Zero-Smudge Lengthening Mascara · 6 ml · Nr. 01 Black",
+    "brand": "Estée Lauder",
+    "source": "dafc49f8bef0d03b9934c288e9b59f931ce567c255b16d285f317f2e1fe679f8",
+    "panel": 3,
+    "digest": "a64f7d9c0afe4903dfc66d5aa1750370e130c4c94db06c0e451ac386264f24fc",
+    "path": "art/products/a64f7d9c0afe4903dfc6.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-gucci-flora-by-gucci-gorgeous-orchid-eau-de-parfum-50-ml": {
+    "name": "Flora by Gucci Gorgeous Orchid Eau de Parfum · 50 ml",
+    "brand": "Gucci",
+    "source": "26272d0a99fa700f30b59776df0b7ed031f2d2794081a29d4bd87642fdcb5568",
+    "panel": 1,
+    "digest": "c0c3b747ddf797d280248de0a6759b7314fdf802e3bdd290c78303f724a75927",
+    "path": "art/products/c0c3b747ddf797d28024.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-lanc-me-d-finicils-mascara-6-5-ml-nr-01-noir-infini": {
+    "name": "Définicils Mascara · 6.5 ml · Nr. 01 - Noir Infini",
+    "brand": "Lancôme",
+    "source": "e0fc5226e07d34ec3c5b823ed39a03fd1ae944d349818d54bdc2c86a916f33a2",
+    "panel": 0,
+    "digest": "51f5f156d8a56945b84f243d39bd3307575a107eef8c48155caed4f88d08bced",
+    "path": "art/products/51f5f156d8a56945b84f.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-artdeco-brow-filler-augenbrauengel-7-ml-nr-3-brown": {
+    "name": "Brow Filler Augenbrauengel · 7 ml · Nr. 3 - Brown",
+    "brand": "ARTDECO",
+    "source": "e0fc5226e07d34ec3c5b823ed39a03fd1ae944d349818d54bdc2c86a916f33a2",
+    "panel": 2,
+    "digest": "c0ea2afc9fd55830297069f0c18c5fcab0970f265a67120b0aa9afe45da86768",
+    "path": "art/products/c0ea2afc9fd558302970.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-artdeco-kajal-liner-1-1-g-nr-02-black": {
+    "name": "Kajal Liner · 1.1 g · Nr. 02 Black",
+    "brand": "ARTDECO",
+    "source": "e0fc5226e07d34ec3c5b823ed39a03fd1ae944d349818d54bdc2c86a916f33a2",
+    "panel": 3,
+    "digest": "70f9e64a084e2df1f52bac85941ed9d9b584414b01d346f601e477a0e01235d6",
+    "path": "art/products/70f9e64a084e2df1f52b.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-artdeco-wonder-skin-primer-20-ml": {
+    "name": "Wonder Skin Primer · 20 ml",
+    "brand": "ARTDECO",
+    "source": "39428cf8992309ae51b2acee425428d8f5b5339d6a000ced5175f0f0bfee53b9",
+    "panel": 2,
+    "digest": "147a84421d44f286cc0500f2865a13842a36e60b24790a6d55b95273e5155944",
+    "path": "art/products/147a84421d44f286cc05.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-max-factor-2000-calorie-dramatic-volume-mascara-9-ml-schwarz": {
+    "name": "2000 Calorie Dramatic Volume Mascara · 9 ml · Schwarz",
+    "brand": "Max Factor",
+    "source": "39428cf8992309ae51b2acee425428d8f5b5339d6a000ced5175f0f0bfee53b9",
+    "panel": 3,
+    "digest": "2b90be430b1cc0f3a00e106e5b215728fc416289327bf58c94f23e9cadfa92f8",
+    "path": "art/products/2b90be430b1cc0f3a00e.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-max-factor-lasting-performance-35-ml-nr-095-ivory": {
+    "name": "Lasting Performance · 35 ml · Nr. 095 - Ivory",
+    "brand": "Max Factor",
+    "source": "ec0f9942682786e69fdac5abdd7de224eac74aefc806a5ff315df3ee32a9b225",
+    "panel": 0,
+    "digest": "e21a2c4af14d07f229e0453dd294f14b3590cbfb71d766f9cef3944ec6da664c",
+    "path": "art/products/e21a2c4af14d07f229e0.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-clarins-skin-illusion-natural-hydrating-spf-15-30-ml-nr-107c": {
+    "name": "Skin Illusion Natural Hydrating  SPF 15 · 30 ml · Nr. 107C",
+    "brand": "Clarins",
+    "source": "ec0f9942682786e69fdac5abdd7de224eac74aefc806a5ff315df3ee32a9b225",
+    "panel": 1,
+    "digest": "6d6d1c43fb45796c9b62694d5e33b7a557738a2961f201bd59b3fed24b3c384a",
+    "path": "art/products/6d6d1c43fb45796c9b62.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-benefit-cosmetics-fan-fest-mascara-8-5-g-black": {
+    "name": "Fan Fest Mascara · 8.5 g · Black",
+    "brand": "Benefit Cosmetics",
+    "source": "ec0f9942682786e69fdac5abdd7de224eac74aefc806a5ff315df3ee32a9b225",
+    "panel": 2,
+    "digest": "8ead8431b1898291bc0b966f1bfcce6f868aa03d8eca7bb2ab4647b10d5102b9",
+    "path": "art/products/8ead8431b1898291bc0b.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-est-e-lauder-futurist-skintint-serum-foundation-30-ml-1n1-ivory-nude": {
+    "name": "Futurist Skintint Serum Foundation · 30 ml · 1N1 Ivory Nude",
+    "brand": "Estée Lauder",
+    "source": "ec0f9942682786e69fdac5abdd7de224eac74aefc806a5ff315df3ee32a9b225",
+    "panel": 3,
+    "digest": "8d76511803c578fa8c5e5453baa5e5f5b2253671aeed1af6ca497a3af6687b65",
+    "path": "art/products/8d76511803c578fa8c5e.webp",
+    "review": "original-editorial-only"
   }
 }
