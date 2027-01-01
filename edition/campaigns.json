@@ -4237,5 +4237,365 @@
     "digest": "d3cc608dc60f0e30e17bf7d2c3aa7e8c715a96061026e286a175f67d5d01be27",
     "path": "art/products/d3cc608dc60f0e30e17b.webp",
     "review": "original-editorial-only"
+  },
+  "beqva-artdeco-skin-perfecting-make-up-base-primer-15-ml": {
+    "name": "Skin Perfecting Make-up Base Primer · 15 ml",
+    "brand": "ARTDECO",
+    "source": "9a6f4ba0f35dcb32384d96e4285de17aefd0af924c8e4c6aa0773e9e0b61ce0b",
+    "panel": 0,
+    "digest": "c562627611fb9e3d4b86961fdd9e77ea3fd74640340fd4b6c560c280c9373dcc",
+    "path": "art/products/c562627611fb9e3d4b86.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-k-rastase-genesis-masque-reconstituant-haarmaske-200-ml": {
+    "name": "Genesis Masque Reconstituant Haarmaske · 200 ml",
+    "brand": "Kérastase",
+    "source": "9a6f4ba0f35dcb32384d96e4285de17aefd0af924c8e4c6aa0773e9e0b61ce0b",
+    "panel": 2,
+    "digest": "15cf113ca730821d11d683f799120df15262c007e5bed495a9e72fb141bd1fee",
+    "path": "art/products/15cf113ca730821d11d6.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-elizabeth-arden-green-tea-honey-drops-k-rpercreme-500-ml": {
+    "name": "Green Tea Honey Drops Körpercreme · 500 ml",
+    "brand": "Elizabeth Arden",
+    "source": "9a6f4ba0f35dcb32384d96e4285de17aefd0af924c8e4c6aa0773e9e0b61ce0b",
+    "panel": 3,
+    "digest": "dff263393550bf31cbf609e10a1a6e9a015715b81c2f574043d7ac788bd1f96c",
+    "path": "art/products/dff263393550bf31cbf6.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-lanc-me-r-nergie-h-c-f-triple-serum-50-ml": {
+    "name": "Rénergie H.C.F. Triple Serum · 50 ml",
+    "brand": "Lancôme",
+    "source": "1b0739c6f5a6d75934f0fa1df1392e23f309c99e32e90d3eb830d0e82f627b9d",
+    "panel": 0,
+    "digest": "336c553b36711f782aaade4596835e8d2fda08c9986042eed9a1adf304b36ea7",
+    "path": "art/products/336c553b36711f782aaa.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-k-rastase-genesis-d-fense-thermique-spray-conditioner-150-ml": {
+    "name": "Genesis Défense Thermique Spray-Conditioner · 150 ml",
+    "brand": "Kérastase",
+    "source": "1b0739c6f5a6d75934f0fa1df1392e23f309c99e32e90d3eb830d0e82f627b9d",
+    "panel": 1,
+    "digest": "af7a7f3c0ce79ecb0665f463ef8eb1660175e24823a1195ffe6dde837ace496e",
+    "path": "art/products/af7a7f3c0ce79ecb0665.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-clinique-clarifying-lotion-2-200-ml": {
+    "name": "Clarifying Lotion 2 · 200 ml",
+    "brand": "Clinique",
+    "source": "1b0739c6f5a6d75934f0fa1df1392e23f309c99e32e90d3eb830d0e82f627b9d",
+    "panel": 2,
+    "digest": "b8a639b8c143f1f2481178963584f3048d7ca88ca3bcd252816c847e5b26826c",
+    "path": "art/products/b8a639b8c143f1f24811.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-nuxe-huile-prodigieuse-spray-trocken-l-100-ml": {
+    "name": "Huile Prodigieuse Spray Trockenöl · 100 ml",
+    "brand": "Nuxe",
+    "source": "1b0739c6f5a6d75934f0fa1df1392e23f309c99e32e90d3eb830d0e82f627b9d",
+    "panel": 3,
+    "digest": "2df9e804e7ff61ac53d564a36ff99527aa202e3e2f20183ffe9f250d4aef2265",
+    "path": "art/products/2df9e804e7ff61ac53d5.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-shiseido-ultimune-power-infusing-serum-4-0-75-ml": {
+    "name": "Ultimune Power Infusing Serum 4.0 · 75 ml",
+    "brand": "Shiseido",
+    "source": "942212ef4ccaa4b6aab58752b00eb57a1fe5339b294887c867bdcfd3b9e6a556",
+    "panel": 0,
+    "digest": "481fe1ad5cda2e5649fcc34bc744c2dee674b883c0ef5222949463b52d775267",
+    "path": "art/products/481fe1ad5cda2e5649fc.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-redken-one-united-400-ml": {
+    "name": "One United · 400 ml",
+    "brand": "Redken",
+    "source": "942212ef4ccaa4b6aab58752b00eb57a1fe5339b294887c867bdcfd3b9e6a556",
+    "panel": 1,
+    "digest": "db4836500944301df779f5320981a738f0cc324d656e40e0981e24b31e7af51e",
+    "path": "art/products/db4836500944301df779.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-lanc-me-g-nifique-act-jeunesse-50-ml": {
+    "name": "Génifique Act Jeunesse · 50 ml",
+    "brand": "Lancôme",
+    "source": "942212ef4ccaa4b6aab58752b00eb57a1fe5339b294887c867bdcfd3b9e6a556",
+    "panel": 2,
+    "digest": "30553f7ae877c1c39a81b6479617d99c6763c71f848120ae2af85237c53d4fdc",
+    "path": "art/products/30553f7ae877c1c39a81.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-clinique-liquid-facial-mild-gesichtsseife-200-ml": {
+    "name": "Liquid Facial Mild Gesichtsseife · 200 ml",
+    "brand": "Clinique",
+    "source": "942212ef4ccaa4b6aab58752b00eb57a1fe5339b294887c867bdcfd3b9e6a556",
+    "panel": 3,
+    "digest": "3e94441eb13df711a740030ccd6bed6f669d00655754fa86f8f9592b84e384e7",
+    "path": "art/products/3e94441eb13df711a740.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-wella-professionals-ultimate-repair-miracle-hair-rescue-haarkur-95-ml": {
+    "name": "Ultimate Repair Miracle Hair Rescue Haarkur · 95 ml",
+    "brand": "Wella Professionals",
+    "source": "20bad217f82f1c6b3b238398e045b5eaec73d3ba244df6b014abe19c34d87ccf",
+    "panel": 0,
+    "digest": "27fbd406bfb1cba563f0a94701d07b62adf4dc93d4a81fb34e842701cec986e5",
+    "path": "art/products/27fbd406bfb1cba563f0.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-shiseido-ultimune-power-infusing-eye-concentrate-augenserum-15-ml": {
+    "name": "Ultimune Power Infusing Eye Concentrate Augenserum · 15 ml",
+    "brand": "Shiseido",
+    "source": "20bad217f82f1c6b3b238398e045b5eaec73d3ba244df6b014abe19c34d87ccf",
+    "panel": 2,
+    "digest": "d590410adea67abbb09a06a28dff85373739d3a9184fd9410a52b49f26ad6efb",
+    "path": "art/products/d590410adea67abbb09a.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-l-or-al-professionnel-paris-serie-expert-absolut-repair-haarshampoo-300-ml": {
+    "name": "Serie Expert Absolut Repair Haarshampoo · 300 ml",
+    "brand": "L'Oréal Professionnel Paris",
+    "source": "20bad217f82f1c6b3b238398e045b5eaec73d3ba244df6b014abe19c34d87ccf",
+    "panel": 3,
+    "digest": "388ad494a50b8d1607010146dac647b968699651f3caa2061155d665a1033b23",
+    "path": "art/products/388ad494a50b8d160701.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-bioderma-sensibio-gel-moussant-mildes-mizellenreinigungsgel-f-r-empfindliche-haut-beruhigend-500-ml": {
+    "name": "Sensibio Gel moussant - mildes Mizellenreinigungsgel für empfindliche Haut, beruhigend · 500 ml",
+    "brand": "Bioderma",
+    "source": "ae208ca3d3d92d491f361af980f832a0c9a847d5d477f175281e8d430fabb93c",
+    "panel": 0,
+    "digest": "ac0fc3ddb61530f35d6c278c4da6c55586873526d66aaef36100adaf21340e6b",
+    "path": "art/products/ac0fc3ddb61530f35d6c.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-shiseido-vital-perfection-concentrated-supreme-cream-50-ml": {
+    "name": "Vital Perfection Concentrated Supreme Cream · 50 ml",
+    "brand": "Shiseido",
+    "source": "ae208ca3d3d92d491f361af980f832a0c9a847d5d477f175281e8d430fabb93c",
+    "panel": 1,
+    "digest": "6f84b822076236d0110d5a4b35b95524445bfc36485f5b13713fa915f37b6892",
+    "path": "art/products/6f84b822076236d0110d.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-clinique-3-step-system-clarifying-3-200-ml": {
+    "name": "3-Step System Clarifying 3 · 200 ml",
+    "brand": "Clinique",
+    "source": "ae208ca3d3d92d491f361af980f832a0c9a847d5d477f175281e8d430fabb93c",
+    "panel": 2,
+    "digest": "2e72588aeb25e7759550b8b94e31b773ee116b21a3ba7c7670f493ff8c98edb2",
+    "path": "art/products/2e72588aeb25e7759550.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-clinique-antiperspirant-deodorant-roll-on-75-ml": {
+    "name": "Antiperspirant Deodorant Roll-On · 75 ml",
+    "brand": "Clinique",
+    "source": "ae208ca3d3d92d491f361af980f832a0c9a847d5d477f175281e8d430fabb93c",
+    "panel": 3,
+    "digest": "de2dcc6b773eee2e6c6b0af179c05cdec442c057946e017903701895712695fd",
+    "path": "art/products/de2dcc6b773eee2e6c6b.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-lanc-me-tonique-confort-400-ml": {
+    "name": "Tonique Confort · 400 ml",
+    "brand": "Lancôme",
+    "source": "b6b17daaaeab2acd7d771a184698d543ee571ccc754b1d5efee257b6d6d29d19",
+    "panel": 0,
+    "digest": "4b3801c6f77d03dded1d8855cd661edcf9ac79a765f1d1f908bd619df1b34610",
+    "path": "art/products/4b3801c6f77d03dded1d.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-k-rastase-discipline-fluidealiste-haarshampoo-250-ml": {
+    "name": "Discipline Fluidealiste Haarshampoo · 250 ml",
+    "brand": "Kérastase",
+    "source": "b6b17daaaeab2acd7d771a184698d543ee571ccc754b1d5efee257b6d6d29d19",
+    "panel": 1,
+    "digest": "4e12785cd311f873868b57c3caca87392876f897e55eda732dba3479252cde1e",
+    "path": "art/products/4e12785cd311f873868b.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-redken-acidic-bonding-concentrate-5-min-liquid-mask-haarmaske-250-ml": {
+    "name": "Acidic Bonding Concentrate 5-Min Liquid Mask Haarmaske · 250 ml",
+    "brand": "Redken",
+    "source": "b6b17daaaeab2acd7d771a184698d543ee571ccc754b1d5efee257b6d6d29d19",
+    "panel": 3,
+    "digest": "be0f41a46bc9b0f1558fd80d2425f97b81f6dc077f794d3270ab38c5aadc8d75",
+    "path": "art/products/be0f41a46bc9b0f1558f.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-l-or-al-professionnel-paris-serie-expert-vitamino-color-10-in-1-190-ml": {
+    "name": "Serie Expert Vitamino Color 10 in 1 · 190 ml",
+    "brand": "L'Oréal Professionnel Paris",
+    "source": "1f2b38f5a3df739cd9e50654b4d2af6e7b592d17c60c94527fb6517253a8e499",
+    "panel": 2,
+    "digest": "69dd996a76175cd614230d18634788f217ed37c49a4e80b9267e9f06a9ca8ac8",
+    "path": "art/products/69dd996a76175cd61423.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-redken-color-extend-blondage-haarshampoo-300-ml": {
+    "name": "Color Extend Blondage Haarshampoo · 300 ml",
+    "brand": "Redken",
+    "source": "1f2b38f5a3df739cd9e50654b4d2af6e7b592d17c60c94527fb6517253a8e499",
+    "panel": 3,
+    "digest": "963ea42b631e9585092f33a75d1b5fafab48b233200cebbe48eabf1b0309083a",
+    "path": "art/products/963ea42b631e9585092f.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-redken-extreme-haarshampoo-500-ml": {
+    "name": "Extreme Haarshampoo · 500 ml",
+    "brand": "Redken",
+    "source": "bc8df815cc430acad0f86f4354f1a51c1c694f6b1cfc87117747b4c9cebb4fc9",
+    "panel": 0,
+    "digest": "0e0d770c2a0e4df5bba3eeb15dba3dff1f3a0c79c7ff81ad1ec0334f99767129",
+    "path": "art/products/0e0d770c2a0e4df5bba3.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-lanc-me-r-nergie-multi-glow-day-50-ml": {
+    "name": "Rénergie Multi-Glow Day · 50 ml",
+    "brand": "Lancôme",
+    "source": "bc8df815cc430acad0f86f4354f1a51c1c694f6b1cfc87117747b4c9cebb4fc9",
+    "panel": 1,
+    "digest": "e31fbea09bdd287b7d2b5d3644106170bb7ef8c742d8c8b7568ce82e5ce8ad23",
+    "path": "art/products/e31fbea09bdd287b7d2b.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-l-or-al-professionnel-paris-hair-touch-up-ansatzspray-75-ml-black": {
+    "name": "Hair Touch Up Ansatzspray · 75 ml · Black",
+    "brand": "L'Oréal Professionnel Paris",
+    "source": "bc8df815cc430acad0f86f4354f1a51c1c694f6b1cfc87117747b4c9cebb4fc9",
+    "panel": 2,
+    "digest": "19e31e086af182a7b0f7e021437ba48cff571392ea539ed621de36ecf5ed7d94",
+    "path": "art/products/19e31e086af182a7b0f7.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-shiseido-benefiance-wrinkle-smoothing-day-emulsion-spf-30-tagescreme-75-ml": {
+    "name": "Benefiance Wrinkle Smoothing Day Emulsion SPF 30 Tagescreme · 75 ml",
+    "brand": "Shiseido",
+    "source": "bc8df815cc430acad0f86f4354f1a51c1c694f6b1cfc87117747b4c9cebb4fc9",
+    "panel": 3,
+    "digest": "a0ba7075db244c5d61a715e7a5b52a777478af034ebcb7f03708404d50d88b0e",
+    "path": "art/products/a0ba7075db244c5d61a7.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-nuxe-huile-prodigieuse-or-trocken-l-50-ml": {
+    "name": "Huile Prodigieuse Or Trockenöl · 50 ml",
+    "brand": "Nuxe",
+    "source": "d57017d025bc0aaec7e5ca1617c5de330a14e90974d752f3ae157350c16d9f13",
+    "panel": 0,
+    "digest": "92386d0468eb5c3cf9825e86003ba9c95390c99f79555d634928ac944b8563d3",
+    "path": "art/products/92386d0468eb5c3cf982.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-clinique-anti-blemish-solutions-200-ml": {
+    "name": "Anti-Blemish Solutions · 200 ml",
+    "brand": "Clinique",
+    "source": "d57017d025bc0aaec7e5ca1617c5de330a14e90974d752f3ae157350c16d9f13",
+    "panel": 1,
+    "digest": "cb872fc29fde044e3354db20d2b4b8d127de658e657c3fbb6bb563762625fe22",
+    "path": "art/products/cb872fc29fde044e3354.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-redken-amino-mint-scalp-relief-haarshampoo-300-ml": {
+    "name": "Amino Mint Scalp Relief Haarshampoo · 300 ml",
+    "brand": "Redken",
+    "source": "d57017d025bc0aaec7e5ca1617c5de330a14e90974d752f3ae157350c16d9f13",
+    "panel": 2,
+    "digest": "b0b3d97ebbd7cfbdb114778d669cf26b9e6a27925b0334571fd57faf78c7db4a",
+    "path": "art/products/b0b3d97ebbd7cfbdb114.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-redken-extreme-strength-builder-plus-haarmaske-250-ml": {
+    "name": "Extreme Strength Builder Plus Haarmaske · 250 ml",
+    "brand": "Redken",
+    "source": "d57017d025bc0aaec7e5ca1617c5de330a14e90974d752f3ae157350c16d9f13",
+    "panel": 3,
+    "digest": "d664228cfddee46498a8707b3171c5f15ccff4376ddf35fa81752419d40ada26",
+    "path": "art/products/d664228cfddee46498a8.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-l-or-al-professionnel-paris-serie-expert-vitamino-color-conditioner-500-ml": {
+    "name": "Serie Expert Vitamino Color Conditioner · 500 ml",
+    "brand": "L'Oréal Professionnel Paris",
+    "source": "e7723f4cb810490e25ad5b9d17ed581f7b556e60788294f20fbe273438c4aa66",
+    "panel": 1,
+    "digest": "c62e374c1afd47d26b4af363b91433f1b45174a323966f6971a73834a471f9fa",
+    "path": "art/products/c62e374c1afd47d26b4a.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-est-e-lauder-advanced-night-repair-eye-lift-sculpt-15-ml": {
+    "name": "Advanced Night Repair Eye Lift + Sculpt · 15 ml",
+    "brand": "Estée Lauder",
+    "source": "0b0abde66f409061f74fee07427f4eafc5ccad95860d544ea1ef76afe119865c",
+    "panel": 0,
+    "digest": "1798d8f2f4858258aa5c9706176d028d930cb8710b8a6fce226b22e78fb378e5",
+    "path": "art/products/1798d8f2f4858258aa5c.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-l-or-al-professionnel-paris-absolut-repair-molecular-rinse-off-haarserum-250-ml": {
+    "name": "Absolut Repair Molecular Rinse-Off Haarserum · 250 ml",
+    "brand": "L'Oréal Professionnel Paris",
+    "source": "d7fddcb495af8bb926d10d6b8f5459cbb0719b3ca2f749cce6e8285b7ead755b",
+    "panel": 0,
+    "digest": "dfe6960937a0042f5f1f1a93014ba91037106f9d7b2986c6d7b0730c8d8ebb2f",
+    "path": "art/products/dfe6960937a0042f5f1f.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-clinique-smart-clinical-repair-wrinkle-correcting-cream-50-ml": {
+    "name": "Smart Clinical Repair™ Wrinkle Correcting Cream · 50 ml",
+    "brand": "Clinique",
+    "source": "d7fddcb495af8bb926d10d6b8f5459cbb0719b3ca2f749cce6e8285b7ead755b",
+    "panel": 1,
+    "digest": "fa8f54afe9a33df928fde8bbbe89573b36d0740603d78b023b6539143e84629e",
+    "path": "art/products/fa8f54afe9a33df928fd.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-clarins-hydra-essentiel-bi-s-rum-anti-soif-suractiv-30-ml": {
+    "name": "Hydra-Essentiel Bi-sérum \"anti-soif\" suractivé · 30 ml",
+    "brand": "Clarins",
+    "source": "d7fddcb495af8bb926d10d6b8f5459cbb0719b3ca2f749cce6e8285b7ead755b",
+    "panel": 2,
+    "digest": "a4f39989433e372b8f834e4cce8255a07860ed1a5d94be7227488239651ee4c7",
+    "path": "art/products/a4f39989433e372b8f83.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-clarins-hydra-essentiel-ha-baume-l-vres-r-parateur-lippenbalsam-15-ml": {
+    "name": "Hydra-Essentiel [HA²] Baume lèvres réparateur Lippenbalsam · 15 ml",
+    "brand": "Clarins",
+    "source": "d7fddcb495af8bb926d10d6b8f5459cbb0719b3ca2f749cce6e8285b7ead755b",
+    "panel": 3,
+    "digest": "f9872326fa5f00a35aceb44a54c4bb336c94b01aafc907cb813ae54a85cd0be7",
+    "path": "art/products/f9872326fa5f00a35ace.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-clarins-hydra-essentiel-ha-soin-de-nuit-repulpant-anti-soif-toutes-peaux-50-ml": {
+    "name": "Hydra-Essentiel [HA²] Soin de nuit repulpant \"anti-soif\" - Toutes peaux · 50 ml",
+    "brand": "Clarins",
+    "source": "a273e8dad55fdfcbecc444492fe81c5e3bb9f70b586637ae50bcf756ebe4201a",
+    "panel": 0,
+    "digest": "6bff16c67b6ec63855bce1a8480590fa1d563c343bb5862aa0e5ef99f0513f96",
+    "path": "art/products/6bff16c67b6ec63855bc.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-nuxe-r-ve-de-miel-stick-lippenbalsam-4-g": {
+    "name": "Rêve de Miel Stick Lippenbalsam · 4 g",
+    "brand": "Nuxe",
+    "source": "a273e8dad55fdfcbecc444492fe81c5e3bb9f70b586637ae50bcf756ebe4201a",
+    "panel": 1,
+    "digest": "e58aaea0635628bc3731fea241833b2fc08a8759373b527e685e2d3e9eb21a37",
+    "path": "art/products/e58aaea0635628bc3731.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-collistar-magic-drops-face-selbstbr-unungsserum-30-ml": {
+    "name": "Magic Drops Face Selbstbräunungsserum · 30 ml",
+    "brand": "Collistar",
+    "source": "a273e8dad55fdfcbecc444492fe81c5e3bb9f70b586637ae50bcf756ebe4201a",
+    "panel": 2,
+    "digest": "4f03170b9f920e4f12999948fb84ba235923b9bd2002983d0b670388724b3166",
+    "path": "art/products/4f03170b9f920e4f1299.webp",
+    "review": "original-editorial-only"
   }
 }
