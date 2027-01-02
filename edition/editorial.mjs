@@ -2750,5 +2750,133 @@ export const extra=[
       "Szampon pokrzywowy do tłustych włosów.",
       "Крапивный шампунь для жирных волос."
     ]
+  },
+  {
+    "id": "obf-03660005586168",
+    "code": "3660005586168",
+    "brand": "Yves Rocher",
+    "name": "Anti-Transpirant Algue de Bretagne · 50 ml",
+    "category": "personal-care",
+    "sha256": "5c938254ac2fdfd4cb5c3e6d812e84ce7644878fa9133299dfc34aa1612b7858",
+    "notes": [
+      "Roll-on mit bretonischen Algen.",
+      "Roll-on with algae from Brittany.",
+      "مضاد تعرّق بطحالب بريتاني.",
+      "Bretanya yosunlu roll-on.",
+      "Antyperspirant z algami z Bretanii.",
+      "Антиперспирант с водорослями Бретани."
+    ]
+  },
+  {
+    "id": "obf-03660005713816",
+    "code": "3660005713816",
+    "brand": "Yves Rocher",
+    "name": "My Green Summer · 50 ml",
+    "category": "personal-care",
+    "sha256": "dce58a395b2e3c86f62c6c99f7fbe011e76862b9f65b75c38337ff5e41ae33f7",
+    "notes": [
+      "Parfümiertes Duschgel für Körper und Haar.",
+      "Scented wash for body and hair.",
+      "غسول معطر للجسم والشعر.",
+      "Saç ve vücut için parfümlü jel.",
+      "Perfumowany żel do ciała i włosów.",
+      "Парфюмированный гель для тела и волос."
+    ]
+  },
+  {
+    "id": "obf-03660005760711",
+    "code": "3660005760711",
+    "brand": "Yves Rocher",
+    "name": "Gel Douche Gommant Mangue Coriandre · 200 ml",
+    "category": "personal-care",
+    "sha256": "c9a173070a36d17e53ff8fa68f11a992abf1048af6a2064cc3d5983be6013078",
+    "notes": [
+      "Duschpeeling mit Fruchtkernen.",
+      "Mango and coriander shower scrub with fruit seeds.",
+      "مقشّر استحمام بالمانجو والكزبرة وبذور الفاكهة.",
+      "Meyve çekirdekli duş peelingi.",
+      "Peeling z pestkami owoców.",
+      "Скраб с фруктовыми косточками."
+    ]
+  },
+  {
+    "id": "obf-03660005795300",
+    "code": "3660005795300",
+    "brand": "Yves Rocher",
+    "name": "Solaire Peau Parfaite Lait Confort 50+ · 150 ml",
+    "category": "beauty-skincare",
+    "sha256": "5db79fb67b51723b96070147edf2ba6a098bbc50713ab7216b1f55d57df23f99",
+    "notes": [
+      "Sonnenmilch in der goldenen Flasche.",
+      "Sun lotion in a gold bottle.",
+      "حليب واقٍ من الشمس بعبوة ذهبية.",
+      "Altın renkli şişede güneş sütü.",
+      "Mleczko przeciwsłoneczne w złotej butelce.",
+      "Солнцезащитное молочко в золотистом флаконе."
+    ]
+  },
+  {
+    "id": "obf-03660005911571",
+    "code": "3660005911571",
+    "brand": "Yves Rocher",
+    "name": "Pure Light Nude de Teint · 30 ml",
+    "category": "makeup",
+    "sha256": "9932b80faa45213a66fe0d27d807a6c69d15c1c994827ce5f0538402a7d705de",
+    "notes": [
+      "Foundation ohne Alkohol.",
+      "Alcohol-free foundation.",
+      "كريم أساس خالٍ من الكحول.",
+      "Alkolsüz fondöten.",
+      "Podkład bez alkoholu.",
+      "Тональное средство без спирта."
+    ]
+  },
+  {
+    "id": "obf-03660005952376",
+    "code": "3660005952376",
+    "brand": "Yves Rocher",
+    "name": "Réparation Après-Shampooing Anti-Casse · 200 ml",
+    "category": "personal-care",
+    "sha256": "bbd7d8b034f88d62b28a8917e4c29a2d0d7085ef59f81dd192a26952e0d33ab0",
+    "notes": [
+      "Spülung für brüchiges Haar.",
+      "Conditioner for brittle hair.",
+      "بلسم للشعر المعرض للتكسر.",
+      "Kırılgan saçlar için saç kremi.",
+      "Odżywka do łamliwych włosów.",
+      "Кондиционер для ломких волос."
+    ]
+  },
+  {
+    "id": "obf-03701129802052",
+    "code": "3701129802052",
+    "brand": "Bioderma",
+    "name": "Atoderm Intensive Baume · 45 ml",
+    "category": "beauty-skincare",
+    "sha256": "50f7bd7f096d8d75caf787b613663ed7717fd8326b4cbc40baa044d642d11e46",
+    "notes": [
+      "Hautbalsam in der kleinen Tube.",
+      "Skin balm in a compact tube.",
+      "بلسم للبشرة في أنبوب صغير.",
+      "Küçük tüpte cilt balmı.",
+      "Balsam w małej tubce.",
+      "Бальзам для кожи в небольшом тюбике."
+    ]
+  },
+  {
+    "id": "obf-03701129804773",
+    "code": "3701129804773",
+    "brand": "Bioderma",
+    "name": "Nodé P Shampooing · 400 ml",
+    "category": "personal-care",
+    "sha256": "8a0e5c00a16f80ddc1ebc3767ef96123a72203646b783bc80e7897d20a266ea6",
+    "notes": [
+      "Anti-Schuppen-Shampoo für empfindliche Kopfhaut.",
+      "Anti-dandruff shampoo for sensitive scalps.",
+      "شامبو ضد القشرة لفروة الرأس الحساسة.",
+      "Hassas saç derisi için kepek karşıtı şampuan.",
+      "Szampon przeciwłupieżowy do wrażliwej skóry głowy.",
+      "Шампунь против перхоти для чувствительной кожи головы."
+    ]
   }
 ]

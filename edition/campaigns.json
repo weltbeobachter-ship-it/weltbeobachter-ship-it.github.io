@@ -7162,5 +7162,77 @@
     "digest": "f67f62b3fe42243de3e75cc59ee33436c287b66db75eb76666ef957728c4748c",
     "path": "art/products/f67f62b3fe42243de3e7.webp",
     "review": "original-editorial-only"
+  },
+  "obf-03660005586168": {
+    "name": "Anti-Transpirant Algue de Bretagne · 50 ml",
+    "brand": "Yves Rocher",
+    "source": "d97ab3b321132c51b1ade6020d824f10b71a1b35beaf7fac635afb038222ee2c",
+    "panel": 0,
+    "digest": "01d75a4ffb85329c4cf5d9a6ca0c111401360e3ea1225b1971c8940ee0da3a0e",
+    "path": "art/products/01d75a4ffb85329c4cf5.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-03660005713816": {
+    "name": "My Green Summer · 50 ml",
+    "brand": "Yves Rocher",
+    "source": "d97ab3b321132c51b1ade6020d824f10b71a1b35beaf7fac635afb038222ee2c",
+    "panel": 1,
+    "digest": "d58b3418367577988f17490516d099fed5fe5ead031d5d9e762983a3188609cd",
+    "path": "art/products/d58b3418367577988f17.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-03660005760711": {
+    "name": "Gel Douche Gommant Mangue Coriandre · 200 ml",
+    "brand": "Yves Rocher",
+    "source": "d97ab3b321132c51b1ade6020d824f10b71a1b35beaf7fac635afb038222ee2c",
+    "panel": 2,
+    "digest": "f46414a894618e20a42f698483dabc1d7e2ae9adab60ff996abaef76c6a3a056",
+    "path": "art/products/f46414a894618e20a42f.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-03660005795300": {
+    "name": "Solaire Peau Parfaite Lait Confort 50+ · 150 ml",
+    "brand": "Yves Rocher",
+    "source": "d97ab3b321132c51b1ade6020d824f10b71a1b35beaf7fac635afb038222ee2c",
+    "panel": 3,
+    "digest": "2f929f7ad85cf3b4191dfe1bcfff4f3c69e32ed085a0c66100ad315601b146c5",
+    "path": "art/products/2f929f7ad85cf3b4191d.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-03660005911571": {
+    "name": "Pure Light Nude de Teint · 30 ml",
+    "brand": "Yves Rocher",
+    "source": "18a2c7216fc75b523bd0942e841412b366d39e1d30bcb56ec1e175cb3d61fee8",
+    "panel": 0,
+    "digest": "fa717c32c7819b24630bf7f17abc5a24d8ddd9648c84c6d8beed4e3f8450ab8c",
+    "path": "art/products/fa717c32c7819b24630b.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-03660005952376": {
+    "name": "Réparation Après-Shampooing Anti-Casse · 200 ml",
+    "brand": "Yves Rocher",
+    "source": "18a2c7216fc75b523bd0942e841412b366d39e1d30bcb56ec1e175cb3d61fee8",
+    "panel": 1,
+    "digest": "d3388bc899932f2d2ddba6cc6fb877c9fbfc042e563049452ad7482fa2a7cbb6",
+    "path": "art/products/d3388bc899932f2d2ddb.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-03701129802052": {
+    "name": "Atoderm Intensive Baume · 45 ml",
+    "brand": "Bioderma",
+    "source": "18a2c7216fc75b523bd0942e841412b366d39e1d30bcb56ec1e175cb3d61fee8",
+    "panel": 2,
+    "digest": "d9c244c9ef1a9cb06baf2050a8a0636f5f5a142db9a9ff7eeeaa6ec7b061fab2",
+    "path": "art/products/d9c244c9ef1a9cb06baf.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-03701129804773": {
+    "name": "Nodé P Shampooing · 400 ml",
+    "brand": "Bioderma",
+    "source": "18a2c7216fc75b523bd0942e841412b366d39e1d30bcb56ec1e175cb3d61fee8",
+    "panel": 3,
+    "digest": "bc8cc1e2f5574d3d0edfbb71fad067199ae64296757753f4892de6280860380e",
+    "path": "art/products/bc8cc1e2f5574d3d0edf.webp",
+    "review": "original-editorial-only"
   }
 }
