@@ -6775,5 +6775,113 @@
     "digest": "4562e60ee79f3dee4911b5950472b80f3f5e5a1fe089f3be76582aa85a145907",
     "path": "art/products/4562e60ee79f3dee4911.webp",
     "review": "original-editorial-only"
+  },
+  "obf-03600523715398": {
+    "name": "Men Expert Invincible Man · 150 ml",
+    "brand": "L'Oréal Paris",
+    "source": "660b3fc24289b8bcd1ecf4924922f48fb4983272cc3d550ba769545e8e7182f2",
+    "panel": 0,
+    "digest": "38ae2914eb7bebadad048a09f18f62439f44353e30b5e09e278b7c5524057ebf",
+    "path": "art/products/38ae2914eb7bebadad04.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-03600524048815": {
+    "name": "Men Expert Ice Fresh · 50 ml",
+    "brand": "L'Oréal Paris",
+    "source": "660b3fc24289b8bcd1ecf4924922f48fb4983272cc3d550ba769545e8e7182f2",
+    "panel": 1,
+    "digest": "df8c6c57a89cb4bae47cc3dac633ae6f4f8bf336cf6ac3f6c41e7f1f88d7f98a",
+    "path": "art/products/df8c6c57a89cb4bae47c.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-03600524149932": {
+    "name": "Elvive Dream Lengths Conditioner · 200 ml",
+    "brand": "L'Oréal Paris",
+    "source": "660b3fc24289b8bcd1ecf4924922f48fb4983272cc3d550ba769545e8e7182f2",
+    "panel": 2,
+    "digest": "27b24f70ef8265c6acbb27eb9875e8b6bb60d1539e0de48f1f8d78472a5f22de",
+    "path": "art/products/27b24f70ef8265c6acbb.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-03600550051117": {
+    "name": "Shampooing Très Doux Pomme Verte · 400 ml",
+    "brand": "DOP",
+    "source": "660b3fc24289b8bcd1ecf4924922f48fb4983272cc3d550ba769545e8e7182f2",
+    "panel": 3,
+    "digest": "d1ecaa3a8be5f343069589e9430f197b63a55c22edbb7de593885d3805052cf8",
+    "path": "art/products/d1ecaa3a8be5f3430695.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-03600550258691": {
+    "name": "Rituels d’Asie Roche Volcanique · 250 ml",
+    "brand": "Ushuaïa",
+    "source": "9926994dddf7efe50485da8b8aab4383ba179c677a62917329e7c5bd64006074",
+    "panel": 0,
+    "digest": "543239148bff6e7fb47d6fe1e2ff2530a55da79d11c18cd07521013b72c6f4b1",
+    "path": "art/products/543239148bff6e7fb47d.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-03600550309256": {
+    "name": "Polynésie Vanille & Beurre de Jojoba · 250 ml",
+    "brand": "Ushuaïa",
+    "source": "9926994dddf7efe50485da8b8aab4383ba179c677a62917329e7c5bd64006074",
+    "panel": 1,
+    "digest": "85c9ccf71c8c048341fcf0c439893e9508365221669907d18a4843f5f20ebb9d",
+    "path": "art/products/85c9ccf71c8c048341fc.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-03600550550030": {
+    "name": "Expert Gel Nettoyant Sans Savon · 200 ml",
+    "brand": "Mixa",
+    "source": "9926994dddf7efe50485da8b8aab4383ba179c677a62917329e7c5bd64006074",
+    "panel": 2,
+    "digest": "af03df4c839a31d6dda56c1e1823e0c29875b49ae297a2aa1cfc91fce6d91ee3",
+    "path": "art/products/af03df4c839a31d6dda5.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-03600550564044": {
+    "name": "Douche Massage Délassante · 250 ml",
+    "brand": "Ushuaïa",
+    "source": "9926994dddf7efe50485da8b8aab4383ba179c677a62917329e7c5bd64006074",
+    "panel": 3,
+    "digest": "1e25f25011fcc1ab1970bcb4d66f5dfc0b3ebf3f37548486df5620c0ca7b915e",
+    "path": "art/products/1e25f25011fcc1ab1970.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-03600550564051": {
+    "name": "Gel Douche Tonifiant Cèdre · 250 ml",
+    "brand": "Ushuaïa",
+    "source": "4b55037341c07a9822190a39c287fd75036cb411b35ec11034ba8cf7ddaf920e",
+    "panel": 0,
+    "digest": "d83b8763e164d5aab53ef6e85c38bad794cae63b6f29818abcaed4e587678cc1",
+    "path": "art/products/d83b8763e164d5aab53e.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-03600550564075": {
+    "name": "Douche Beauté Hydratante Exalte · 250 ml",
+    "brand": "Ushuaïa",
+    "source": "4b55037341c07a9822190a39c287fd75036cb411b35ec11034ba8cf7ddaf920e",
+    "panel": 1,
+    "digest": "4cb81c70467878edfcd5bf71bea1a2b4e53d5cc66b0eb6af93a7cc911964a3ba",
+    "path": "art/products/4cb81c70467878edfcd5.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-03600550937374": {
+    "name": "Le Shampooing Très Doux Antipelliculaire · 400 ml",
+    "brand": "DOP",
+    "source": "4b55037341c07a9822190a39c287fd75036cb411b35ec11034ba8cf7ddaf920e",
+    "panel": 2,
+    "digest": "ff6611c3a46871bd7e91f7b229fea6a2e4b0fd2bcb92b9d2a90ee0773192aff9",
+    "path": "art/products/ff6611c3a46871bd7e91.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-03600550995077": {
+    "name": "Déodorant Compressé Vanille de Polynésie · 100 ml",
+    "brand": "Ushuaïa",
+    "source": "4b55037341c07a9822190a39c287fd75036cb411b35ec11034ba8cf7ddaf920e",
+    "panel": 3,
+    "digest": "06a72d397c2fd52468c32548d0f2eec8154a202e2f30a5e7fbcaabed870af898",
+    "path": "art/products/06a72d397c2fd52468c3.webp",
+    "review": "original-editorial-only"
   }
 }

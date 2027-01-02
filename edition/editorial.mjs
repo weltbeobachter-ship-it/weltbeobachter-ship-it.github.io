@@ -2062,5 +2062,197 @@ export const extra=[
       "Dwufazowy płyn micelarny.",
       "Двухфазная мицеллярная вода."
     ]
+  },
+  {
+    "id": "obf-03600523715398",
+    "code": "3600523715398",
+    "brand": "L'Oréal Paris",
+    "name": "Men Expert Invincible Man · 150 ml",
+    "category": "personal-care",
+    "sha256": "439aa9fdab2a76bc7d912dc22085b688be0c9e30eeb51d5cd41eeb3ce1071750",
+    "notes": [
+      "Antitranspirant im silberroten Sprühbehälter.",
+      "Antiperspirant spray in a red and silver can.",
+      "بخاخ مضاد للتعرق بعبوة فضية وحمراء.",
+      "Gümüş ve kırmızı kutuda ter önleyici sprey.",
+      "Antyperspirant w czerwono-srebrnym sprayu.",
+      "Антиперспирант в серебристо-красном баллоне."
+    ]
+  },
+  {
+    "id": "obf-03600524048815",
+    "code": "3600524048815",
+    "brand": "L'Oréal Paris",
+    "name": "Men Expert Ice Fresh · 50 ml",
+    "category": "personal-care",
+    "sha256": "337390e3b71df830bcb335d0cca44db9149440cfb8e2c8223017af82d00dbe95",
+    "notes": [
+      "Alkoholfreier Roll-on.",
+      "Alcohol-free roll-on.",
+      "مضاد تعرّق دوّار بلا كحول.",
+      "Alkolsüz roll-on.",
+      "Antyperspirant w kulce bez alkoholu.",
+      "Шариковый антиперспирант без спирта."
+    ]
+  },
+  {
+    "id": "obf-03600524149932",
+    "code": "3600524149932",
+    "brand": "L'Oréal Paris",
+    "name": "Elvive Dream Lengths Conditioner · 200 ml",
+    "category": "personal-care",
+    "sha256": "3b47e3512f2949801cda87fc53483047b37287ef3e921716185909295ceeacbf",
+    "notes": [
+      "Spülung für langes Haar.",
+      "Conditioner for long hair.",
+      "بلسم للشعر الطويل.",
+      "Uzun saçlar için saç kremi.",
+      "Odżywka do długich włosów.",
+      "Кондиционер для длинных волос."
+    ]
+  },
+  {
+    "id": "obf-03600550051117",
+    "code": "3600550051117",
+    "brand": "DOP",
+    "name": "Shampooing Très Doux Pomme Verte · 400 ml",
+    "category": "personal-care",
+    "sha256": "e474e95867d0382d4c0b09cf44df7f48a0ebd43f2e700eb1b51444ddd7cc6bb3",
+    "notes": [
+      "Apfelshampoo für normales bis fettiges Haar.",
+      "Green apple shampoo for normal to oily hair.",
+      "شامبو التفاح الأخضر للشعر العادي إلى الدهني.",
+      "Normal ve yağlı saçlar için yeşil elmalı şampuan.",
+      "Szampon z zielonym jabłkiem do włosów normalnych i tłustych.",
+      "Шампунь с зелёным яблоком для нормальных и жирных волос."
+    ]
+  },
+  {
+    "id": "obf-03600550258691",
+    "code": "3600550258691",
+    "brand": "Ushuaïa",
+    "name": "Rituels d’Asie Roche Volcanique · 250 ml",
+    "category": "personal-care",
+    "sha256": "0a601517700aab8fbc22c140be0528955f66d9a156f734e8cd6a38ab3edd8332",
+    "notes": [
+      "Duschshampoo für Körper und Haar.",
+      "Combined shampoo and body wash.",
+      "شامبو وغسول للجسم في عبوة واحدة.",
+      "Saç ve vücut şampuanı.",
+      "Szampon do włosów i ciała.",
+      "Шампунь для волос и тела."
+    ]
+  },
+  {
+    "id": "obf-03600550309256",
+    "code": "3600550309256",
+    "brand": "Ushuaïa",
+    "name": "Polynésie Vanille & Beurre de Jojoba · 250 ml",
+    "category": "personal-care",
+    "sha256": "72fd74b55e62814c52e4762097e30e30ce515412a5ced00645c6348a171dbc4a",
+    "notes": [
+      "Duschbalsam mit Vanille und Jojobabutter.",
+      "Vanilla and jojoba butter shower balm.",
+      "بلسم استحمام بالفانيليا وزبدة الجوجوبا.",
+      "Vanilyalı ve jojoba yağlı duş balsamı.",
+      "Balsam pod prysznic z wanilią i masłem jojoba.",
+      "Бальзам для душа с ванилью и маслом жожоба."
+    ]
+  },
+  {
+    "id": "obf-03600550550030",
+    "code": "3600550550030",
+    "brand": "Mixa",
+    "name": "Expert Gel Nettoyant Sans Savon · 200 ml",
+    "category": "beauty-skincare",
+    "sha256": "8fd89e82fdda0ee5fa291cbcd03c54287aa1c4f2ed724432f502c9d7ff01e8b8",
+    "notes": [
+      "Seifenfreies Reinigungsgel mit Zink.",
+      "Soap-free cleansing gel with zinc.",
+      "جل تنظيف بالزنك خالٍ من الصابون.",
+      "Çinkolu sabunsuz temizleme jeli.",
+      "Żel myjący z cynkiem bez mydła.",
+      "Очищающий гель с цинком без мыла."
+    ]
+  },
+  {
+    "id": "obf-03600550564044",
+    "code": "3600550564044",
+    "brand": "Ushuaïa",
+    "name": "Douche Massage Délassante · 250 ml",
+    "category": "personal-care",
+    "sha256": "1ee4d85c243b585bae866f920ca498626514bb8ed7579c7d31b3972a16f938ac",
+    "notes": [
+      "Duschgel mit Ylangöl von den Komoren.",
+      "Shower gel with ylang oil from the Comoros.",
+      "جل استحمام بزيت الإيلنغ من جزر القمر.",
+      "Komorlar’dan ylang yağlı duş jeli.",
+      "Żel z olejkiem ylang z Komorów.",
+      "Гель с маслом иланга с Коморских островов."
+    ]
+  },
+  {
+    "id": "obf-03600550564051",
+    "code": "3600550564051",
+    "brand": "Ushuaïa",
+    "name": "Gel Douche Tonifiant Cèdre · 250 ml",
+    "category": "personal-care",
+    "sha256": "4b5c568a62e741c909784f8ed2c000c2245de29fcdf3f9d4a5704cdd78e737ff",
+    "notes": [
+      "Duschgel mit Zedernextrakt.",
+      "Cedar extract shower gel.",
+      "جل استحمام بخلاصة الأرز.",
+      "Sedir özlü duş jeli.",
+      "Żel pod prysznic z ekstraktem z cedru.",
+      "Гель с экстрактом кедра."
+    ]
+  },
+  {
+    "id": "obf-03600550564075",
+    "code": "3600550564075",
+    "brand": "Ushuaïa",
+    "name": "Douche Beauté Hydratante Exalte · 250 ml",
+    "category": "personal-care",
+    "sha256": "5b001e29b054d43fe968715fdbbb6cd10ea998895e086579ffd5473845a5e6cf",
+    "notes": [
+      "Duschgel mit mexikanischer Orchidee.",
+      "Shower wash with Mexican orchid extract.",
+      "غسول بخلاصة الأوركيد المكسيكية.",
+      "Meksika orkidesi özlü duş jeli.",
+      "Żel z ekstraktem z meksykańskiej orchidei.",
+      "Гель с экстрактом мексиканской орхидеи."
+    ]
+  },
+  {
+    "id": "obf-03600550937374",
+    "code": "3600550937374",
+    "brand": "DOP",
+    "name": "Le Shampooing Très Doux Antipelliculaire · 400 ml",
+    "category": "personal-care",
+    "sha256": "3602b9a610c0164bfad90290203c96af1bdc9d74b081ece35cd78b96182f69e5",
+    "notes": [
+      "Silikonfreies Anti-Schuppen-Shampoo.",
+      "Silicone-free anti-dandruff shampoo.",
+      "شامبو ضد القشرة بلا سيليكون.",
+      "Silikonsuz kepek karşıtı şampuan.",
+      "Szampon przeciwłupieżowy bez silikonów.",
+      "Шампунь против перхоти без силиконов."
+    ]
+  },
+  {
+    "id": "obf-03600550995077",
+    "code": "3600550995077",
+    "brand": "Ushuaïa",
+    "name": "Déodorant Compressé Vanille de Polynésie · 100 ml",
+    "category": "personal-care",
+    "sha256": "f6802382a324557789634e8d066b0f603815b215dad87ffca7869bd1fdd98688",
+    "notes": [
+      "Kompaktes Deospray mit Vanilleduft.",
+      "Compact vanilla deodorant spray.",
+      "مزيل عرق مضغوط بعطر الفانيليا.",
+      "Vanilyalı sıkıştırılmış deodorant.",
+      "Sprasowany dezodorant waniliowy w sprayu.",
+      "Компактный дезодорант с ароматом ванили."
+    ]
   }
 ]
