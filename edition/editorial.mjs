@@ -3406,5 +3406,197 @@ export const extra=[
       "Antyperspirant w turkusowym opakowaniu.",
       "Антиперспирант в бирюзовом баллоне."
     ]
+  },
+  {
+    "id": "obf-04005900485243",
+    "code": "4005900485243",
+    "brand": "NIVEA",
+    "name": "Men Dry Fresh · 50 ml",
+    "category": "personal-care",
+    "sha256": "64104f5beb6d882e1756d4dce85c9730f63c091d331c7d00538afdd4c36331ae",
+    "notes": [
+      "Dry Fresh als Roll-on.",
+      "Dry Fresh roll-on antiperspirant.",
+      "مضاد تعرّق دراي فريش دوار.",
+      "Dry Fresh ter önleyici roll-on.",
+      "Dry Fresh w kulce.",
+      "Роликовый антиперспирант Dry Fresh."
+    ]
+  },
+  {
+    "id": "obf-04005900666246",
+    "code": "4005900666246",
+    "brand": "NIVEA",
+    "name": "Waterproof Eye Makeup Remover · 125 ml",
+    "category": "beauty-skincare",
+    "sha256": "fbd45dc88529a15d769484a65484919a977e4258f7f0b668c5084dfafe97df30",
+    "notes": [
+      "Kamillenreiniger für wasserfestes Augen-Make-up.",
+      "Chamomile cleanser for waterproof eye makeup.",
+      "مزيل بالبابونج لمكياج العيون المقاوم للماء.",
+      "Suya dayanıklı göz makyajı için papatyalı temizleyici.",
+      "Płyn z rumiankiem do wodoodpornego makijażu oczu.",
+      "Средство с ромашкой для снятия водостойкого макияжа глаз."
+    ]
+  },
+  {
+    "id": "obf-04005900679178",
+    "code": "4005900679178",
+    "brand": "NIVEA",
+    "name": "Fresh Comfort · 150 ml",
+    "category": "personal-care",
+    "sha256": "4ee96ee69c14ef926cdfe4d42fd46ebcfacdbc8a2865a18e61f253b6b99e7d04",
+    "notes": [
+      "Deospray ohne Aluminiumchlorhydrat.",
+      "Deodorant spray without aluminium chlorohydrate.",
+      "بخاخ مزيل للعرق بلا كلوروهيدرات الألومنيوم.",
+      "Alüminyum klorohidrat içermeyen sprey.",
+      "Dezodorant bez chlorohydratu glinu.",
+      "Дезодорант без хлоргидрата алюминия."
+    ]
+  },
+  {
+    "id": "obf-04005900691811",
+    "code": "4005900691811",
+    "brand": "NIVEA",
+    "name": "Sun UV Dry Protect LSF 30 · 175 ml",
+    "category": "beauty-skincare",
+    "sha256": "a9f7ec4afd9b7bb49b698863ed7f691e0b2976cdec187342e0769182eb6a34c2",
+    "notes": [
+      "Leichtes Creme-Gel in der Tube.",
+      "Light sun cream-gel in a tube.",
+      "كريم جل واقٍ من الشمس بقوام خفيف.",
+      "Hafif güneş kremi jeli.",
+      "Lekki krem-żel do opalania.",
+      "Лёгкий солнцезащитный крем-гель."
+    ]
+  },
+  {
+    "id": "obf-04005900698803",
+    "code": "4005900698803",
+    "brand": "NIVEA",
+    "name": "Men Power Fresh · 250 ml",
+    "category": "personal-care",
+    "sha256": "14ff22c181ac6261fcc5d71a59b4b5cbbef96414108b8bac4835fbc59e8c23f9",
+    "notes": [
+      "Duschgel mit Menthol.",
+      "Shower gel with menthol.",
+      "جل استحمام بالمنثول.",
+      "Mentollü duş jeli.",
+      "Żel z mentolem.",
+      "Гель с ментолом."
+    ]
+  },
+  {
+    "id": "obf-04005900897848",
+    "code": "4005900897848",
+    "brand": "NIVEA",
+    "name": "Besleyici Yüz Kremi · 100 ml",
+    "category": "beauty-skincare",
+    "sha256": "25134998be1f624145e70592cd8b62024eb552a4ee978fe9f35d5611970799e6",
+    "notes": [
+      "Gesichtscreme im weißen Tiegel.",
+      "Face cream in a white jar.",
+      "كريم وجه بعلبة بيضاء.",
+      "Beyaz kavanozda yüz kremi.",
+      "Krem do twarzy w białym słoiczku.",
+      "Крем для лица в белой баночке."
+    ]
+  },
+  {
+    "id": "obf-04005900917706",
+    "code": "4005900917706",
+    "brand": "NIVEA",
+    "name": "Men Anti Schuppen Shampoo · 250 ml",
+    "category": "personal-care",
+    "sha256": "618bd76db5bdde7e6e043c8e2e24e7ca0e96af1dd52c80db93844db168c2a479",
+    "notes": [
+      "Anti-Schuppen-Shampoo für Männer.",
+      "Men’s anti-dandruff shampoo.",
+      "شامبو رجالي ضد القشرة.",
+      "Erkekler için kepek karşıtı şampuan.",
+      "Męski szampon przeciwłupieżowy.",
+      "Мужской шампунь против перхоти."
+    ]
+  },
+  {
+    "id": "obf-04005900932990",
+    "code": "4005900932990",
+    "brand": "NIVEA",
+    "name": "Creme Soft Pflegedusche · 250 ml",
+    "category": "personal-care",
+    "sha256": "05f93adffa810f04908e969a9e6fb503616fd3d6c11b92eb13b10f85cdb4c0b0",
+    "notes": [
+      "Cremedusche mit Mandelöl.",
+      "Cream shower wash with almond oil.",
+      "غسول استحمام كريمي بزيت اللوز.",
+      "Badem yağlı duş kremi.",
+      "Krem pod prysznic z olejem migdałowym.",
+      "Крем для душа с миндальным маслом."
+    ]
+  },
+  {
+    "id": "obf-04008233129518",
+    "code": "4008233129518",
+    "brand": "Kneipp",
+    "name": "Men Startklar 2 in 1 · 200 ml",
+    "category": "personal-care",
+    "sha256": "bd3082c11e2a38667c4980c70c83b8a78435b615eefab9454413e5be4b48ded0",
+    "notes": [
+      "Lemongras und Guarana für Haut und Haar.",
+      "Lemongrass and guarana for skin and hair.",
+      "غسول للجسم والشعر بحشيشة الليمون والغوارانا.",
+      "Saç ve vücut için limon otu ve guarana.",
+      "Trawa cytrynowa i guarana do ciała i włosów.",
+      "Лемонграсс и гуарана для тела и волос."
+    ]
+  },
+  {
+    "id": "obf-04008233132945",
+    "code": "4008233132945",
+    "brand": "Kneipp",
+    "name": "Shampoo Camomile · 200 ml",
+    "category": "personal-care",
+    "sha256": "63babdf8cfbbff3eaffb0ae09da4bb5030eb157e6f199f7dfe4b581cf879b4d6",
+    "notes": [
+      "Kamillenshampoo für normales Haar.",
+      "Chamomile shampoo for normal hair.",
+      "شامبو البابونج للشعر العادي.",
+      "Normal saçlar için papatyalı şampuan.",
+      "Szampon rumiankowy do normalnych włosów.",
+      "Шампунь с ромашкой для нормальных волос."
+    ]
+  },
+  {
+    "id": "obf-04008233148182",
+    "code": "4008233148182",
+    "brand": "Kneipp",
+    "name": "Aroma-Pflegedusche Lebensfreude · 50 ml",
+    "category": "personal-care",
+    "sha256": "ff36894729fe274c3ced6c2623b2bbcaf5f25e040a354e5d5916958661541d77",
+    "notes": [
+      "Litsea Cubeba und Zitrone im Reiseformat.",
+      "Travel wash with litsea cubeba and lemon.",
+      "غسول سفر بالليتسيا والليمون.",
+      "Seyahat boy litsea ve limonlu duş jeli.",
+      "Podróżny żel z litseą i cytryną.",
+      "Дорожный гель с литсеей и лимоном."
+    ]
+  },
+  {
+    "id": "obf-04008233153599",
+    "code": "4008233153599",
+    "brand": "Kneipp",
+    "name": "Kraftvoll 2 in 1 · 200 ml",
+    "category": "personal-care",
+    "sha256": "f4a3dc783fa78a3acdf26d68636a2afb578e92c80e33a5612227028394bb81b8",
+    "notes": [
+      "Duschgel mit Zirbelkiefer und Eiche.",
+      "Two-in-one wash with stone pine and oak.",
+      "غسول ثنائي الاستخدام بالصنوبر والبلوط.",
+      "Çam ve meşeli duş jeli.",
+      "Żel z limbą i dębem.",
+      "Гель с кедровой сосной и дубом."
+    ]
   }
 ]

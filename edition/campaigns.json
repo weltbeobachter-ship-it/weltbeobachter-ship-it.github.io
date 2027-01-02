@@ -7531,5 +7531,113 @@
     "digest": "ff914ad99b643bf9ce122b6dbeb4a1b4d4e5cef58df21ac0a1faaf322105c9e2",
     "path": "art/products/ff914ad99b643bf9ce12.webp",
     "review": "original-editorial-only"
+  },
+  "obf-04005900485243": {
+    "name": "Men Dry Fresh · 50 ml",
+    "brand": "NIVEA",
+    "source": "e94e82bb814b76684fd141080a2dc7aba85782b5a206414a882a781136adfd23",
+    "panel": 0,
+    "digest": "08ea8370f762e1d44ad6e40b38f490808cff09a59ff09b158d13398d737747f7",
+    "path": "art/products/08ea8370f762e1d44ad6.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-04005900666246": {
+    "name": "Waterproof Eye Makeup Remover · 125 ml",
+    "brand": "NIVEA",
+    "source": "e94e82bb814b76684fd141080a2dc7aba85782b5a206414a882a781136adfd23",
+    "panel": 1,
+    "digest": "f183b8082fb9f924f1dcfd393c6f38afea0715b17b36a5451b7cdc9445e11d56",
+    "path": "art/products/f183b8082fb9f924f1dc.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-04005900679178": {
+    "name": "Fresh Comfort · 150 ml",
+    "brand": "NIVEA",
+    "source": "e94e82bb814b76684fd141080a2dc7aba85782b5a206414a882a781136adfd23",
+    "panel": 2,
+    "digest": "2a03131d97a6e30097e563acac9f76019a6fd95b51c3c68772b03d8270bb62de",
+    "path": "art/products/2a03131d97a6e30097e5.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-04005900691811": {
+    "name": "Sun UV Dry Protect LSF 30 · 175 ml",
+    "brand": "NIVEA",
+    "source": "e94e82bb814b76684fd141080a2dc7aba85782b5a206414a882a781136adfd23",
+    "panel": 3,
+    "digest": "eb4e99f70993582beaa8b436e33acaa0344f4db88d2592a6895331ef20c60196",
+    "path": "art/products/eb4e99f70993582beaa8.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-04005900698803": {
+    "name": "Men Power Fresh · 250 ml",
+    "brand": "NIVEA",
+    "source": "88c62c99bebce20c61ec278c25ca94641b1a194e24efc955f130ecfc26c43495",
+    "panel": 0,
+    "digest": "3ff631d1c485be8496942ef23a54cc6829ddf5d6b4220a7b8286e1f83d70f3d9",
+    "path": "art/products/3ff631d1c485be849694.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-04005900897848": {
+    "name": "Besleyici Yüz Kremi · 100 ml",
+    "brand": "NIVEA",
+    "source": "88c62c99bebce20c61ec278c25ca94641b1a194e24efc955f130ecfc26c43495",
+    "panel": 1,
+    "digest": "454f41a4e0786964f00781ae5f8d204b66cc86abf9c137eee46f7d8718eac237",
+    "path": "art/products/454f41a4e0786964f007.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-04005900917706": {
+    "name": "Men Anti Schuppen Shampoo · 250 ml",
+    "brand": "NIVEA",
+    "source": "88c62c99bebce20c61ec278c25ca94641b1a194e24efc955f130ecfc26c43495",
+    "panel": 2,
+    "digest": "43e9a7881677eb4800542c0f93f70aaf01417b995845a8196a83eeedd9650a10",
+    "path": "art/products/43e9a7881677eb480054.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-04005900932990": {
+    "name": "Creme Soft Pflegedusche · 250 ml",
+    "brand": "NIVEA",
+    "source": "88c62c99bebce20c61ec278c25ca94641b1a194e24efc955f130ecfc26c43495",
+    "panel": 3,
+    "digest": "478bc41bcc5edef3fe4931461b42c19fca48d711f1a4b17835e34aba358b2b2e",
+    "path": "art/products/478bc41bcc5edef3fe49.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-04008233129518": {
+    "name": "Men Startklar 2 in 1 · 200 ml",
+    "brand": "Kneipp",
+    "source": "90cc517132d0cc8b4f1dce21b8b5fdcbbaa157e21ec3e37a2d9a0c1b9a061fd1",
+    "panel": 0,
+    "digest": "c56ba8d0772dbc08dbb7a0411e54eae7b902989461e4128637c0d7acd38005f6",
+    "path": "art/products/c56ba8d0772dbc08dbb7.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-04008233132945": {
+    "name": "Shampoo Camomile · 200 ml",
+    "brand": "Kneipp",
+    "source": "90cc517132d0cc8b4f1dce21b8b5fdcbbaa157e21ec3e37a2d9a0c1b9a061fd1",
+    "panel": 1,
+    "digest": "493ae1307131c7d757b15fdbc683fd454101980544670eee3d203248c60b9b51",
+    "path": "art/products/493ae1307131c7d757b1.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-04008233148182": {
+    "name": "Aroma-Pflegedusche Lebensfreude · 50 ml",
+    "brand": "Kneipp",
+    "source": "90cc517132d0cc8b4f1dce21b8b5fdcbbaa157e21ec3e37a2d9a0c1b9a061fd1",
+    "panel": 2,
+    "digest": "f397d77bb00c163016565858285a94edf253d8cc22f8c7c89bfcdee81e998678",
+    "path": "art/products/f397d77bb00c16301656.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-04008233153599": {
+    "name": "Kraftvoll 2 in 1 · 200 ml",
+    "brand": "Kneipp",
+    "source": "90cc517132d0cc8b4f1dce21b8b5fdcbbaa157e21ec3e37a2d9a0c1b9a061fd1",
+    "panel": 3,
+    "digest": "1c34b4fc5c9da4d00b3c390a502db7f2f43c0a0fd4ac3de8f74a74c18eee34b1",
+    "path": "art/products/1c34b4fc5c9da4d00b3c.webp",
+    "review": "original-editorial-only"
   }
 }
