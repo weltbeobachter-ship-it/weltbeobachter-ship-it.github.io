@@ -7234,5 +7234,104 @@
     "digest": "bc8cc1e2f5574d3d0edfbb71fad067199ae64296757753f4892de6280860380e",
     "path": "art/products/bc8cc1e2f5574d3d0edf.webp",
     "review": "original-editorial-only"
+  },
+  "obf-03701129805060": {
+    "name": "Nodé DS+ Shampooing · 125 ml",
+    "brand": "Bioderma",
+    "source": "62894c22934c8a69e94f565771e4387d40b7791b939b74fd6fc8d3265c70f706",
+    "panel": 0,
+    "digest": "a67db65552fb86fa8299ccbae5b4797dc1175c59c431d671df9b7d98cddb7040",
+    "path": "art/products/a67db65552fb86fa8299.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-03701129807255": {
+    "name": "Photoderm Spray Invisible SPF 30 · 300 ml",
+    "brand": "Bioderma",
+    "source": "62894c22934c8a69e94f565771e4387d40b7791b939b74fd6fc8d3265c70f706",
+    "panel": 1,
+    "digest": "dfd5ca23aa1e8770ce75f0a644a6c197ef116dd623d0cf1fbd4082a054a4b016",
+    "path": "art/products/dfd5ca23aa1e8770ce75.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-04001638088442": {
+    "name": "Granatapfel Schönheitsdusche · 200 ml",
+    "brand": "Weleda",
+    "source": "62894c22934c8a69e94f565771e4387d40b7791b939b74fd6fc8d3265c70f706",
+    "panel": 2,
+    "digest": "9a3917c8c483685055b24c3aa22401dff579be312bc2ba329704812ae9e708c3",
+    "path": "art/products/9a3917c8c483685055b2.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-04001638095556": {
+    "name": "Millet Shampooing Doux · 190 ml",
+    "brand": "Weleda",
+    "source": "2b6f705584fe345cf3b9d4025c7a1bbcf628029a2406efef52709b7d16d39eb7",
+    "panel": 0,
+    "digest": "5ee259fbf71917a56986bd0ad6a68000af740b44eded80b476ca435bb6c59790",
+    "path": "art/products/5ee259fbf71917a56986.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-04001638096515": {
+    "name": "Baby Calendula 2in1 Gentle Shampoo + Body Wash · 200 ml",
+    "brand": "Weleda",
+    "source": "2b6f705584fe345cf3b9d4025c7a1bbcf628029a2406efef52709b7d16d39eb7",
+    "panel": 1,
+    "digest": "1c66c60506df633c74d545bebb2431a54c8f51ea6a1fb24eea3079e315d0e317",
+    "path": "art/products/1c66c60506df633c74d5.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-04001638099271": {
+    "name": "Herbal Fresh Deo Spray · 100 ml",
+    "brand": "Weleda",
+    "source": "2b6f705584fe345cf3b9d4025c7a1bbcf628029a2406efef52709b7d16d39eb7",
+    "panel": 2,
+    "digest": "08c42180f01dfeac934319e157ca4a914b3c1c72060775fd4d250d75561f326c",
+    "path": "art/products/08c42180f01dfeac9343.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-04005800037535": {
+    "name": "DermoCapillaire Urea Shampoo · 250 ml",
+    "brand": "Eucerin",
+    "source": "2b6f705584fe345cf3b9d4025c7a1bbcf628029a2406efef52709b7d16d39eb7",
+    "panel": 3,
+    "digest": "c9039283fd3a0ab1798caceacc8a3a53a81d883145a4a1626b3dc2f90383b209",
+    "path": "art/products/c9039283fd3a0ab1798c.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-04005800363009": {
+    "name": "Men Derma Control Sensitive · 250 ml",
+    "brand": "NIVEA",
+    "source": "cbbc0a494f5094a781b2acdd374b9c49bb92248caaaa90fdb97a0bd299087b36",
+    "panel": 0,
+    "digest": "01af4b1a718bee699eba83954b88a345a760e765671625694fd0ad771ed7f88e",
+    "path": "art/products/01af4b1a718bee699eba.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-04005808130573": {
+    "name": "Men Sensitive Shower Gel · 250 ml",
+    "brand": "NIVEA",
+    "source": "cbbc0a494f5094a781b2acdd374b9c49bb92248caaaa90fdb97a0bd299087b36",
+    "panel": 1,
+    "digest": "9e8669773b6450365be5c7162f5495aa795e0416a32392fc8956f25bcf01960c",
+    "path": "art/products/9e8669773b6450365be5.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-04005808134427": {
+    "name": "Natural Oil · 200 ml",
+    "brand": "NIVEA",
+    "source": "cbbc0a494f5094a781b2acdd374b9c49bb92248caaaa90fdb97a0bd299087b36",
+    "panel": 2,
+    "digest": "00878685550748cc9ae0907ab71a7328018ac9282b966df2de4889e243d203a2",
+    "path": "art/products/00878685550748cc9ae0.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-04005808255788": {
+    "name": "Men Strong Power Shampoo · 250 ml",
+    "brand": "NIVEA",
+    "source": "cbbc0a494f5094a781b2acdd374b9c49bb92248caaaa90fdb97a0bd299087b36",
+    "panel": 3,
+    "digest": "1d0ca3a4a918f959587246d1d811a872ddbd893d41c13bff58d3b7b4347a6f6f",
+    "path": "art/products/1d0ca3a4a918f9595872.webp",
+    "review": "original-editorial-only"
   }
 }

@@ -2878,5 +2878,181 @@ export const extra=[
       "Szampon przeciwłupieżowy do wrażliwej skóry głowy.",
       "Шампунь против перхоти для чувствительной кожи головы."
     ]
+  },
+  {
+    "id": "obf-03701129805060",
+    "code": "3701129805060",
+    "brand": "Bioderma",
+    "name": "Nodé DS+ Shampooing · 125 ml",
+    "category": "personal-care",
+    "sha256": "d5c0fd0db0b228b01d7175a48487d7332c7ed89f0fa55daaee00b8e16cdd54dc",
+    "notes": [
+      "Intensives Anti-Schuppen-Shampoo.",
+      "Intensive anti-dandruff shampoo.",
+      "شامبو مكثف ضد القشرة.",
+      "Yoğun kepek karşıtı şampuan.",
+      "Intensywny szampon przeciwłupieżowy.",
+      "Интенсивный шампунь против перхоти."
+    ]
+  },
+  {
+    "id": "obf-03701129807255",
+    "code": "3701129807255",
+    "brand": "Bioderma",
+    "name": "Photoderm Spray Invisible SPF 30 · 300 ml",
+    "category": "beauty-skincare",
+    "sha256": "bac2c325442ab5464c5a2530ee57513783abec0af398f8f8834e8328f7da515c",
+    "notes": [
+      "Sonnenspray mit Pumpsprüher.",
+      "Trigger-pump sunscreen spray.",
+      "واقي شمس بمضخة رش يدوية.",
+      "Pompalı güneş spreyi.",
+      "Spray przeciwsłoneczny z pompką.",
+      "Солнцезащитный спрей с распылителем."
+    ]
+  },
+  {
+    "id": "obf-04001638088442",
+    "code": "4001638088442",
+    "brand": "Weleda",
+    "name": "Granatapfel Schönheitsdusche · 200 ml",
+    "category": "personal-care",
+    "sha256": "01a9e9bc97f6c5d930cbd873b443a87b1428025a135c4b153772e7c663c794e9",
+    "notes": [
+      "Duschpflege mit Granatapfelsamenöl.",
+      "Shower wash with pomegranate seed oil.",
+      "غسول استحمام بزيت بذور الرمان.",
+      "Nar çekirdeği yağlı duş jeli.",
+      "Żel z olejem z pestek granatu.",
+      "Гель с маслом семян граната."
+    ]
+  },
+  {
+    "id": "obf-04001638095556",
+    "code": "4001638095556",
+    "brand": "Weleda",
+    "name": "Millet Shampooing Doux · 190 ml",
+    "category": "personal-care",
+    "sha256": "ed7484cb0f04e9de642953ba0e183565e4d26f95bee57fc73e7f6336715410bf",
+    "notes": [
+      "Mildes Hirseshampoo für häufiges Waschen.",
+      "Gentle millet shampoo for frequent washing.",
+      "شامبو دخن لطيف للغسل المتكرر.",
+      "Sık yıkama için darılı şampuan.",
+      "Łagodny szampon z prosem do częstego mycia.",
+      "Мягкий шампунь с просом для частого мытья."
+    ]
+  },
+  {
+    "id": "obf-04001638096515",
+    "code": "4001638096515",
+    "brand": "Weleda",
+    "name": "Baby Calendula 2in1 Gentle Shampoo + Body Wash · 200 ml",
+    "category": "personal-care",
+    "sha256": "c8ef42907088ca9807f16504661fa04703e366e9d3995f08b4e1c7ed4ab5cf71",
+    "notes": [
+      "Calendula für Babys Haut und Haar.",
+      "Calendula wash for baby hair and skin.",
+      "غسول آذريون لشعر الطفل وبشرته.",
+      "Bebek saçı ve cildi için aynısafalı şampuan.",
+      "Nagietkowy żel do włosów i ciała dziecka.",
+      "Детское средство с календулой для тела и волос."
+    ]
+  },
+  {
+    "id": "obf-04001638099271",
+    "code": "4001638099271",
+    "brand": "Weleda",
+    "name": "Herbal Fresh Deo Spray · 100 ml",
+    "category": "personal-care",
+    "sha256": "564125397e987b06ed9a9e8516acd1bc94550641871268b365e8eb7ad24012f5",
+    "notes": [
+      "Salbei-Deospray ohne Aluminiumsalze.",
+      "Sage deodorant spray without aluminium salts.",
+      "مزيل عرق بالميرمية بلا أملاح الألومنيوم.",
+      "Alüminyum tuzu içermeyen adaçaylı deodorant.",
+      "Dezodorant szałwiowy bez soli glinu.",
+      "Дезодорант с шалфеем без солей алюминия."
+    ]
+  },
+  {
+    "id": "obf-04005800037535",
+    "code": "4005800037535",
+    "brand": "Eucerin",
+    "name": "DermoCapillaire Urea Shampoo · 250 ml",
+    "category": "personal-care",
+    "sha256": "9392d4ef59683abd5826d070b6207805651acf17a23e641e3b43dbf844fff1db",
+    "notes": [
+      "Parfümfreies Shampoo mit Urea und Lactat.",
+      "Fragrance-free shampoo with urea and lactate.",
+      "شامبو باليوريا واللاكتات بلا عطر.",
+      "Üre ve laktatlı parfümsüz şampuan.",
+      "Bezzapachowy szampon z mocznikiem i mleczanem.",
+      "Шампунь с мочевиной и лактатом без отдушки."
+    ]
+  },
+  {
+    "id": "obf-04005800363009",
+    "code": "4005800363009",
+    "brand": "NIVEA",
+    "name": "Men Derma Control Sensitive · 250 ml",
+    "category": "personal-care",
+    "sha256": "cfebc83b7714b119e08840e8eef9880d862160a32488df946a1d02dec7c1fd43",
+    "notes": [
+      "Antitranspirant mit Vitamin E.",
+      "Antiperspirant with vitamin E.",
+      "مضاد تعرّق بفيتامين هـ.",
+      "E vitaminli ter önleyici.",
+      "Antyperspirant z witaminą E.",
+      "Антиперспирант с витамином Е."
+    ]
+  },
+  {
+    "id": "obf-04005808130573",
+    "code": "4005808130573",
+    "brand": "NIVEA",
+    "name": "Men Sensitive Shower Gel · 250 ml",
+    "category": "personal-care",
+    "sha256": "20dc786b6b027d3186792e713d6d94d7c8436b0167d2d1b14d51587413163b6a",
+    "notes": [
+      "Duschgel mit Bambusextrakt.",
+      "Shower gel with bamboo extract.",
+      "جل استحمام بخلاصة الخيزران.",
+      "Bambu özlü duş jeli.",
+      "Żel z ekstraktem z bambusa.",
+      "Гель с экстрактом бамбука."
+    ]
+  },
+  {
+    "id": "obf-04005808134427",
+    "code": "4005808134427",
+    "brand": "NIVEA",
+    "name": "Natural Oil · 200 ml",
+    "category": "personal-care",
+    "sha256": "99624950b7d127e8ebebd927283cc763d6756b91234be8f2ac06fd37a2c8bfc5",
+    "notes": [
+      "Duschöl für trockene Haut.",
+      "Shower oil for dry skin.",
+      "زيت استحمام للبشرة الجافة.",
+      "Kuru ciltler için duş yağı.",
+      "Olejek do mycia suchej skóry.",
+      "Масло для душа для сухой кожи."
+    ]
+  },
+  {
+    "id": "obf-04005808255788",
+    "code": "4005808255788",
+    "brand": "NIVEA",
+    "name": "Men Strong Power Shampoo · 250 ml",
+    "category": "personal-care",
+    "sha256": "377d13e3b155c9f8506ee26aab0fada1a3e35b5d26909276bcee9a1a46f9fddd",
+    "notes": [
+      "Shampoo für normales Haar.",
+      "Shampoo for normal hair.",
+      "شامبو للشعر العادي.",
+      "Normal saçlar için şampuan.",
+      "Szampon do włosów normalnych.",
+      "Шампунь для нормальных волос."
+    ]
   }
 ]
