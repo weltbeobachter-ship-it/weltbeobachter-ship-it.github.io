@@ -43,8 +43,8 @@ for(const [id,row] of Object.entries(JSON.parse(read('campaigns.json')))){
 }
 // Group later portraits to keep the reader within the dashboard file limit.
 const packs={},paths=Object.values(artwork).slice(12)
-for(let i=0;i<paths.length;i+=6){
- const group=paths.slice(i,i+6)
+for(let i=0;i<paths.length;i+=8){
+ const group=paths.slice(i,i+8)
  const body=JSON.stringify(Object.fromEntries(group.map(path=>[path,read('site/'+path).toString('base64')])))
  const file='art/pack-'+(await import('node:crypto')).createHash('sha256').update(body).digest('hex').slice(0,20)+'.json'
  write(file,body)

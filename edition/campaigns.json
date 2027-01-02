@@ -6136,5 +6136,50 @@
     "digest": "ddb45c112cfba7a308c033e0b527403461e0e11d354500c026c0050b796f0f2b",
     "path": "art/products/ddb45c112cfba7a308c0.webp",
     "review": "original-editorial-only"
+  },
+  "obf-03331300062656": {
+    "name": "Original Dry Shampoo · 200ml",
+    "brand": "Batiste",
+    "source": "505ab85694490ed0736499a24b174659f68cb6f3662061f753565121b1c63982",
+    "panel": 3,
+    "digest": "c28da2c8936c65f44e1f463c9f48afa2583c30a87c8489032aa036f3216c452f",
+    "path": "art/products/c28da2c8936c65f44e1f.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-03337871311292": {
+    "name": "Dercos Energy+ Shampooing Stimulant · 200ml",
+    "brand": "Vichy",
+    "source": "741d828e42179f37f5715500821837681d905724df1deb94949bb17e8b78888e",
+    "panel": 0,
+    "digest": "72c1720c1b0295b9bf43785c65f6f1f0650e41757293682bcc5ff218c8838ee5",
+    "path": "art/products/72c1720c1b0295b9bf43.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-03337872410345": {
+    "name": "Démaquillant Yeux Peaux Sensibles · 125 mL",
+    "brand": "La Roche-Posay",
+    "source": "741d828e42179f37f5715500821837681d905724df1deb94949bb17e8b78888e",
+    "panel": 1,
+    "digest": "633c55475937c3609d382efb2ae9018d4990c1791d2a4e65c4c9e1d5bbc79c12",
+    "path": "art/products/633c55475937c3609d38.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-03337872414527": {
+    "name": "Anthelios XL Ultra-Léger SPF 50+ · 50 ml",
+    "brand": "La Roche-Posay",
+    "source": "741d828e42179f37f5715500821837681d905724df1deb94949bb17e8b78888e",
+    "panel": 2,
+    "digest": "f6404f9af1b9358f6670577ba3d718c5d9b19ff13d2c49616ef66b341c515060",
+    "path": "art/products/f6404f9af1b9358f6670.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-03282770396331": {
+    "name": "Spray Solaire SPF 50 · 200 ml",
+    "brand": "Avène",
+    "source": "741d828e42179f37f5715500821837681d905724df1deb94949bb17e8b78888e",
+    "panel": 3,
+    "digest": "a4d3bf2d710bd64c4f9b96243f5f1864f7637134452c2a810841a0093608156e",
+    "path": "art/products/a4d3bf2d710bd64c4f9b.webp",
+    "review": "original-editorial-only"
   }
 }

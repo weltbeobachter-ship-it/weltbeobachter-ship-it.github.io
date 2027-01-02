@@ -926,5 +926,85 @@ export const extra=[
       "Według etykiety mleczko do skóry wrażliwej.",
       "По маркировке молочко для чувствительной кожи."
     ]
+  },
+  {
+    "id": "obf-03331300062656",
+    "code": "3331300062656",
+    "brand": "Batiste",
+    "name": "Original Dry Shampoo · 200ml",
+    "category": "personal-care",
+    "sha256": "99afabc9607cc17e836975b99496ada4d75efca53ea6ca86df9f80727b6e0e1d",
+    "notes": [
+      "Trockenshampoo in der Variante Classic Clean.",
+      "Original dry shampoo in the Classic Clean version.",
+      "شامبو جاف من إصدار كلاسيك كلين.",
+      "Classic Clean kuru şampuan.",
+      "Suchy szampon w wersji Classic Clean.",
+      "Сухой шампунь в версии Classic Clean."
+    ]
+  },
+  {
+    "id": "obf-03337871311292",
+    "code": "3337871311292",
+    "brand": "Vichy",
+    "name": "Dercos Energy+ Shampooing Stimulant · 200ml",
+    "category": "personal-care",
+    "sha256": "1a43aea2ce3e2a5230018a7a21f31e0d184af5afe0ff5ecb3044c678a9f537c5",
+    "notes": [
+      "Shampoo mit Aminexil und Niacinamid.",
+      "Shampoo featuring aminexil and niacinamide.",
+      "شامبو يحتوي على أمينيكسيل ونياسيناميد.",
+      "Aminexil ve niasinamid içeren şampuan.",
+      "Szampon z aminexilem i niacynamidem.",
+      "Шампунь с аминексилом и ниацинамидом."
+    ]
+  },
+  {
+    "id": "obf-03337872410345",
+    "code": "3337872410345",
+    "brand": "La Roche-Posay",
+    "name": "Démaquillant Yeux Peaux Sensibles · 125 mL",
+    "category": "beauty-skincare",
+    "sha256": "4b09c951c5b9b8975ea4470f7b97a1d74f6795d4225bb7245efb149893d39493",
+    "notes": [
+      "Augen-Make-up-Entferner für empfindliche Haut.",
+      "Eye makeup remover for sensitive skin.",
+      "مزيل مكياج العيون للبشرة الحساسة.",
+      "Hassas ciltler için göz makyajı temizleyici.",
+      "Płyn do demakijażu oczu do skóry wrażliwej.",
+      "Средство для снятия макияжа глаз для чувствительной кожи."
+    ]
+  },
+  {
+    "id": "obf-03337872414527",
+    "code": "3337872414527",
+    "brand": "La Roche-Posay",
+    "name": "Anthelios XL Ultra-Léger SPF 50+ · 50 ml",
+    "category": "beauty-skincare",
+    "sha256": "9c48c180972a778234c33091d2a7a6fcd9665211d17b000ce9315eeb918889ea",
+    "notes": [
+      "Parfümfreies Sonnenfluid in der flachen Flasche.",
+      "Fragrance-free sun fluid in a flat bottle.",
+      "سائل شمسي خالٍ من العطر في عبوة مسطحة.",
+      "Yassı şişede parfümsüz güneş sıvısı.",
+      "Bezzapachowy fluid w płaskiej butelce.",
+      "Флюид без отдушки в плоском флаконе."
+    ]
+  },
+  {
+    "id": "obf-03282770396331",
+    "code": "3282770396331",
+    "brand": "Avène",
+    "name": "Spray Solaire SPF 50 · 200 ml",
+    "category": "beauty-skincare",
+    "sha256": "6db739e8a609c32b99add8c53a08fa02860692411ce4e90d438a0960843a1dbc",
+    "notes": [
+      "Sonnenspray für den Körper.",
+      "Body sun spray in the orange pump bottle.",
+      "بخاخ شمسي للجسم في عبوة برتقالية.",
+      "Vücut için güneş spreyi.",
+      "Spray przeciwsłoneczny do ciała.",
+      "Солнцезащитный спрей для тела."
+    ]
   }
 ]
