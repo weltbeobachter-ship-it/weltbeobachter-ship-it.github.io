@@ -6082,5 +6082,59 @@
     "digest": "a7364e4b52e2e904c871a02d6e99155fc4643cd8081d547b8c4c25a0f68916c2",
     "path": "art/products/a7364e4b52e2e904c871.webp",
     "review": "original-editorial-only"
+  },
+  "obf-03251241035130": {
+    "name": "Shampooing Purifiant Douceur · 250 ml",
+    "brand": "Le Petit Marseillais",
+    "source": "2bb7dfe19a6ec2c08e3f4f4996cf8bfea39fe085c14a0a8fc5fd61611d319fdb",
+    "panel": 0,
+    "digest": "015ec454e46cbcd51d971c542d9903cd59c9c5381b7d7c94a9d6482fbbdfd18f",
+    "path": "art/products/015ec454e46cbcd51d97.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-03251241035154": {
+    "name": "Shampooing Lait d’Avoine & Gelée Royale · 250 ml",
+    "brand": "Le Petit Marseillais",
+    "source": "2bb7dfe19a6ec2c08e3f4f4996cf8bfea39fe085c14a0a8fc5fd61611d319fdb",
+    "panel": 1,
+    "digest": "4ebddc682bf1e26c0d4517902f5e42b6a5d6cc716f3fc7b3cf351efa71932474",
+    "path": "art/products/4ebddc682bf1e26c0d45.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-03251241047737": {
+    "name": "Douche Crème Hydratation Intense · 250 ml",
+    "brand": "Le Petit Marseillais",
+    "source": "2bb7dfe19a6ec2c08e3f4f4996cf8bfea39fe085c14a0a8fc5fd61611d319fdb",
+    "panel": 2,
+    "digest": "7b7b46e5d6b43da23c9f987c46b7b8c21d003a9a4a0c195a33cea72c3040e549",
+    "path": "art/products/7b7b46e5d6b43da23c9f.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-03251241047966": {
+    "name": "Shampooing Anti-Pelliculaire Cédrat · 250 ml",
+    "brand": "Le Petit Marseillais",
+    "source": "2bb7dfe19a6ec2c08e3f4f4996cf8bfea39fe085c14a0a8fc5fd61611d319fdb",
+    "panel": 3,
+    "digest": "7b66df79ca0d18e7527c0b370653f161d5e5db6c0718f5b3c3256fe04de55c84",
+    "path": "art/products/7b66df79ca0d18e7527c.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-03253581667149": {
+    "name": "Eau de Cédrat Gel Douche · 250 ml",
+    "brand": "L’Occitane",
+    "source": "11655fd320d26adc360f2aca2df9a57f089302bf9b1d6a679c39b7588ea954fe",
+    "panel": 0,
+    "digest": "31c6171e1eec41cb2859ae8a8b4fb39bd526d92ce974c168cbb77e33c7ddf048",
+    "path": "art/products/31c6171e1eec41cb2859.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-03282770100747": {
+    "name": "Lait SPF 50+ · 250 ml",
+    "brand": "Avène",
+    "source": "11655fd320d26adc360f2aca2df9a57f089302bf9b1d6a679c39b7588ea954fe",
+    "panel": 2,
+    "digest": "ddb45c112cfba7a308c033e0b527403461e0e11d354500c026c0050b796f0f2b",
+    "path": "art/products/ddb45c112cfba7a308c0.webp",
+    "review": "original-editorial-only"
   }
 }

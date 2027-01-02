@@ -830,5 +830,101 @@ export const extra=[
       "Szampon z mleczkiem migdałowym i siemieniem lnianym.",
       "Шампунь с миндальным молочком и семенами льна."
     ]
+  },
+  {
+    "id": "obf-03251241035130",
+    "code": "3251241035130",
+    "brand": "Le Petit Marseillais",
+    "name": "Shampooing Purifiant Douceur · 250 ml",
+    "category": "personal-care",
+    "sha256": "9621e961bbbea63636d065a4b1136805436938370e9db53e1726534fd19f977a",
+    "notes": [
+      "Mit weißer Tonerde und Jasminmilch.",
+      "Shampoo with white clay and jasmine milk.",
+      "شامبو بالطين الأبيض وحليب الياسمين.",
+      "Beyaz kil ve yasemin sütlü şampuan.",
+      "Szampon z białą glinką i mleczkiem jaśminowym.",
+      "Шампунь с белой глиной и жасминовым молочком."
+    ]
+  },
+  {
+    "id": "obf-03251241035154",
+    "code": "3251241035154",
+    "brand": "Le Petit Marseillais",
+    "name": "Shampooing Lait d’Avoine & Gelée Royale · 250 ml",
+    "category": "personal-care",
+    "sha256": "472790d8098bd5a110e07cad679effc7b9ca8c1577cc3d3b4c0d03fce8552ea6",
+    "notes": [
+      "Hafermilch und Gelée royale für normales Haar.",
+      "Oat milk and royal jelly shampoo for normal hair.",
+      "شامبو للشعر العادي بحليب الشوفان وغذاء ملكات النحل.",
+      "Normal saçlar için yulaf sütlü ve arı sütlü şampuan.",
+      "Szampon z mlekiem owsianym i mleczkiem pszczelim.",
+      "Шампунь с овсяным молочком и маточным молочком."
+    ]
+  },
+  {
+    "id": "obf-03251241047737",
+    "code": "3251241047737",
+    "brand": "Le Petit Marseillais",
+    "name": "Douche Crème Hydratation Intense · 250 ml",
+    "category": "personal-care",
+    "sha256": "58a640d4dd6a2abe4414bb828487dfc7c14e8cbdff6fac19f7cdb3f15df5518b",
+    "notes": [
+      "Duschcreme mit Kakaobutter und Sesam.",
+      "Shower cream with cocoa butter and sesame.",
+      "كريم استحمام بزبدة الكاكاو والسمسم.",
+      "Kakao yağlı ve susamlı duş kremi.",
+      "Krem pod prysznic z masłem kakaowym i sezamem.",
+      "Крем для душа с маслом какао и кунжутом."
+    ]
+  },
+  {
+    "id": "obf-03251241047966",
+    "code": "3251241047966",
+    "brand": "Le Petit Marseillais",
+    "name": "Shampooing Anti-Pelliculaire Cédrat · 250 ml",
+    "category": "personal-care",
+    "sha256": "838f192157209442c8681deb62531ebe6c94bf1343e1a5a5ddb91afe9543fcaf",
+    "notes": [
+      "Für fettiges Haar mit Zitronatzitronenextrakt.",
+      "Shampoo for oily hair with citron extract.",
+      "شامبو للشعر الدهني بخلاصة الأترج.",
+      "Yağlı saçlar için ağaç kavunu özlü şampuan.",
+      "Szampon do włosów tłustych z ekstraktem z cedratu.",
+      "Шампунь с экстрактом цитрона для жирных волос."
+    ]
+  },
+  {
+    "id": "obf-03253581667149",
+    "code": "3253581667149",
+    "brand": "L’Occitane",
+    "name": "Eau de Cédrat Gel Douche · 250 ml",
+    "category": "personal-care",
+    "sha256": "98768f2174dcf5ff9aaf4c7821b107f05369ea088ebc6fd5b269bb91a0a48670",
+    "notes": [
+      "Duschgel für Körper und Haare mit Zitrusduft.",
+      "Citrus-scented hair and body wash.",
+      "جل استحمام للجسم والشعر برائحة الحمضيات.",
+      "Narenciye kokulu saç ve vücut jeli.",
+      "Cytrusowy żel do ciała i włosów.",
+      "Цитрусовый гель для тела и волос."
+    ]
+  },
+  {
+    "id": "obf-03282770100747",
+    "code": "3282770100747",
+    "brand": "Avène",
+    "name": "Lait SPF 50+ · 250 ml",
+    "category": "beauty-skincare",
+    "sha256": "c7eb0ad0d03294a0f04b83ebe7b6c2e36350f64da5a6ae72ae72b7676244789a",
+    "notes": [
+      "Sonnenmilch für empfindliche Haut laut Etikett.",
+      "Sun lotion labelled for sensitive skin.",
+      "حليب شمسي للبشرة الحساسة بحسب الملصق.",
+      "Etikete göre hassas ciltler için güneş sütü.",
+      "Według etykiety mleczko do skóry wrażliwej.",
+      "По маркировке молочко для чувствительной кожи."
+    ]
   }
 ]
