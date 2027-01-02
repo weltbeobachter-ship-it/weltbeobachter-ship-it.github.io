@@ -6217,5 +6217,113 @@
     "digest": "82d8285f6345b138f242d72cbf9e27a57065fffcad954e4ef34e9a3064d7069e",
     "path": "art/products/82d8285f6345b138f242.webp",
     "review": "original-editorial-only"
+  },
+  "obf-03337875923859": {
+    "name": "Blemish Control Cleanser · 473 ml",
+    "brand": "CeraVe",
+    "source": "9198d12b1fa465b72fb9b08d6141160d31940a53c9a4bb5771ebd1f523eff53d",
+    "panel": 0,
+    "digest": "4e3736ffbfb1f53373cb8fdbd3f0a96f99d5285da2397d8391ed9b4e58e0298b",
+    "path": "art/products/4e3736ffbfb1f53373cb.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-03346470122000": {
+    "name": "Shalimar Eau de Toilette · 50 ml",
+    "brand": "Guerlain",
+    "source": "9198d12b1fa465b72fb9b08d6141160d31940a53c9a4bb5771ebd1f523eff53d",
+    "panel": 1,
+    "digest": "915c00e1204c1e2703cb18d275d2aeb10edffc08a995465779491c124c3e521b",
+    "path": "art/products/915c00e1204c1e2703cb.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-03346470134898": {
+    "name": "La Petite Robe Noire Ma Robe Hippie-Chic · 100 ml",
+    "brand": "Guerlain",
+    "source": "9198d12b1fa465b72fb9b08d6141160d31940a53c9a4bb5771ebd1f523eff53d",
+    "panel": 2,
+    "digest": "5bdfd727a7a2df5d9a7d742f9b572b88ab17f5b41e6960d6a460cdb1d0aed424",
+    "path": "art/products/5bdfd727a7a2df5d9a7d.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-03348901250313": {
+    "name": "Dior Homme Gel Douche · 200 ml",
+    "brand": "Dior",
+    "source": "9198d12b1fa465b72fb9b08d6141160d31940a53c9a4bb5771ebd1f523eff53d",
+    "panel": 3,
+    "digest": "6621057bde234ab6d15597ea53873ee319753f9961a52d07065cdf829cb2f6d0",
+    "path": "art/products/6621057bde234ab6d155.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-03348901292276": {
+    "name": "Sauvage Deodorant Stick · 75 g",
+    "brand": "Dior",
+    "source": "25a1f4e86d3a71ac1a6abf5adcd3d50b1455195dae62b855042757ed25e05a70",
+    "panel": 0,
+    "digest": "b9a04d8dd6fadbe3e75be418e3fedd616650a286758dde818d823ef708bb3323",
+    "path": "art/products/b9a04d8dd6fadbe3e75b.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-03380810646108": {
+    "name": "Eau Dynamisante Doux Déodorant · 100 ml",
+    "brand": "Clarins",
+    "source": "25a1f4e86d3a71ac1a6abf5adcd3d50b1455195dae62b855042757ed25e05a70",
+    "panel": 1,
+    "digest": "b02b5e7164c6219f78aea1df7d2f6f3d76d8e88d94e4e555e1ed067c5189056b",
+    "path": "art/products/b02b5e7164c6219f78ae.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-03401353688513": {
+    "name": "Photoderm Bronz SPF 50+ · 200 ml",
+    "brand": "Bioderma",
+    "source": "25a1f4e86d3a71ac1a6abf5adcd3d50b1455195dae62b855042757ed25e05a70",
+    "panel": 2,
+    "digest": "bb50b97a093911173ed9d89e5534e0fe5db7d1617eba53ba47ae0d81db2371cb",
+    "path": "art/products/bb50b97a093911173ed9.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-03401561197715": {
+    "name": "Photoderm Max Aquafluide SPF 50+ · 40 ml",
+    "brand": "Bioderma",
+    "source": "25a1f4e86d3a71ac1a6abf5adcd3d50b1455195dae62b855042757ed25e05a70",
+    "panel": 3,
+    "digest": "99fe6877ed63bf4077450e8c1bf21fd40a78463357f9d20ac1dbc3770cf7f298",
+    "path": "art/products/99fe6877ed63bf407745.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-03474636800377": {
+    "name": "Fusio-Scrub Scrub Apaisant · 250 ml",
+    "brand": "Kérastase",
+    "source": "6a4aa3c47a68522925960896aed0edb6cc89b57a0cb7bce8c55f65660460217a",
+    "panel": 0,
+    "digest": "3f9c74901834593d86ffcc9c0cbfc7bb651a3aef20149da60aff3b429dd0c16c",
+    "path": "art/products/3f9c74901834593d86ff.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-03522930003731": {
+    "name": "Shampooing Soin Douceur · 30 ml",
+    "brand": "Caudalie",
+    "source": "6a4aa3c47a68522925960896aed0edb6cc89b57a0cb7bce8c55f65660460217a",
+    "panel": 1,
+    "digest": "4497686a372fbbdb01ccc3af84b42c5364ee36468c979ae92ffa8fa971d2e9cf",
+    "path": "art/products/4497686a372fbbdb01cc.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-03522933034329": {
+    "name": "Vinoperfect Sérum Éclat Anti-Taches · 10 ml",
+    "brand": "Caudalie",
+    "source": "6a4aa3c47a68522925960896aed0edb6cc89b57a0cb7bce8c55f65660460217a",
+    "panel": 2,
+    "digest": "3b5240ccb53ad34fa8b449492a1e7bc5491c14cfe2da848e130d562ca3fc44f0",
+    "path": "art/products/3b5240ccb53ad34fa8b4.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-03560070272426": {
+    "name": "Stick Déo Musk · 50 ml",
+    "brand": "Carrefour",
+    "source": "6a4aa3c47a68522925960896aed0edb6cc89b57a0cb7bce8c55f65660460217a",
+    "panel": 3,
+    "digest": "64408c6a958f9b276a7b59302d8bf3af7fbd2b75d3ef872abb586393ba2f0149",
+    "path": "art/products/64408c6a958f9b276a7b.webp",
+    "review": "original-editorial-only"
   }
 }

@@ -1070,5 +1070,197 @@ export const extra=[
       "Balsam do twarzy na dzień z niacynamidem i ceramidami.",
       "Дневной лосьон для лица с ниацинамидом и церамидами."
     ]
+  },
+  {
+    "id": "obf-03337875923859",
+    "code": "3337875923859",
+    "brand": "CeraVe",
+    "name": "Blemish Control Cleanser · 473 ml",
+    "category": "beauty-skincare",
+    "sha256": "a357b80138751cf73749ecd4526b94ce3da87b9a93ae2d5c0e86b0cf17cd5aad",
+    "notes": [
+      "Reinigungsgel mit Salicylsäure und Niacinamid.",
+      "Foaming cleanser with salicylic acid and niacinamide.",
+      "غسول رغوي بحمض الساليسيليك والنياسيناميد.",
+      "Salisilik asit ve niasinamid içeren köpüren temizleyici.",
+      "Żel myjący z kwasem salicylowym i niacynamidem.",
+      "Пенящийся гель с салициловой кислотой и ниацинамидом."
+    ]
+  },
+  {
+    "id": "obf-03346470122000",
+    "code": "3346470122000",
+    "brand": "Guerlain",
+    "name": "Shalimar Eau de Toilette · 50 ml",
+    "category": "fragrances",
+    "sha256": "72e114c4673ed4bb88c697de05b184910a3fd7e69d0fc758fcba939909d4e728",
+    "notes": [
+      "Die dunkelblaue Schachtel trägt die Angabe Eau de Toilette.",
+      "The navy carton identifies the eau de toilette spray.",
+      "تحمل العلبة الكحلية تسمية ماء تواليت بخاخ.",
+      "Lacivert kutudaki eau de toilette spreyi.",
+      "Woda toaletowa w granatowym pudełku.",
+      "Туалетная вода в тёмно-синей коробке."
+    ]
+  },
+  {
+    "id": "obf-03346470134898",
+    "code": "3346470134898",
+    "brand": "Guerlain",
+    "name": "La Petite Robe Noire Ma Robe Hippie-Chic · 100 ml",
+    "category": "fragrances",
+    "sha256": "a746a3af4eb71ecf6b547d6950a163ad68ec71037b3c3658c4f6fdea59bcecc1",
+    "notes": [
+      "Die Variante Eau de Parfum Légère mit dem Spitzenkleid.",
+      "The lace dress marks this Eau de Parfum Légère edition.",
+      "يميز رسم فستان الدانتيل إصدار ماء العطر الخفيف هذا.",
+      "Dantel elbise desenli Eau de Parfum Légère sürümü.",
+      "Wersja Eau de Parfum Légère z koronkową sukienką.",
+      "Версия Eau de Parfum Légère с рисунком кружевного платья."
+    ]
+  },
+  {
+    "id": "obf-03348901250313",
+    "code": "3348901250313",
+    "brand": "Dior",
+    "name": "Dior Homme Gel Douche · 200 ml",
+    "category": "personal-care",
+    "sha256": "45f25c7c0792ef3a967e4429b3f13df2c994e2b52d63cc70de470000e6f8396c",
+    "notes": [
+      "Duschgel der Linie Dior Homme.",
+      "Shower gel from the Dior Homme collection.",
+      "جل استحمام من مجموعة ديور هوم.",
+      "Dior Homme serisinden duş jeli.",
+      "Żel pod prysznic z linii Dior Homme.",
+      "Гель для душа из коллекции Dior Homme."
+    ]
+  },
+  {
+    "id": "obf-03348901292276",
+    "code": "3348901292276",
+    "brand": "Dior",
+    "name": "Sauvage Deodorant Stick · 75 g",
+    "category": "personal-care",
+    "sha256": "431f5fcfe8e54f845f7efaade15b457a13836e440ba8db8a57b2f342d667c737",
+    "notes": [
+      "Alkoholfreier Deostick laut Verpackung.",
+      "The box identifies an alcohol-free deodorant stick.",
+      "مزيل عرق صلب خالٍ من الكحول بحسب العبوة.",
+      "Ambalaja göre alkolsüz stick deodorant.",
+      "Według opakowania dezodorant w sztyfcie bez alkoholu.",
+      "По маркировке это дезодорант-стик без спирта."
+    ]
+  },
+  {
+    "id": "obf-03380810646108",
+    "code": "3380810646108",
+    "brand": "Clarins",
+    "name": "Eau Dynamisante Doux Déodorant · 100 ml",
+    "category": "personal-care",
+    "sha256": "7280a80584aa8be1392e5376d5c8bdfa7851788a8a530f8bc1d8908a69d0b82e",
+    "notes": [
+      "Deodorant der Linie Eau Dynamisante.",
+      "Deodorant in the red Eau Dynamisante bottle.",
+      "مزيل العرق من مجموعة أو ديناميزانت بالعبوة الحمراء.",
+      "Eau Dynamisante serisinin kırmızı şişeli deodorantı.",
+      "Dezodorant z linii Eau Dynamisante w czerwonej butelce.",
+      "Дезодорант Eau Dynamisante в красном флаконе."
+    ]
+  },
+  {
+    "id": "obf-03401353688513",
+    "code": "3401353688513",
+    "brand": "Bioderma",
+    "name": "Photoderm Bronz SPF 50+ · 200 ml",
+    "category": "beauty-skincare",
+    "sha256": "d1584bf75b4b0fa9c4dcc1096b49b159a39a45588bd250018db0ccf2207683c2",
+    "notes": [
+      "Sonnenspray in der orangefarbenen Pumpflasche.",
+      "The Bronz spray comes in an orange pump bottle.",
+      "بخاخ برونز الشمسي في عبوة برتقالية بمضخة.",
+      "Turuncu pompalı şişede Bronz güneş spreyi.",
+      "Spray Bronz w pomarańczowej butelce z pompką.",
+      "Спрей Bronz в оранжевом флаконе с помпой."
+    ]
+  },
+  {
+    "id": "obf-03401561197715",
+    "code": "3401561197715",
+    "brand": "Bioderma",
+    "name": "Photoderm Max Aquafluide SPF 50+ · 40 ml",
+    "category": "beauty-skincare",
+    "sha256": "49549b868d8e610941fcbc1a58d1c101c3d9e884d3926009a7c1aaa35a0a8ff6",
+    "notes": [
+      "Aquafluide in der kompakten Tube.",
+      "The compact tube is the Aquafluide version of Photoderm Max.",
+      "إصدار أكوافلويد من فوتوديرم ماكس في أنبوب صغير.",
+      "Photoderm Max serisinin küçük tüplü Aquafluide sürümü.",
+      "Wariant Aquafluide z serii Photoderm Max w małej tubie.",
+      "Версия Aquafluide серии Photoderm Max в компактной тубе."
+    ]
+  },
+  {
+    "id": "obf-03474636800377",
+    "code": "3474636800377",
+    "brand": "Kérastase",
+    "name": "Fusio-Scrub Scrub Apaisant · 250 ml",
+    "category": "personal-care",
+    "sha256": "9b86f39dd405dae038c4ca12ed083f379accb50704f1c9079bbf7dc921ce6df3",
+    "notes": [
+      "Kopfhautpeeling im grünen Tiegel.",
+      "Scalp scrub in a green jar with white lid.",
+      "مقشّر لفروة الرأس في علبة خضراء بغطاء أبيض.",
+      "Yeşil kavanozda saç derisi peelingi.",
+      "Peeling do skóry głowy w zielonym słoiczku.",
+      "Скраб для кожи головы в зелёной банке."
+    ]
+  },
+  {
+    "id": "obf-03522930003731",
+    "code": "3522930003731",
+    "brand": "Caudalie",
+    "name": "Shampooing Soin Douceur · 30 ml",
+    "category": "personal-care",
+    "sha256": "37f55e6958ff873b933d5fcc11dc856907ca58900de95b9d3ca93f39a25eb216",
+    "notes": [
+      "Pflegeshampoo für alle Haartypen in der Reisegröße.",
+      "Travel-size conditioning shampoo for all hair types.",
+      "شامبو للعناية بجميع أنواع الشعر بحجم السفر.",
+      "Tüm saç tiplerine uygun seyahat boy şampuan.",
+      "Szampon podróżny do każdego rodzaju włosów.",
+      "Дорожный шампунь для всех типов волос."
+    ]
+  },
+  {
+    "id": "obf-03522933034329",
+    "code": "3522933034329",
+    "brand": "Caudalie",
+    "name": "Vinoperfect Sérum Éclat Anti-Taches · 10 ml",
+    "category": "beauty-skincare",
+    "sha256": "e7a7bad1e2a033356ce60b149397e7e2a97c8aa824321e1b43ef90ab8ea551aa",
+    "notes": [
+      "Die kleine Vinoperfect-Flasche hat eine Pipette.",
+      "The miniature Vinoperfect serum comes with a dropper.",
+      "عبوة فينوبيرفكت الصغيرة مزودة بقطارة لتوزيع السيروم.",
+      "Damlalıklı küçük Vinoperfect serum şişesi.",
+      "Miniaturowe serum Vinoperfect z pipetą.",
+      "Миниатюра сыворотки Vinoperfect с пипеткой."
+    ]
+  },
+  {
+    "id": "obf-03560070272426",
+    "code": "3560070272426",
+    "brand": "Carrefour",
+    "name": "Stick Déo Musk · 50 ml",
+    "category": "personal-care",
+    "sha256": "6916145d4e30e799c0a174f2a4311bafeaff56713a4fa07a9729f2932c940331",
+    "notes": [
+      "Deostick mit Moschusduft und Drehrad.",
+      "Musk-scented deodorant stick with a twist wheel.",
+      "مزيل عرق صلب برائحة المسك مع عجلة تدوير أسفل العبوة.",
+      "Çevirmeli misk kokulu stick deodorant.",
+      "Dezodorant w sztyfcie o zapachu piżma z pokrętłem.",
+      "Дезодорант-стик с ароматом мускуса и колёсиком."
+    ]
   }
 ]
