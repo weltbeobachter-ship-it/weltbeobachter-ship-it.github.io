@@ -3982,5 +3982,197 @@ export const extra=[
       "Mineralny krem SPF 30.",
       "Минеральный крем SPF 30."
     ]
+  },
+  {
+    "id": "obf-04021457637690",
+    "code": "4021457637690",
+    "brand": "lavera",
+    "name": "Basis Sensitive Cream · 150 ml",
+    "category": "beauty-skincare",
+    "sha256": "670e07524cf57ea55b7503737c56ce0e0aa22aa7adf313cd6ca614baadfa44e0",
+    "notes": [
+      "Aloe und Mandelöl für sehr trockene Haut.",
+      "Aloe and almond oil for very dry skin.",
+      "ألوفيرا وزيت لوز للبشرة شديدة الجفاف.",
+      "Çok kuru ciltlere aloe ve badem yağı.",
+      "Aloes i olej migdałowy do bardzo suchej skóry.",
+      "Алоэ и миндальное масло для очень сухой кожи."
+    ]
+  },
+  {
+    "id": "obf-04021457647644",
+    "code": "4021457647644",
+    "brand": "lavera",
+    "name": "Glanz & Geschmeidigkeit · 250 ml",
+    "category": "personal-care",
+    "sha256": "1a527d3978b208320ad1163f75fee396cfaae0393ae28dc1f950b96a85d98908",
+    "notes": [
+      "Avocado und Quinoa für glanzloses Haar.",
+      "Avocado and quinoa shampoo for dull hair.",
+      "شامبو بالأفوكادو والكينوا للشعر الباهت.",
+      "Mat saçlara avokado ve kinoalı şampuan.",
+      "Szampon z awokado i komosą do matowych włosów.",
+      "Шампунь с авокадо и киноа для тусклых волос."
+    ]
+  },
+  {
+    "id": "obf-04021457647989",
+    "code": "4021457647989",
+    "brand": "lavera",
+    "name": "Festes Pflegeshampoo Volumen & Kraft · 50 g",
+    "category": "personal-care",
+    "sha256": "0f48ab9908bd099ada5695f3588b0e71b0f33a846dd9ad4406ed0ea7859ab945",
+    "notes": [
+      "Shampoo am Stück mit Bambus und Quinoa.",
+      "Shampoo bar with bamboo and quinoa.",
+      "شامبو صلب بالخيزران والكينوا.",
+      "Bambu ve kinoalı katı şampuan.",
+      "Szampon w kostce z bambusem i komosą.",
+      "Твёрдый шампунь с бамбуком и киноа."
+    ]
+  },
+  {
+    "id": "obf-04021457648016",
+    "code": "4021457648016",
+    "brand": "lavera",
+    "name": "Feste Pflegedusche High Vitality · 50 g",
+    "category": "personal-care",
+    "sha256": "c8c9e5dafad01162504b505f0f41894ddb8b1514dc3924d18b5fa12fd769ecc2",
+    "notes": [
+      "Feste Dusche mit Orange und Minze.",
+      "Orange and mint shower bar.",
+      "غسول استحمام صلب بالبرتقال والنعناع.",
+      "Portakal ve naneli katı duş ürünü.",
+      "Kostka do mycia z pomarańczą i miętą.",
+      "Средство для душа в бруске с апельсином и мятой."
+    ]
+  },
+  {
+    "id": "obf-04021457655137",
+    "code": "4021457655137",
+    "brand": "lavera",
+    "name": "Pflegeshampoo Family · 250 ml",
+    "category": "personal-care",
+    "sha256": "8e89032a5b7caf8def4c13741dacf254cdcd39e9ce85e74f67b8b30207810d23",
+    "notes": [
+      "Apfel und Hafer für alle Haartypen.",
+      "Apple and oat shampoo for all hair types.",
+      "شامبو بالتفاح والشوفان لكل أنواع الشعر.",
+      "Tüm saçlara elmalı ve yulaflı şampuan.",
+      "Szampon z jabłkiem i owsem do każdego rodzaju włosów.",
+      "Шампунь с яблоком и овсом для всех типов волос."
+    ]
+  },
+  {
+    "id": "obf-04056489254744",
+    "code": "4056489254744",
+    "brand": "Cien",
+    "name": "Nature’s Beauty Manuka · 300 ml",
+    "category": "personal-care",
+    "sha256": "fb3bb7cb5e7f9ddf07e936f3553f4f031ae5462a831c2de2f4943b99ee96bdb2",
+    "notes": [
+      "Manuka-Shampoo mit goldener Kappe.",
+      "Manuka shampoo with a gold cap.",
+      "شامبو مانوكا بغطاء ذهبي.",
+      "Altın kapaklı Manuka şampuanı.",
+      "Szampon Manuka ze złotą nakrętką.",
+      "Шампунь Манука с золотистой крышкой."
+    ]
+  },
+  {
+    "id": "obf-04056489356677",
+    "code": "4056489356677",
+    "brand": "Cien",
+    "name": "Gel de Baño Zero · 1000 ml",
+    "category": "personal-care",
+    "sha256": "1291db59aeaad2e48593aa9ee4e895dbc75e5a351e211d4926f4bc4ba99bfc58",
+    "notes": [
+      "Seifenfreies Duschgel im Nachfüllbeutel.",
+      "Soap-free body wash in a refill pouch.",
+      "غسول للجسم بلا صابون في كيس إعادة تعبئة.",
+      "Yedek poşette sabunsuz duş jeli.",
+      "Żel bez mydła w opakowaniu uzupełniającym.",
+      "Гель без мыла в сменном пакете."
+    ]
+  },
+  {
+    "id": "obf-04056489425236",
+    "code": "4056489425236",
+    "brand": "Cien",
+    "name": "Sun Sonnenmilch LSF 50 · 250 ml",
+    "category": "beauty-skincare",
+    "sha256": "3c181d7da16a380015aa2d183064e08f7d003e8273b7e870cda0272b3e812fc9",
+    "notes": [
+      "Sonnenmilch in der orangefarbenen Flasche.",
+      "SPF 50 sun milk in an orange bottle.",
+      "حليب واقٍ من الشمس بعبوة برتقالية.",
+      "Turuncu şişede güneş sütü.",
+      "Mleczko ochronne w pomarańczowej butelce.",
+      "Солнцезащитное молочко в оранжевом флаконе."
+    ]
+  },
+  {
+    "id": "obf-04058172061776",
+    "code": "4058172061776",
+    "brand": "alverde",
+    "name": "Volumen-Kick Shampoo · 200 ml",
+    "category": "personal-care",
+    "sha256": "2fcb385710cc738b9df5362732fb33ea610c15d2c7391883d6715127fc8696ec",
+    "notes": [
+      "Kiwi und Apfelminze für feines Haar.",
+      "Kiwi and apple mint shampoo for fine hair.",
+      "شامبو بالكيوي ونعناع التفاح للشعر الرفيع.",
+      "Kivi ve elma naneli şampuan.",
+      "Szampon z kiwi i miętą jabłkową.",
+      "Шампунь с киви и яблочной мятой."
+    ]
+  },
+  {
+    "id": "obf-04058172258732",
+    "code": "4058172258732",
+    "brand": "alverde",
+    "name": "Sensitiv Sonnencreme LSF 30 · 75 ml",
+    "category": "beauty-skincare",
+    "sha256": "605c57a812704038de7a9e7c43e26ce228d07173a70a64ac4945c637107d4fab",
+    "notes": [
+      "Sonnencreme in der gelben Tube.",
+      "SPF 30 sunscreen in a yellow tube.",
+      "واقي شمس بمعامل ٣٠ في أنبوب أصفر.",
+      "Sarı tüpte SPF 30 güneş kremi.",
+      "Krem SPF 30 w żółtej tubce.",
+      "Крем SPF 30 в жёлтом тюбике."
+    ]
+  },
+  {
+    "id": "obf-04058172265631",
+    "code": "4058172265631",
+    "brand": "Balea",
+    "name": "Schönheitsgeheimnisse Aloe Vera · 250 ml",
+    "category": "personal-care",
+    "sha256": "1d27359249bfc81f3ed54a299ffe7de13da75e914631f36a585ecfe9b3781756",
+    "notes": [
+      "Aloe-Duschgel für jeden Hauttyp.",
+      "Aloe shower gel for all skin types.",
+      "جل استحمام بالألوفيرا لكل أنواع البشرة.",
+      "Tüm ciltlere aloe veralı duş jeli.",
+      "Żel z aloesem do każdej skóry.",
+      "Гель с алоэ для всех типов кожи."
+    ]
+  },
+  {
+    "id": "obf-04058172452239",
+    "code": "4058172452239",
+    "brand": "alverde",
+    "name": "Repair Shampoo · 200 ml",
+    "category": "personal-care",
+    "sha256": "ae3e96ad43eb97ff35f5839618f246683d9df1b83a15043e7df301774213e00f",
+    "notes": [
+      "Avocado und Sheabutter für brüchiges Haar.",
+      "Avocado and shea butter shampoo for brittle hair.",
+      "شامبو بالأفوكادو وزبدة الشيا للشعر الهش.",
+      "Kırılgan saçlara avokado ve shea yağlı şampuan.",
+      "Szampon z awokado i masłem shea do łamliwych włosów.",
+      "Шампунь с авокадо и маслом ши для ломких волос."
+    ]
   }
 ]

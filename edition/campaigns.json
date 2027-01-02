@@ -7855,5 +7855,113 @@
     "digest": "0f5df74b09f99995d97074d60456da6712d412720d2a70d8b839c3a4064df385",
     "path": "art/products/0f5df74b09f99995d970.webp",
     "review": "original-editorial-only"
+  },
+  "obf-04021457637690": {
+    "name": "Basis Sensitive Cream · 150 ml",
+    "brand": "lavera",
+    "source": "bbc88e111a36b7e5aceade11bb94cdc235221774ae40bf0c1d70c0138e0b439c",
+    "panel": 0,
+    "digest": "a55a8a300172c011d85348f14028abaf540cdfeb7a464024f6fea5f73af62afc",
+    "path": "art/products/a55a8a300172c011d853.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-04021457647644": {
+    "name": "Glanz & Geschmeidigkeit · 250 ml",
+    "brand": "lavera",
+    "source": "bbc88e111a36b7e5aceade11bb94cdc235221774ae40bf0c1d70c0138e0b439c",
+    "panel": 1,
+    "digest": "6d55f290bda8662edaa5ab63c513adf36154639f9636b0ed473b016d00ac3c7c",
+    "path": "art/products/6d55f290bda8662edaa5.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-04021457647989": {
+    "name": "Festes Pflegeshampoo Volumen & Kraft · 50 g",
+    "brand": "lavera",
+    "source": "bbc88e111a36b7e5aceade11bb94cdc235221774ae40bf0c1d70c0138e0b439c",
+    "panel": 2,
+    "digest": "9150b8ea02a9250a4a187808fe1189e7fc220c3bfb4d77b6b3782ea7150a1c4d",
+    "path": "art/products/9150b8ea02a9250a4a18.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-04021457648016": {
+    "name": "Feste Pflegedusche High Vitality · 50 g",
+    "brand": "lavera",
+    "source": "bbc88e111a36b7e5aceade11bb94cdc235221774ae40bf0c1d70c0138e0b439c",
+    "panel": 3,
+    "digest": "1e5285e3b3f7ab7e3b2b4ac2a7da764d15f0abe306a4ccc563b564b448312461",
+    "path": "art/products/1e5285e3b3f7ab7e3b2b.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-04021457655137": {
+    "name": "Pflegeshampoo Family · 250 ml",
+    "brand": "lavera",
+    "source": "03ac6a9fb76d027841af87c01b6c5de027d465bc6c1c37b5f8e187be330f03d4",
+    "panel": 0,
+    "digest": "4facb5442e63c0fc6738e4c1ef27c825bd8c0949b87864a0e3c7a2636f76f0a9",
+    "path": "art/products/4facb5442e63c0fc6738.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-04056489254744": {
+    "name": "Nature’s Beauty Manuka · 300 ml",
+    "brand": "Cien",
+    "source": "03ac6a9fb76d027841af87c01b6c5de027d465bc6c1c37b5f8e187be330f03d4",
+    "panel": 1,
+    "digest": "e4aa6921bb950867bd1ffb81c87cad0cd8bae8bc28545cf0537a9a5d13256175",
+    "path": "art/products/e4aa6921bb950867bd1f.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-04056489356677": {
+    "name": "Gel de Baño Zero · 1000 ml",
+    "brand": "Cien",
+    "source": "03ac6a9fb76d027841af87c01b6c5de027d465bc6c1c37b5f8e187be330f03d4",
+    "panel": 2,
+    "digest": "4e500b8f65fd1dc1d1f50ce4c2f32517082bb8d46bbda998bee96c1f803eb33f",
+    "path": "art/products/4e500b8f65fd1dc1d1f5.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-04056489425236": {
+    "name": "Sun Sonnenmilch LSF 50 · 250 ml",
+    "brand": "Cien",
+    "source": "03ac6a9fb76d027841af87c01b6c5de027d465bc6c1c37b5f8e187be330f03d4",
+    "panel": 3,
+    "digest": "428b9693acddf4e4c2cf8e9542411c7fd878246a984e7ab83e960076fda6b3af",
+    "path": "art/products/428b9693acddf4e4c2cf.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-04058172061776": {
+    "name": "Volumen-Kick Shampoo · 200 ml",
+    "brand": "alverde",
+    "source": "79c3bbc5c7c9b44865389291ea0240335398e552e40eb2f5f4d532ef23e2f67b",
+    "panel": 0,
+    "digest": "a65f386e0a332c3f8bc3d54ff6c7f40fc6f0ce4f258da2fc0f916636daa42c1d",
+    "path": "art/products/a65f386e0a332c3f8bc3.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-04058172258732": {
+    "name": "Sensitiv Sonnencreme LSF 30 · 75 ml",
+    "brand": "alverde",
+    "source": "79c3bbc5c7c9b44865389291ea0240335398e552e40eb2f5f4d532ef23e2f67b",
+    "panel": 1,
+    "digest": "c355a1b4d988c4fe5335d1eff070c52183945915832bbfc1176d04bed6e668cb",
+    "path": "art/products/c355a1b4d988c4fe5335.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-04058172265631": {
+    "name": "Schönheitsgeheimnisse Aloe Vera · 250 ml",
+    "brand": "Balea",
+    "source": "79c3bbc5c7c9b44865389291ea0240335398e552e40eb2f5f4d532ef23e2f67b",
+    "panel": 2,
+    "digest": "de567ab647c5636687e7a66daf14e0f6846eef8b7df6193c2e667b74d586269e",
+    "path": "art/products/de567ab647c5636687e7.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-04058172452239": {
+    "name": "Repair Shampoo · 200 ml",
+    "brand": "alverde",
+    "source": "79c3bbc5c7c9b44865389291ea0240335398e552e40eb2f5f4d532ef23e2f67b",
+    "panel": 3,
+    "digest": "0cdbb134308ff8d6cbe44430c455351c0d9e06d766488376f562f8c75189b6de",
+    "path": "art/products/0cdbb134308ff8d6cbe4.webp",
+    "review": "original-editorial-only"
   }
 }
