@@ -3054,5 +3054,197 @@ export const extra=[
       "Szampon do włosów normalnych.",
       "Шампунь для нормальных волос."
     ]
+  },
+  {
+    "id": "obf-04005808257669",
+    "code": "4005808257669",
+    "brand": "NIVEA",
+    "name": "Pearl & Beauty · 50 ml",
+    "category": "personal-care",
+    "sha256": "4eed3ae47c63cd12a93966aada90654cbfe81a8ae0fd1ddb118849400be97549",
+    "notes": [
+      "Alkoholfreier Antitranspirant-Roller.",
+      "Alcohol-free antiperspirant roll-on.",
+      "مضاد تعرق دوار بلا كحول.",
+      "Alkolsüz ter önleyici roll-on.",
+      "Antyperspirant w kulce bez alkoholu.",
+      "Шариковый антиперспирант без спирта."
+    ]
+  },
+  {
+    "id": "obf-04005808532452",
+    "code": "4005808532452",
+    "brand": "NIVEA",
+    "name": "Men Fresh Power · 50 ml",
+    "category": "personal-care",
+    "sha256": "62edbaf977bbf91fe1dc679f40a8d67eeb1a4b78eb995998093e7f7e8f7bbc81",
+    "notes": [
+      "Roll-on mit blauer Kappe.",
+      "Fresh Power roll-on with a blue cap.",
+      "مزيل عرق دوار بغطاء أزرق.",
+      "Mavi kapaklı roll-on.",
+      "Dezodorant w kulce z niebieską nakrętką.",
+      "Роликовый дезодорант с синей крышкой."
+    ]
+  },
+  {
+    "id": "obf-04005808677702",
+    "code": "4005808677702",
+    "brand": "NIVEA",
+    "name": "Hydra Douceur Shampooing · 400 ml",
+    "category": "personal-care",
+    "sha256": "07b62d8a095ee3e398d36cb506b2f074d490fdcb28c56524cc8459f84225599a",
+    "notes": [
+      "Shampoo mit Aloe und Seerosenextrakt.",
+      "Shampoo with aloe and water lily extract.",
+      "شامبو بالألوفيرا وخلاصة زنبق الماء.",
+      "Aloe ve nilüfer özlü şampuan.",
+      "Szampon z aloesem i lilią wodną.",
+      "Шампунь с алоэ и водяной лилией."
+    ]
+  },
+  {
+    "id": "obf-04005808829958",
+    "code": "4005808829958",
+    "brand": "NIVEA",
+    "name": "Pure Invisible · 50 ml",
+    "category": "personal-care",
+    "sha256": "efcbe955894607285532cf6d9e9be10d0021b21a9100e66a2a1a81e94a096eb7",
+    "notes": [
+      "Antitranspirant in der transparenten Roll-on-Flasche.",
+      "Antiperspirant in a clear roll-on bottle.",
+      "مضاد تعرق بعبوة دوارة شفافة.",
+      "Şeffaf şişede ter önleyici roll-on.",
+      "Antyperspirant w przezroczystej butelce z kulką.",
+      "Антиперспирант в прозрачном роликовом флаконе."
+    ]
+  },
+  {
+    "id": "obf-04005808857951",
+    "code": "4005808857951",
+    "brand": "NIVEA",
+    "name": "Koruyucu Bakım El Kremi · 75 ml",
+    "category": "personal-care",
+    "sha256": "f740c0f26924d6ea79339e64ca3562f09018d357f32204e81232cbed8289142d",
+    "notes": [
+      "Handcreme mit Bienenwachs.",
+      "Hand cream with beeswax.",
+      "كريم يدين بشمع العسل.",
+      "Balmumlu el kremi.",
+      "Krem do rąk z woskiem pszczelim.",
+      "Крем для рук с пчелиным воском."
+    ]
+  },
+  {
+    "id": "obf-04005900034847",
+    "code": "4005900034847",
+    "brand": "NIVEA",
+    "name": "Invisible for Black & White Clear Spray · 200 ml",
+    "category": "personal-care",
+    "sha256": "a013e4cf2d5d860fe6407157540c56dd37deee6bcc0b474aadd82ae5002e7efa",
+    "notes": [
+      "Die Sprayversion der Clear-Serie.",
+      "The spray version of the Clear range.",
+      "نسخة البخاخ من مجموعة كلير.",
+      "Clear serisinin sprey çeşidi.",
+      "Wersja Clear w sprayu.",
+      "Спрей из серии Clear."
+    ]
+  },
+  {
+    "id": "obf-04005900036575",
+    "code": "4005900036575",
+    "brand": "NIVEA",
+    "name": "Black & White Invisible Clear Roll-On · 50 ml",
+    "category": "personal-care",
+    "sha256": "4d0821e8a7178f84d220353e512e6adf5dbffdc75b6002a86770de8f9917a592",
+    "notes": [
+      "Clear als kompakter Roll-on.",
+      "Clear in a compact roll-on format.",
+      "نسخة كلير بعبوة دوارة صغيرة.",
+      "Küçük boy Clear roll-on.",
+      "Clear w małej butelce z kulką.",
+      "Компактная роликовая версия Clear."
+    ]
+  },
+  {
+    "id": "obf-04005900053596",
+    "code": "4005900053596",
+    "brand": "NIVEA",
+    "name": "Men Energy 24h Fresh Effect · 250 ml",
+    "category": "personal-care",
+    "sha256": "b91da8200c02fdd622dbe026be0776d26f3820b6c2d065680132445783cf7cb1",
+    "notes": [
+      "Duschgel mit Minzextrakt.",
+      "Shower gel with mint extract.",
+      "جل استحمام بخلاصة النعناع.",
+      "Nane özlü duş jeli.",
+      "Żel z ekstraktem mięty.",
+      "Гель с экстрактом мяты."
+    ]
+  },
+  {
+    "id": "obf-04005808716531",
+    "code": "4005808716531",
+    "brand": "NIVEA",
+    "name": "Stress Protect Spray · 200 ml",
+    "category": "personal-care",
+    "sha256": "a48444b4e28937d58bc0f564535d30f08b1c1fc1bf9e1575fd8ed92bda2aade5",
+    "notes": [
+      "Antitranspirant mit Zinkkomplex.",
+      "Antiperspirant spray with a zinc complex.",
+      "بخاخ مضاد للتعرق بمركّب الزنك.",
+      "Çinko kompleksli ter önleyici sprey.",
+      "Antyperspirant z kompleksem cynku.",
+      "Антиперспирант с комплексом цинка."
+    ]
+  },
+  {
+    "id": "obf-04005900088185",
+    "code": "4005900088185",
+    "brand": "NIVEA",
+    "name": "Men Black & White Invisible Original · 50 ml",
+    "category": "personal-care",
+    "sha256": "7a3db7dae987e5e47e3f0e0d2d18a3485f6840da52be7d3490b050a31ea2fb82",
+    "notes": [
+      "Original als Roll-on mit dunkler Kappe.",
+      "Original roll-on with a dark cap.",
+      "النسخة الأصلية بعبوة دوارة وغطاء داكن.",
+      "Koyu kapaklı orijinal roll-on.",
+      "Oryginalna wersja w kulce z ciemną nakrętką.",
+      "Оригинальная роликовая версия с тёмной крышкой."
+    ]
+  },
+  {
+    "id": "obf-04005900122063",
+    "code": "4005900122063",
+    "brand": "NIVEA",
+    "name": "Men Active Clean · 250 ml",
+    "category": "personal-care",
+    "sha256": "911c40af879438dd15f9842710ead49a1910ec1861f95f8b8bbf8138635ab0fa",
+    "notes": [
+      "Duschgel mit Aktivkohle.",
+      "Shower gel with activated charcoal.",
+      "جل استحمام بالفحم النشط.",
+      "Aktif kömürlü duş jeli.",
+      "Żel z węglem aktywnym.",
+      "Гель с активированным углём."
+    ]
+  },
+  {
+    "id": "obf-04005900127525",
+    "code": "4005900127525",
+    "brand": "NIVEA",
+    "name": "Sun Protect & Refresh SPF 30 · 200 ml",
+    "category": "beauty-skincare",
+    "sha256": "661e5b4cefe882ce36f8dc99bccfa7b6c889fc3ad61ede382c1e13abb41d0fc6",
+    "notes": [
+      "Flüssige Sonnenmilch mit LSF 30.",
+      "Fluid sun milk with SPF 30.",
+      "حليب سائل للوقاية من الشمس بمعامل ٣٠.",
+      "SPF 30 güneş sütü.",
+      "Mleczko ochronne SPF 30.",
+      "Солнцезащитное молочко SPF 30."
+    ]
   }
 ]
