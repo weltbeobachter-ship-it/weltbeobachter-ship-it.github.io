@@ -6046,5 +6046,41 @@
     "digest": "8dad560179825c1ca33d7224bfde656d6ec4bce7f127552888e7a402f6da479f",
     "path": "art/products/8dad560179825c1ca33d.webp",
     "review": "original-editorial-only"
+  },
+  "obf-03181730191170": {
+    "name": "Zero 0% Gel Douche · 250 ml",
+    "brand": "Sanex",
+    "source": "52d5cac3825440bb2e98612ac57a991a08b50636f8eedb48a56568e7b0ac0b24",
+    "panel": 0,
+    "digest": "96abc370af0152e0766c3ef9f6f649e81b867bd5f850d7d3873021dea288c39b",
+    "path": "art/products/96abc370af0152e0766c.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-03245678567159": {
+    "name": "Hypoallergenic Mascara 01 Black · 9 g",
+    "brand": "Cosmia",
+    "source": "52d5cac3825440bb2e98612ac57a991a08b50636f8eedb48a56568e7b0ac0b24",
+    "panel": 1,
+    "digest": "0c4b4587fc665a94f9eab50ba469f40ee212778fe5d159b6943498362750c1e3",
+    "path": "art/products/0c4b4587fc665a94f9ea.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-03245678612743": {
+    "name": "Déodorant Fleurs Blanches 24H · 150 ml",
+    "brand": "Cosmia",
+    "source": "52d5cac3825440bb2e98612ac57a991a08b50636f8eedb48a56568e7b0ac0b24",
+    "panel": 2,
+    "digest": "1a4fd887a5f2fe13ccdec8b24cb363a646e71af9b71531a65d38f819d71e8ddb",
+    "path": "art/products/1a4fd887a5f2fe13ccde.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-03251241003016": {
+    "name": "Shampooing Douceur & Réparation · 250 ml",
+    "brand": "Le Petit Marseillais",
+    "source": "52d5cac3825440bb2e98612ac57a991a08b50636f8eedb48a56568e7b0ac0b24",
+    "panel": 3,
+    "digest": "a7364e4b52e2e904c871a02d6e99155fc4643cd8081d547b8c4c25a0f68916c2",
+    "path": "art/products/a7364e4b52e2e904c871.webp",
+    "review": "original-editorial-only"
   }
 }

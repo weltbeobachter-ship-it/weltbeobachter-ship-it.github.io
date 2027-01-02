@@ -766,5 +766,69 @@ export const extra=[
       "Według etykiety żel bez mydła.",
       "Гель для душа без мыла согласно этикетке."
     ]
+  },
+  {
+    "id": "obf-03181730191170",
+    "code": "3181730191170",
+    "brand": "Sanex",
+    "name": "Zero 0% Gel Douche · 250 ml",
+    "category": "personal-care",
+    "sha256": "c9e5e5d52b182d8402d43d80e3e0cecb24951dad43cec25ad6e0d032cdbb143f",
+    "notes": [
+      "Duschgel für normale Haut.",
+      "Shower gel for normal skin.",
+      "جل استحمام للبشرة العادية.",
+      "Normal ciltler için duş jeli.",
+      "Żel pod prysznic do skóry normalnej.",
+      "Гель для душа для нормальной кожи."
+    ]
+  },
+  {
+    "id": "obf-03245678567159",
+    "code": "3245678567159",
+    "brand": "Cosmia",
+    "name": "Hypoallergenic Mascara 01 Black · 9 g",
+    "category": "makeup",
+    "sha256": "72b6fbc032bf4d03460d411851e7a4c91098ac2dc12574d37810dba67a159fc6",
+    "notes": [
+      "Schwarze Mascara in Nuance 01.",
+      "Length & Volume mascara in shade 01 Black.",
+      "ماسكارا للرموش بدرجة أسود 01.",
+      "01 siyah tonunda maskara.",
+      "Tusz do rzęs w odcieniu 01 Black.",
+      "Тушь для ресниц оттенка 01 Black."
+    ]
+  },
+  {
+    "id": "obf-03245678612743",
+    "code": "3245678612743",
+    "brand": "Cosmia",
+    "name": "Déodorant Fleurs Blanches 24H · 150 ml",
+    "category": "personal-care",
+    "sha256": "6338d9a3a465b3e79e0e4b2ddc2c7e272c138f9b62054c4648d0ff718b14a302",
+    "notes": [
+      "Deospray mit weißem Blütenduft.",
+      "Deodorant spray with a white floral scent.",
+      "بخاخ مزيل عرق برائحة الزهور البيضاء.",
+      "Beyaz çiçek kokulu sprey deodorant.",
+      "Dezodorant w sprayu o zapachu białych kwiatów.",
+      "Дезодорант-спрей с ароматом белых цветов."
+    ]
+  },
+  {
+    "id": "obf-03251241003016",
+    "code": "3251241003016",
+    "brand": "Le Petit Marseillais",
+    "name": "Shampooing Douceur & Réparation · 250 ml",
+    "category": "personal-care",
+    "sha256": "e2eca4d94a3abde0eb691a5c9c386a2eca43ec0ea67fa9a27f5b989ee5c84152",
+    "notes": [
+      "Shampoo mit Mandelmilch und Leinsamen.",
+      "Shampoo with sweet almond milk and flaxseed.",
+      "شامبو بحليب اللوز الحلو وبذور الكتان.",
+      "Tatlı badem sütlü ve keten tohumlu şampuan.",
+      "Szampon z mleczkiem migdałowym i siemieniem lnianym.",
+      "Шампунь с миндальным молочком и семенами льна."
+    ]
   }
 ]
