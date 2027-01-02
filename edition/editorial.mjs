@@ -1502,5 +1502,197 @@ export const extra=[
       "Mały żel do ciała, włosów i twarzy.",
       "Компактный гель для тела, волос и лица."
     ]
+  },
+  {
+    "id": "obf-03574660724349",
+    "code": "3574660724349",
+    "brand": "Le Petit Marseillais",
+    "name": "Aloe Vera Douche & Bain Extra Doux · 650 ml",
+    "category": "personal-care",
+    "sha256": "bd2e21fd6fad5b3913d2fadabb992d991507096607007abc5a8e4df64da16c59",
+    "notes": [
+      "Aloe vera für Bad und Dusche.",
+      "Aloe vera for bath and shower.",
+      "بالألوفيرا للاستحمام والدش.",
+      "Banyo ve duş için aloe vera.",
+      "Aloes do kąpieli i pod prysznic.",
+      "Алоэ вера для ванны и душа."
+    ]
+  },
+  {
+    "id": "obf-03574661005904",
+    "code": "3574661005904",
+    "brand": "Le Petit Marseillais",
+    "name": "Shampooing Abricot Extra Doux · 500 ml",
+    "category": "personal-care",
+    "sha256": "0d9bbc5c0b567d289c39e27a50fe583c3d763cbcea5c1abc3f9ecd43e704bd3c",
+    "notes": [
+      "Aprikosenshampoo für normales Haar im Pumpspender.",
+      "Apricot shampoo for normal hair in a pump bottle.",
+      "شامبو المشمش للشعر العادي بعبوة مزودة بمضخة.",
+      "Normal saçlar için pompalı kayısı şampuanı.",
+      "Szampon morelowy do włosów normalnych z pompką.",
+      "Абрикосовый шампунь для нормальных волос с дозатором."
+    ]
+  },
+  {
+    "id": "obf-03574661039060",
+    "code": "3574661039060",
+    "brand": "Le Petit Marseillais",
+    "name": "Shampooing Reflets Bruns · 250 ml",
+    "category": "personal-care",
+    "sha256": "016d39c8d0eacedca78a0c44d65c1ef0488b6b0d46805199dcec26c1956f686d",
+    "notes": [
+      "Für braunes Haar mit Hennaextrakt und Walnussöl.",
+      "For brown hair with henna extract and walnut oil.",
+      "للشعر البني بخلاصة الحناء وزيت الجوز.",
+      "Kahverengi saçlar için kına özlü ve ceviz yağlı şampuan.",
+      "Do brązowych włosów z ekstraktem z henny i olejem z orzecha włoskiego.",
+      "Для каштановых волос с экстрактом хны и маслом грецкого ореха."
+    ]
+  },
+  {
+    "id": "obf-03574661065335",
+    "code": "3574661065335",
+    "brand": "Le Petit Marseillais",
+    "name": "Verveine & Citron Gel Douche Extra Doux · 250 ml",
+    "category": "personal-care",
+    "sha256": "b341e3c10c22167ce77d948978360ba0d5394a189194c1eea3500842344d0901",
+    "notes": [
+      "Duschgel mit Verbene und Zitrone.",
+      "Shower gel pairing verbena with lemon.",
+      "جل استحمام باللويزة والليمون.",
+      "Mine çiçeği ve limonlu duş jeli.",
+      "Żel pod prysznic z werbeną i cytryną.",
+      "Гель для душа с вербеной и лимоном."
+    ]
+  },
+  {
+    "id": "obf-03574661065359",
+    "code": "3574661065359",
+    "brand": "Le Petit Marseillais",
+    "name": "Gel Douche Mandarine & Citron Vert · 250 ml",
+    "category": "personal-care",
+    "sha256": "82ccf70f355d5d0c72b1dd6d7eede8bf2301866b9c45cabc6dede9148739a2da",
+    "notes": [
+      "Duschgel mit Mandarine und Limette.",
+      "Mandarin and lime shower gel.",
+      "جل استحمام باليوسفي والليمون الأخضر.",
+      "Mandalina ve misket limonlu duş jeli.",
+      "Żel pod prysznic z mandarynką i limonką.",
+      "Гель для душа с мандарином и лаймом."
+    ]
+  },
+  {
+    "id": "obf-03574661065427",
+    "code": "3574661065427",
+    "brand": "Le Petit Marseillais",
+    "name": "Pin & Criste Marine · 250 ml",
+    "category": "personal-care",
+    "sha256": "bc6330d31f6d6535465c8740b35bcf06f4bd31318bdecf4eb9a3d6116e3d5f15",
+    "notes": [
+      "Kiefer und Meerfenchel im Duschgel.",
+      "Pine and rock samphire shower gel.",
+      "جل استحمام بالصنوبر والشمر البحري.",
+      "Çam ve deniz rezeneli duş jeli.",
+      "Żel z sosną i koprem morskim.",
+      "Гель для душа с сосной и морским укропом."
+    ]
+  },
+  {
+    "id": "obf-03574661104874",
+    "code": "3574661104874",
+    "brand": "Le Petit Marseillais",
+    "name": "Shampooing Protection & Réparation · 250 ml",
+    "category": "personal-care",
+    "sha256": "8830feb8f40609dc21622115677288feae3ec8d540e7be62b89e6b6fafa7d0a5",
+    "notes": [
+      "Shampoo mit Olivenbaumsaft und Akazienmilch.",
+      "Olive sap and acacia milk shampoo.",
+      "شامبو بعصارة الزيتون وحليب الأكاسيا.",
+      "Zeytin ağacı özlü ve akasya sütlü şampuan.",
+      "Szampon z sokiem z oliwki i mleczkiem akacjowym.",
+      "Шампунь с соком оливы и молочком акации."
+    ]
+  },
+  {
+    "id": "obf-03574661151250",
+    "code": "3574661151250",
+    "brand": "Le Petit Marseillais",
+    "name": "Douche & Bain Sève d’Aloe Vera & Fleur de Pommier · 650 ml",
+    "category": "personal-care",
+    "sha256": "1fec36d81f65d16ac1b9a54a3500b319f225317a55c6b50dda05bb536c2e2b30",
+    "notes": [
+      "Seifenfreies Bad mit Aloe und Apfelblüte.",
+      "Soap-free bath wash with aloe and apple blossom.",
+      "غسول بدون صابون بالألوفيرا وزهر التفاح.",
+      "Aloe vera ve elma çiçekli sabunsuz banyo jeli.",
+      "Żel bez mydła z aloesem i kwiatem jabłoni.",
+      "Средство для ванны без мыла с алоэ и цветками яблони."
+    ]
+  },
+  {
+    "id": "obf-03574661183343",
+    "code": "3574661183343",
+    "brand": "Le Petit Marseillais",
+    "name": "Lait de Vanille Douche & Bain Moussant · 650 ml",
+    "category": "personal-care",
+    "sha256": "c92aeec42a2b71802a7f0d1065d776a3fb74b520dd618d8a2b25121c0d2dd72f",
+    "notes": [
+      "Vanillemilch für Dusche und Schaumbad.",
+      "Vanilla milk shower wash and bubble bath.",
+      "غسول بحليب الفانيليا للدش وحمام الفقاعات.",
+      "Vanilya sütlü duş ve banyo köpüğü.",
+      "Waniliowe mleczko pod prysznic i do kąpieli z pianą.",
+      "Ванильное молочко для душа и пенной ванны."
+    ]
+  },
+  {
+    "id": "obf-03574661188751",
+    "code": "3574661188751",
+    "brand": "Le Petit Marseillais",
+    "name": "Pin Maritime et Eucalyptus · 250 ml",
+    "category": "personal-care",
+    "sha256": "fa65f9b6b3ea3e2b9e6fe84613a0c50d60f83414dd87ddbdbd7b4216c0cbb531",
+    "notes": [
+      "Für Haut und Haar mit Strandkiefer und Eukalyptus.",
+      "Maritime pine and eucalyptus for body and hair.",
+      "للجسم والشعر بالصنوبر البحري والأوكالبتوس.",
+      "Vücut ve saç için sahil çamı ve okaliptüs.",
+      "Do ciała i włosów z sosną nadmorską i eukaliptusem.",
+      "Для тела и волос с приморской сосной и эвкалиптом."
+    ]
+  },
+  {
+    "id": "obf-03574661204598",
+    "code": "3574661204598",
+    "brand": "Le Petit Marseillais",
+    "name": "Déodorant Douceur Fleur de Coton · 200 ml",
+    "category": "personal-care",
+    "sha256": "f6c9330059493df956db6919b3f0981cb85fb970b50e050610ec955d9457acd3",
+    "notes": [
+      "Deospray mit Salbeiöl und Baumwollblüte.",
+      "Cotton blossom deodorant spray with sage oil.",
+      "بخاخ مزيل للعرق بزهر القطن وزيت الميرمية.",
+      "Pamuk çiçeği ve adaçayı yağlı deodorant.",
+      "Dezodorant z kwiatem bawełny i olejkiem szałwiowym.",
+      "Дезодорант с цветком хлопка и маслом шалфея."
+    ]
+  },
+  {
+    "id": "obf-03574661211121",
+    "code": "3574661211121",
+    "brand": "Le Petit Marseillais",
+    "name": "Gel Surgras Sève d’Aloe Vera & Eau de Fleur d’Oranger · 650 ml",
+    "category": "personal-care",
+    "sha256": "883747945498fcff251463a4416d9346697590f3be414a8f1aefd08ef5dea0f0",
+    "notes": [
+      "Duschgel mit Aloe und Orangenblütenwasser.",
+      "Shower gel with aloe and orange blossom water.",
+      "جل استحمام بالألوفيرا وماء زهر البرتقال.",
+      "Aloe vera ve portakal çiçeği sulu duş jeli.",
+      "Żel pod prysznic z aloesem i wodą z kwiatów pomarańczy.",
+      "Гель для душа с алоэ и водой из цветков апельсина."
+    ]
   }
 ]

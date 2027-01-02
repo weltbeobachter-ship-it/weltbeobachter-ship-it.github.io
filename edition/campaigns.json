@@ -6460,5 +6460,113 @@
     "digest": "9f2d420c0f41d3621e54e8621829d437587820b8bc3292f683a35739d69b628a",
     "path": "art/products/9f2d420c0f41d3621e54.webp",
     "review": "original-editorial-only"
+  },
+  "obf-03574660724349": {
+    "name": "Aloe Vera Douche & Bain Extra Doux · 650 ml",
+    "brand": "Le Petit Marseillais",
+    "source": "d84e4361be5a3b202ff86161a8a158945d76e57144abff96453358b4a6033bef",
+    "panel": 0,
+    "digest": "726743d9c7d3e7393cdffe7e74ba5b6a4fc3ff4135450e9a4f652684df414af2",
+    "path": "art/products/726743d9c7d3e7393cdf.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-03574661005904": {
+    "name": "Shampooing Abricot Extra Doux · 500 ml",
+    "brand": "Le Petit Marseillais",
+    "source": "d84e4361be5a3b202ff86161a8a158945d76e57144abff96453358b4a6033bef",
+    "panel": 1,
+    "digest": "9e2fcb1924322df61d2a1392dc2452aaf222e08f63f528406cbab214a8faab4b",
+    "path": "art/products/9e2fcb1924322df61d2a.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-03574661039060": {
+    "name": "Shampooing Reflets Bruns · 250 ml",
+    "brand": "Le Petit Marseillais",
+    "source": "d84e4361be5a3b202ff86161a8a158945d76e57144abff96453358b4a6033bef",
+    "panel": 2,
+    "digest": "aefc513166df038dfe57be8beec2aae696f715560b81957c4aabcbc95d885343",
+    "path": "art/products/aefc513166df038dfe57.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-03574661065335": {
+    "name": "Verveine & Citron Gel Douche Extra Doux · 250 ml",
+    "brand": "Le Petit Marseillais",
+    "source": "d84e4361be5a3b202ff86161a8a158945d76e57144abff96453358b4a6033bef",
+    "panel": 3,
+    "digest": "462cd977593f69586959124f02e57c1a18728136998dfeb695507839c940ce3d",
+    "path": "art/products/462cd977593f69586959.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-03574661065359": {
+    "name": "Gel Douche Mandarine & Citron Vert · 250 ml",
+    "brand": "Le Petit Marseillais",
+    "source": "e6396ef222097c4f1ae7932295487354a9247be45efbe7e2ca21ff8a1670ebd3",
+    "panel": 0,
+    "digest": "b162d7d148fd43fe0ca98f9a35b002ba6b55161972546a332e8533fb6c2799e2",
+    "path": "art/products/b162d7d148fd43fe0ca9.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-03574661065427": {
+    "name": "Pin & Criste Marine · 250 ml",
+    "brand": "Le Petit Marseillais",
+    "source": "e6396ef222097c4f1ae7932295487354a9247be45efbe7e2ca21ff8a1670ebd3",
+    "panel": 1,
+    "digest": "77ff3d638b89d4bc3af6317205a7d6b030e79c572ed6f88529560e7782415155",
+    "path": "art/products/77ff3d638b89d4bc3af6.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-03574661104874": {
+    "name": "Shampooing Protection & Réparation · 250 ml",
+    "brand": "Le Petit Marseillais",
+    "source": "e6396ef222097c4f1ae7932295487354a9247be45efbe7e2ca21ff8a1670ebd3",
+    "panel": 2,
+    "digest": "1b25808178170837b3a5ec125d19ef279d9689f259ce35bd300003251e8a8d42",
+    "path": "art/products/1b25808178170837b3a5.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-03574661151250": {
+    "name": "Douche & Bain Sève d’Aloe Vera & Fleur de Pommier · 650 ml",
+    "brand": "Le Petit Marseillais",
+    "source": "e6396ef222097c4f1ae7932295487354a9247be45efbe7e2ca21ff8a1670ebd3",
+    "panel": 3,
+    "digest": "ecfe500896cfcda0134d49d108d79db8a2b8a513969cc6dace3c50f8cdb48345",
+    "path": "art/products/ecfe500896cfcda0134d.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-03574661183343": {
+    "name": "Lait de Vanille Douche & Bain Moussant · 650 ml",
+    "brand": "Le Petit Marseillais",
+    "source": "c9549ea49bb8ef82c15a565d29bb675d33a8b5b12e0eaa89b4ca9e406992c96a",
+    "panel": 0,
+    "digest": "c39835aa83ffe15168d8e03eaaaa1aafc67e03e8dae16208e501324a33b31901",
+    "path": "art/products/c39835aa83ffe15168d8.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-03574661188751": {
+    "name": "Pin Maritime et Eucalyptus · 250 ml",
+    "brand": "Le Petit Marseillais",
+    "source": "c9549ea49bb8ef82c15a565d29bb675d33a8b5b12e0eaa89b4ca9e406992c96a",
+    "panel": 1,
+    "digest": "21c9ab809ccc4eb14b1b6eef625dd30192fc93cdac6a7431bf84c29e0c839663",
+    "path": "art/products/21c9ab809ccc4eb14b1b.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-03574661204598": {
+    "name": "Déodorant Douceur Fleur de Coton · 200 ml",
+    "brand": "Le Petit Marseillais",
+    "source": "c9549ea49bb8ef82c15a565d29bb675d33a8b5b12e0eaa89b4ca9e406992c96a",
+    "panel": 2,
+    "digest": "115c93a9eac50e28ecc5e52bb50a6d8d1fa0d14c482e2fbd271e855e6713d711",
+    "path": "art/products/115c93a9eac50e28ecc5.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-03574661211121": {
+    "name": "Gel Surgras Sève d’Aloe Vera & Eau de Fleur d’Oranger · 650 ml",
+    "brand": "Le Petit Marseillais",
+    "source": "c9549ea49bb8ef82c15a565d29bb675d33a8b5b12e0eaa89b4ca9e406992c96a",
+    "panel": 3,
+    "digest": "7abfd7b90194add3ddba047805b40143331dd7b2aa42b03df6238a5c638cb6ad",
+    "path": "art/products/7abfd7b90194add3ddba.webp",
+    "review": "original-editorial-only"
   }
 }
