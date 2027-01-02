@@ -42,7 +42,7 @@ for(const [id,row] of Object.entries(JSON.parse(read('campaigns.json')))){
  seenArt.add(row.digest);artwork[id]=row.path
 }
 // Group later portraits to keep the reader within the dashboard file limit.
-const packs={},paths=Object.values(artwork).slice(340)
+const packs={},paths=Object.values(artwork).slice(230)
 for(let i=0;i<paths.length;i+=6){
  const group=paths.slice(i,i+6)
  const body=JSON.stringify(Object.fromEntries(group.map(path=>[path,read('site/'+path).toString('base64')])))

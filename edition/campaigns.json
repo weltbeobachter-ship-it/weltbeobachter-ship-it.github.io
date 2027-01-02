@@ -5758,5 +5758,41 @@
     "digest": "39779f213be01e5e84a3cffc911cf7f4423e1360f90793aba767bfcf23ae06c4",
     "path": "art/products/39779f213be01e5e84a3.webp",
     "review": "original-editorial-only"
+  },
+  "obf-00381519183379": {
+    "name": "Total Miracle 7 in 1 Shampoo · 778 ml",
+    "brand": "Aussie",
+    "source": "d56ea764323d78cf7457c618774509351272ce46a3adc6afc23ee00f25163030",
+    "panel": 0,
+    "digest": "452606df35d624da5faa155d72308d783836aba19b8ce6a07699d6b72ae5566a",
+    "path": "art/products/452606df35d624da5faa.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-00673914115674": {
+    "name": "Lait Famille SPF 50+ · 200 ml",
+    "brand": "Avène",
+    "source": "d56ea764323d78cf7457c618774509351272ce46a3adc6afc23ee00f25163030",
+    "panel": 1,
+    "digest": "77c06990c66cf0daddf5e7e5f0ccc9d06bbc6e14ccbe10704f3ab483267ae737",
+    "path": "art/products/77c06990c66cf0daddf5.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-00737052596914": {
+    "name": "HUGO Red Eau de Toilette · 75 ml",
+    "brand": "Hugo Boss",
+    "source": "d56ea764323d78cf7457c618774509351272ce46a3adc6afc23ee00f25163030",
+    "panel": 2,
+    "digest": "b9f6fc98322e5596bd0626899db6f7ee7a30ff606801ed8bc7a4413eae82f1b0",
+    "path": "art/products/b9f6fc98322e5596bd06.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-00769915190045": {
+    "name": "Granactive Retinoid 2% Emulsion · 30 ml",
+    "brand": "The Ordinary",
+    "source": "d56ea764323d78cf7457c618774509351272ce46a3adc6afc23ee00f25163030",
+    "panel": 3,
+    "digest": "3545b769d5435736039cbc9b7a648b32e1b0413e446703a2dee86b260a518faf",
+    "path": "art/products/3545b769d5435736039c.webp",
+    "review": "original-editorial-only"
   }
 }

@@ -254,5 +254,69 @@ export const extra=[
       "Balsam do opalania z oznaczeniem SPF 110 na opakowaniu.",
       "Солнцезащитный лосьон с маркировкой SPF 110 на упаковке."
     ]
+  },
+  {
+    "id": "obf-00381519183379",
+    "code": "0381519183379",
+    "brand": "Aussie",
+    "name": "Total Miracle 7 in 1 Shampoo · 778 ml",
+    "category": "personal-care",
+    "sha256": "6d3f09ea0a42dbe04e445746520cf9a34d491976320e82c7aa3e0e4c9a01a94f",
+    "notes": [
+      "Shampoo mit Aprikosenöl im Pumpspender.",
+      "Pump shampoo with apricot oil.",
+      "شامبو بزيت المشمش في عبوة بمضخة.",
+      "Kayısı yağlı pompalı şampuan.",
+      "Szampon z olejem morelowym i pompką.",
+      "Шампунь с абрикосовым маслом во флаконе с помпой."
+    ]
+  },
+  {
+    "id": "obf-00673914115674",
+    "code": "0673914115674",
+    "brand": "Avène",
+    "name": "Lait Famille SPF 50+ · 200 ml",
+    "category": "beauty-skincare",
+    "sha256": "271887296fdcb9f9f062a45c0e1972a1dd956536f910c6c979a8247f189dc272",
+    "notes": [
+      "Sonnenmilch für Gesicht und Körper.",
+      "Sun milk for face and body.",
+      "حليب واقٍ للشمس للوجه والجسم.",
+      "Yüz ve vücut için güneş sütü.",
+      "Mleczko przeciwsłoneczne do twarzy i ciała.",
+      "Солнцезащитное молочко для лица и тела."
+    ]
+  },
+  {
+    "id": "obf-00737052596914",
+    "code": "0737052596914",
+    "brand": "Hugo Boss",
+    "name": "HUGO Red Eau de Toilette · 75 ml",
+    "category": "fragrances",
+    "sha256": "a4d0697ffc2f05b8d2b3dca4dbff8790400fba1d4af7bcdcf15963ebb8a0651d",
+    "notes": [
+      "Eau de Toilette im roten Karton mit schwarzer Silhouette.",
+      "Eau de toilette in the red carton with a black bottle silhouette.",
+      "ماء تواليت في علبة حمراء تحمل رسم الزجاجة بالأسود.",
+      "Siyah şişe silüetli kırmızı kutuda eau de toilette.",
+      "Woda toaletowa w czerwonym pudełku z czarnym zarysem flakonu.",
+      "Туалетная вода в красной коробке с чёрным силуэтом флакона."
+    ]
+  },
+  {
+    "id": "obf-00769915190045",
+    "code": "0769915190045",
+    "brand": "The Ordinary",
+    "name": "Granactive Retinoid 2% Emulsion · 30 ml",
+    "category": "beauty-skincare",
+    "sha256": "e86b85674f51fe383a13656897bcbabfe9c7088b609da9c8751329ac1f5eee3b",
+    "notes": [
+      "Emulsion der Retinoid-Serie, nicht die Squalan-Variante.",
+      "The emulsion version, distinct from the squalane formula.",
+      "نسخة المستحلب من سلسلة الريتينويد، وتختلف عن تركيبة السكوالان.",
+      "Skualen formülünden farklı emülsiyon sürümü.",
+      "Emulsja z serii retinoidów, odrębna od wersji w skwalanie.",
+      "Эмульсия из серии ретиноидов, отличная от версии в сквалане."
+    ]
   }
 ]
