@@ -2366,5 +2366,197 @@ export const extra=[
       "Szampon przeciwłupieżowy o zapachu mięty.",
       "Шампунь против перхоти с ароматом мяты."
     ]
+  },
+  {
+    "id": "obf-03600551172323",
+    "code": "3600551172323",
+    "brand": "DOP",
+    "name": "Shampooing Purifiant Pomme Verte · 480 ml",
+    "category": "personal-care",
+    "sha256": "59503645316360d3c67ddb76a87ab1e856d76e031c701167333b3efeee940718",
+    "notes": [
+      "Grüner Apfel für normales bis fettiges Haar.",
+      "Green apple shampoo for normal to oily hair.",
+      "شامبو التفاح الأخضر للشعر العادي إلى الدهني.",
+      "Normal ve yağlı saçlar için yeşil elmalı şampuan.",
+      "Szampon z zielonym jabłkiem do włosów normalnych i tłustych.",
+      "Шампунь с зелёным яблоком для нормальных и жирных волос."
+    ]
+  },
+  {
+    "id": "obf-03606000537750",
+    "code": "3606000537750",
+    "brand": "CeraVe",
+    "name": "Foaming Facial Cleanser · 355 ml",
+    "category": "beauty-skincare",
+    "sha256": "ef4d3642e366bdf014df283ed02626e413868ef182b39d18e6f9acca7f69940e",
+    "notes": [
+      "Schäumende Reinigung für normale bis fettige Haut.",
+      "Foaming wash for normal to oily skin.",
+      "غسول رغوي للبشرة العادية إلى الدهنية.",
+      "Normal ve yağlı ciltler için köpüren temizleyici.",
+      "Pieniący żel do skóry normalnej i tłustej.",
+      "Пенящийся гель для нормальной и жирной кожи."
+    ]
+  },
+  {
+    "id": "obf-03606000560833",
+    "code": "3606000560833",
+    "brand": "CeraVe",
+    "name": "Hydrating Hyaluronic Acid Serum · 30 ml",
+    "category": "beauty-skincare",
+    "sha256": "d2c935afcbd2c32c35bdf10cd1034482aa14c45395665fc25a7f7b2b706d789a",
+    "notes": [
+      "Hyaluronserum mit drei Ceramiden und Vitamin B5.",
+      "Hyaluronic acid serum with three ceramides and vitamin B5.",
+      "سيروم هيالورونيك بثلاثة أنواع من السيراميد وفيتامين ب٥.",
+      "Üç seramid ve B5 vitaminli hyalüronik asit serumu.",
+      "Serum z kwasem hialuronowym, trzema ceramidami i witaminą B5.",
+      "Сыворотка с гиалуроновой кислотой, тремя церамидами и витамином B5."
+    ]
+  },
+  {
+    "id": "obf-03606000612655",
+    "code": "3606000612655",
+    "brand": "CeraVe",
+    "name": "AM Facial Moisturizing Lotion SPF 50 · 89 ml",
+    "category": "beauty-skincare",
+    "sha256": "75c1dee8fa4a827725c0ea2cd7ec37b83c2f9e7fa9c5f6fca978e2d978495a99",
+    "notes": [
+      "Leichte Tageslotion mit Niacinamid.",
+      "Lightweight daytime lotion with niacinamide.",
+      "لوشن نهاري خفيف بالنياسيناميد.",
+      "Niasinamidli hafif gündüz losyonu.",
+      "Lekka emulsja na dzień z niacynamidem.",
+      "Лёгкий дневной лосьон с ниацинамидом."
+    ]
+  },
+  {
+    "id": "obf-03607340722127",
+    "code": "3607340722127",
+    "brand": "adidas",
+    "name": "After Sport 3 in 1 · 250 ml",
+    "category": "personal-care",
+    "sha256": "40e7921039aa0b425031fa14a5bb177ee0c132e9e32ff1d2cb61a15f8e3346bd",
+    "notes": [
+      "Für Gesicht, Körper und Haare nach dem Sport.",
+      "Post-workout wash for face, body and hair.",
+      "غسول للوجه والجسم والشعر بعد الرياضة.",
+      "Spor sonrası yüz, vücut ve saç temizliği için.",
+      "Do mycia twarzy, ciała i włosów po treningu.",
+      "Для лица, тела и волос после тренировки."
+    ]
+  },
+  {
+    "id": "obf-03607342558250",
+    "code": "3607342558250",
+    "brand": "Rimmel London",
+    "name": "Blush 120 Rose Pink · 4.5 g",
+    "category": "makeup",
+    "sha256": "248704fc329ae24bf5bcf049eff0803c6ff18c9772c1bf20dcc4416a3b81961e",
+    "notes": [
+      "Rosa Puderrouge mit Pinsel.",
+      "Pink powder blush with a brush.",
+      "بودرة خدود وردية مع فرشاة.",
+      "Fırçalı pembe pudra allık.",
+      "Róż w pudrze z pędzelkiem.",
+      "Розовые пудровые румяна с кистью."
+    ]
+  },
+  {
+    "id": "obf-03607343576406",
+    "code": "3607343576406",
+    "brand": "Rimmel London",
+    "name": "Hydra Renew 180 Vintage Pink · 4 g",
+    "category": "makeup",
+    "sha256": "9567a7a3464c9abb6a71a2921ced84dcf0bb12c7e22e332687d017b381b8db4e",
+    "notes": [
+      "Lippenstift in Vintage Pink.",
+      "Lipstick in the Vintage Pink shade.",
+      "أحمر شفاه بدرجة فينتيج بينك.",
+      "Vintage Pink tonunda ruj.",
+      "Pomadka w odcieniu Vintage Pink.",
+      "Помада оттенка Vintage Pink."
+    ]
+  },
+  {
+    "id": "obf-03607343729086",
+    "code": "3607343729086",
+    "brand": "Rimmel London",
+    "name": "Wonder’full Wake Me Up 001 Black · 11 ml",
+    "category": "makeup",
+    "sha256": "2e38d01b491d0f3821195a6016d9fb9078789fd94c8d85d793f4d5549c024cad",
+    "notes": [
+      "Schwarze Mascara in der grünen Tube.",
+      "Black mascara in a metallic green tube.",
+      "ماسكارا سوداء بعبوة خضراء معدنية.",
+      "Metalik yeşil ambalajda siyah maskara.",
+      "Czarny tusz w zielonym opakowaniu.",
+      "Чёрная тушь в зелёном футляре."
+    ]
+  },
+  {
+    "id": "obf-03607343730341",
+    "code": "3607343730341",
+    "brand": "Rimmel London",
+    "name": "BB Cream Radiance 001 Light · 30 ml",
+    "category": "makeup",
+    "sha256": "b4e3dc8b5ee851686ff6882658fd12a2ed021ef620449062afc8b4fb5c2a31ad",
+    "notes": [
+      "Heller Farbton mit orangefarbener Kappe.",
+      "Light shade with the orange cap.",
+      "الدرجة الفاتحة بالغطاء البرتقالي.",
+      "Turuncu kapaklı açık ton.",
+      "Jasny odcień z pomarańczową nakrętką.",
+      "Светлый оттенок с оранжевой крышкой."
+    ]
+  },
+  {
+    "id": "obf-03607349606053",
+    "code": "3607349606053",
+    "brand": "Rimmel London",
+    "name": "BB Cream 002 Medium · 30 ml",
+    "category": "makeup",
+    "sha256": "69089e9b1db6540d5d2d27d3837a7c827016908890b57b03a0d38759ed9d75ed",
+    "notes": [
+      "Mittlerer Farbton mit dunkelblauer Kappe.",
+      "Medium shade with the navy cap.",
+      "الدرجة المتوسطة بالغطاء الكحلي.",
+      "Lacivert kapaklı orta ton.",
+      "Średni odcień z granatową nakrętką.",
+      "Средний оттенок с синей крышкой."
+    ]
+  },
+  {
+    "id": "obf-03607349723576",
+    "code": "3607349723576",
+    "brand": "adidas",
+    "name": "Dry Power Cool & Dry · 50 ml",
+    "category": "personal-care",
+    "sha256": "3289216824d4ae2a06a234e4d31ff5af976ecdccd56e196e97c2a4ffe70ceb98",
+    "notes": [
+      "Kompakter Antitranspirant-Roll-on.",
+      "Compact antiperspirant roll-on.",
+      "مضاد تعرّق دوّار بحجم صغير.",
+      "Kompakt ter önleyici roll-on.",
+      "Mały antyperspirant w kulce.",
+      "Компактный шариковый антиперспирант."
+    ]
+  },
+  {
+    "id": "obf-03612624849292",
+    "code": "3612624849292",
+    "brand": "L'Oréal Paris",
+    "name": "Elseve Glycolic Gloss Shine Sealing Conditioner · 375 ml",
+    "category": "personal-care",
+    "sha256": "ff748972c1dba19920434b8ac1b43672d89651344abe047ddc09d6def77b5f08",
+    "notes": [
+      "Haarspülung im rosa Pumpspender.",
+      "Hair conditioner in a pink pump bottle.",
+      "بلسم شعر بعبوة وردية مع مضخة.",
+      "Pembe pompalı şişede saç kremi.",
+      "Odżywka do włosów w różowej butelce z pompką.",
+      "Кондиционер для волос в розовом флаконе с дозатором."
+    ]
   }
 ]

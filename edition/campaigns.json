@@ -6946,5 +6946,113 @@
     "digest": "ed6d612725904d7d05cde39d572e3cf9651a24869e5036f1d6af3c3f2e09611e",
     "path": "art/products/ed6d612725904d7d05cd.webp",
     "review": "original-editorial-only"
+  },
+  "obf-03600551172323": {
+    "name": "Shampooing Purifiant Pomme Verte · 480 ml",
+    "brand": "DOP",
+    "source": "60c124c8cfc655a7c9afddce3c950799e1cf152ff1772551c26d6637998aa19d",
+    "panel": 0,
+    "digest": "566535947156dba31dd47e14b4cc8b690209130be51951077721c52a7adc2bbf",
+    "path": "art/products/566535947156dba31dd4.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-03606000537750": {
+    "name": "Foaming Facial Cleanser · 355 ml",
+    "brand": "CeraVe",
+    "source": "60c124c8cfc655a7c9afddce3c950799e1cf152ff1772551c26d6637998aa19d",
+    "panel": 1,
+    "digest": "d231998feaa1477d3aaa68f465b5c148753341b45d168ae4ee33ea2ef5a2fdb7",
+    "path": "art/products/d231998feaa1477d3aaa.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-03606000560833": {
+    "name": "Hydrating Hyaluronic Acid Serum · 30 ml",
+    "brand": "CeraVe",
+    "source": "60c124c8cfc655a7c9afddce3c950799e1cf152ff1772551c26d6637998aa19d",
+    "panel": 2,
+    "digest": "6474c9bbd71c44d3d3bdd2da11c1eb18f79c56a53decde732aa69fca7ada130a",
+    "path": "art/products/6474c9bbd71c44d3d3bd.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-03606000612655": {
+    "name": "AM Facial Moisturizing Lotion SPF 50 · 89 ml",
+    "brand": "CeraVe",
+    "source": "60c124c8cfc655a7c9afddce3c950799e1cf152ff1772551c26d6637998aa19d",
+    "panel": 3,
+    "digest": "7008b47314db0ac9b9da934c75f4ee3d784dfd43d62b8769914ea750b596f93a",
+    "path": "art/products/7008b47314db0ac9b9da.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-03607340722127": {
+    "name": "After Sport 3 in 1 · 250 ml",
+    "brand": "adidas",
+    "source": "bc220ac7059ccf8218612676f34e0c90d2c6a9eacb1df642ed6feaa7559eeaa2",
+    "panel": 0,
+    "digest": "8d9d73ce71279eff04189ed760103a86ba6fac5a9d4601fcf863038418806f90",
+    "path": "art/products/8d9d73ce71279eff0418.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-03607342558250": {
+    "name": "Blush 120 Rose Pink · 4.5 g",
+    "brand": "Rimmel London",
+    "source": "bc220ac7059ccf8218612676f34e0c90d2c6a9eacb1df642ed6feaa7559eeaa2",
+    "panel": 1,
+    "digest": "e13735e8db4416f7830a16a41999629710d428d66f9243ba4a7fede2a0b51b00",
+    "path": "art/products/e13735e8db4416f7830a.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-03607343576406": {
+    "name": "Hydra Renew 180 Vintage Pink · 4 g",
+    "brand": "Rimmel London",
+    "source": "bc220ac7059ccf8218612676f34e0c90d2c6a9eacb1df642ed6feaa7559eeaa2",
+    "panel": 2,
+    "digest": "2cd5cb554bf2fe51bbc736cde307fe10744cb8d72b98f8117b8e578b9e1b0c51",
+    "path": "art/products/2cd5cb554bf2fe51bbc7.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-03607343729086": {
+    "name": "Wonder’full Wake Me Up 001 Black · 11 ml",
+    "brand": "Rimmel London",
+    "source": "bc220ac7059ccf8218612676f34e0c90d2c6a9eacb1df642ed6feaa7559eeaa2",
+    "panel": 3,
+    "digest": "64c067892fe0e19047d075dbd086e6584cbe9044041ff45ce98c26627b7ec333",
+    "path": "art/products/64c067892fe0e19047d0.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-03607343730341": {
+    "name": "BB Cream Radiance 001 Light · 30 ml",
+    "brand": "Rimmel London",
+    "source": "acbbd83ee6780cef2c03ae22316130f9fe51aecdf5cd72c2a8541f2282b8e9cd",
+    "panel": 0,
+    "digest": "f37f451bdbd2271e81a6bf3868d81245d1d230bece3235a3d13a739b7a2e2f78",
+    "path": "art/products/f37f451bdbd2271e81a6.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-03607349606053": {
+    "name": "BB Cream 002 Medium · 30 ml",
+    "brand": "Rimmel London",
+    "source": "acbbd83ee6780cef2c03ae22316130f9fe51aecdf5cd72c2a8541f2282b8e9cd",
+    "panel": 1,
+    "digest": "539c178d4998599c55da4d9b4aa88d56c475a305a1fcbf834b2ab221f2117133",
+    "path": "art/products/539c178d4998599c55da.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-03607349723576": {
+    "name": "Dry Power Cool & Dry · 50 ml",
+    "brand": "adidas",
+    "source": "acbbd83ee6780cef2c03ae22316130f9fe51aecdf5cd72c2a8541f2282b8e9cd",
+    "panel": 2,
+    "digest": "3d1a706350a044910d82902eb2a557f64aacaee93347ef5fa95883e733258889",
+    "path": "art/products/3d1a706350a044910d82.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-03612624849292": {
+    "name": "Elseve Glycolic Gloss Shine Sealing Conditioner · 375 ml",
+    "brand": "L'Oréal Paris",
+    "source": "acbbd83ee6780cef2c03ae22316130f9fe51aecdf5cd72c2a8541f2282b8e9cd",
+    "panel": 3,
+    "digest": "a53a1aff0672d6a439e44ade086fccfc652d5edec94d384364ef8aed4745b223",
+    "path": "art/products/a53a1aff0672d6a439e4.webp",
+    "review": "original-editorial-only"
   }
 }
