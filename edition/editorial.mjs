@@ -2558,5 +2558,197 @@ export const extra=[
       "Odżywka do włosów w różowej butelce z pompką.",
       "Кондиционер для волос в розовом флаконе с дозатором."
     ]
+  },
+  {
+    "id": "obf-03614223736485",
+    "code": "3614223736485",
+    "brand": "adidas",
+    "name": "Adipure Deodorant · 200 ml",
+    "category": "personal-care",
+    "sha256": "33dc568a57f44be11d16fe582f9281beadc2aa9f42abedad408038713c48fe3a",
+    "notes": [
+      "Deospray ohne Aluminiumsalze.",
+      "Deodorant spray without aluminium salts.",
+      "بخاخ مزيل عرق بلا أملاح الألومنيوم.",
+      "Alüminyum tuzu içermeyen deodorant.",
+      "Dezodorant bez soli glinu.",
+      "Дезодорант без солей алюминия."
+    ]
+  },
+  {
+    "id": "obf-03614271333971",
+    "code": "3614271333971",
+    "brand": "Yves Saint Laurent",
+    "name": "L’Homme Ultime Eau de Parfum · 100 ml",
+    "category": "fragrances",
+    "sha256": "f377fe22c31584ff703ebb07b3af5cda6963ca9560016bc6dbbd4a5746fdea24",
+    "notes": [
+      "Die Ultime-Variante im schwarz-silbernen Karton.",
+      "The Ultime edition in a silver and black carton.",
+      "إصدار ألتيم في علبة سوداء وفضية.",
+      "Siyah ve gümüş kutuda Ultime sürümü.",
+      "Wersja Ultime w czarno-srebrnym pudełku.",
+      "Версия Ultime в чёрно-серебристой коробке."
+    ]
+  },
+  {
+    "id": "obf-03616303440558",
+    "code": "3616303440558",
+    "brand": "adidas",
+    "name": "Control Anti-Perspirant Spray · 150 ml",
+    "category": "personal-care",
+    "sha256": "b884b3cc3a5efcfc45bd82c46fcad17f9ca08c75c80cff11bd3f2029625bcfdf",
+    "notes": [
+      "Antitranspirant mit rosa Sprühkappe.",
+      "Antiperspirant spray with a pink cap.",
+      "بخاخ مضاد للتعرّق بغطاء وردي.",
+      "Pembe kapaklı ter önleyici sprey.",
+      "Antyperspirant z różową nakrętką.",
+      "Спрей-антиперспирант с розовой крышкой."
+    ]
+  },
+  {
+    "id": "obf-03616303458973",
+    "code": "3616303458973",
+    "brand": "adidas",
+    "name": "Ice Dive Shower Gel · 400 ml",
+    "category": "personal-care",
+    "sha256": "4dab9bcfdbccb59ab5454484b0af71ab8ba05ac7f287ee0d9c2713403fecbe65",
+    "notes": [
+      "Duschgel für Körper, Haare und Gesicht.",
+      "Shower gel for body, hair and face.",
+      "جل استحمام للجسم والشعر والوجه.",
+      "Vücut, saç ve yüz için duş jeli.",
+      "Żel do ciała, włosów i twarzy.",
+      "Гель для тела, волос и лица."
+    ]
+  },
+  {
+    "id": "obf-03660005130248",
+    "code": "3660005130248",
+    "brand": "Yves Rocher",
+    "name": "Gel Douche Solide Algue Sauvage & Criste Marine · 100 g",
+    "category": "personal-care",
+    "sha256": "12fedda0675c692b634b6a2ea4ba585903d8289bf5b6ebf7f214c1e5ed719af3",
+    "notes": [
+      "Festes Duschgel mit Algen und Meerfenchel.",
+      "Solid shower gel with algae and sea fennel.",
+      "جل استحمام صلب بالطحالب والشمر البحري.",
+      "Yosunlu ve deniz rezeneli katı duş jeli.",
+      "Żel w kostce z algami i koprem morskim.",
+      "Твёрдый гель с водорослями и морским укропом."
+    ]
+  },
+  {
+    "id": "obf-03660005289595",
+    "code": "3660005289595",
+    "brand": "Yves Rocher",
+    "name": "Mangue Coriandre Bain Douche · 50 ml",
+    "category": "personal-care",
+    "sha256": "d3e2b43afe4ed7c0a1961ec43ee3dc2524587316b3291123a87ba23306a2db5a",
+    "notes": [
+      "Mango und Koriander im Reiseformat.",
+      "Travel-size mango and coriander shower gel.",
+      "جل استحمام بالمانجو والكزبرة بحجم السفر.",
+      "Seyahat boy mangolu ve kişnişli duş jeli.",
+      "Podróżny żel z mango i kolendrą.",
+      "Дорожный гель с манго и кориандром."
+    ]
+  },
+  {
+    "id": "obf-03660005299761",
+    "code": "3660005299761",
+    "brand": "Yves Rocher",
+    "name": "Vanille Bourbon Bain Douche · 50 ml",
+    "category": "personal-care",
+    "sha256": "c8f615db1365252aeefe14c16e70116f86b03f24a033c41420f80d3ac85fd2dd",
+    "notes": [
+      "Bourbon-Vanille für Bad und Dusche.",
+      "Bourbon vanilla bath and shower gel.",
+      "جل استحمام بفانيليا بوربون.",
+      "Bourbon vanilyalı duş jeli.",
+      "Żel do kąpieli z wanilią Bourbon.",
+      "Гель для ванны с ванилью Бурбон."
+    ]
+  },
+  {
+    "id": "obf-03660005306636",
+    "code": "3660005306636",
+    "brand": "Yves Rocher",
+    "name": "Nature Bois de Cèdre et Citron Vert · 75 ml",
+    "category": "fragrances",
+    "sha256": "807f39f1bd4a9a562ef5cfdf181738bfbcd06cb7f56cf83b9e59448dbe5824d9",
+    "notes": [
+      "Eau de Toilette mit Zeder und Limette.",
+      "Eau de toilette pairing cedarwood and lime.",
+      "ماء تواليت بخشب الأرز والليمون الأخضر.",
+      "Sedir ve misket limonlu tuvalet suyu.",
+      "Woda toaletowa z cedrem i limonką.",
+      "Туалетная вода с кедром и лаймом."
+    ]
+  },
+  {
+    "id": "obf-03660005367316",
+    "code": "3660005367316",
+    "brand": "Yves Rocher",
+    "name": "Bleu Végétal Gel Douche · 50 ml",
+    "category": "personal-care",
+    "sha256": "1b68486072a4fdbee680520386276f50b9cd67102ec54577093d9917d34ae80d",
+    "notes": [
+      "Duschgel im kleinen blauen Flakon.",
+      "Shower gel in a miniature blue bottle.",
+      "جل استحمام بعبوة زرقاء صغيرة.",
+      "Küçük mavi şişede duş jeli.",
+      "Żel pod prysznic w małej niebieskiej butelce.",
+      "Гель для душа в маленьком голубом флаконе."
+    ]
+  },
+  {
+    "id": "obf-03660005427256",
+    "code": "3660005427256",
+    "brand": "Yves Rocher",
+    "name": "Low Shampoo Crème Lavante Délicate · 200 ml",
+    "category": "personal-care",
+    "sha256": "1bbc51ee4c84b434fd83fd58d4f822b19ce4cdf3b3e81918f9e060b783a41e98",
+    "notes": [
+      "Nicht schäumende Haarwaschcreme.",
+      "Non-foaming hair cleansing cream.",
+      "كريم تنظيف للشعر دون رغوة.",
+      "Köpürmeyen saç temizleme kremi.",
+      "Niepieniący krem do mycia włosów.",
+      "Непенящийся крем для мытья волос."
+    ]
+  },
+  {
+    "id": "obf-03660005563152",
+    "code": "3660005563152",
+    "brand": "Yves Rocher",
+    "name": "Déodorant Senteur Coton · 50 ml",
+    "category": "personal-care",
+    "sha256": "3c61d91d86dd798546de00c04973a85bb44b851487aed2ff3c7dfd084b6ca8f7",
+    "notes": [
+      "Baumwollduft mit Malve aus der Bretagne.",
+      "Cotton scent with mallow from Brittany.",
+      "رائحة القطن مع الخبازى من بريتاني.",
+      "Bretanya ebegümeci ile pamuk kokusu.",
+      "Zapach bawełny z malwą z Bretanii.",
+      "Аромат хлопка с мальвой из Бретани."
+    ]
+  },
+  {
+    "id": "obf-03660005563718",
+    "code": "3660005563718",
+    "brand": "Yves Rocher",
+    "name": "Pureté Shampooing Purifiant · 300 ml",
+    "category": "personal-care",
+    "sha256": "68fe5461ce754d45bf03c42e390f066f89014cf6930003c65db535990a4eb4d1",
+    "notes": [
+      "Brennnesselshampoo für fettiges Haar.",
+      "Nettle shampoo for oily hair.",
+      "شامبو القراص للشعر الدهني.",
+      "Yağlı saçlara ısırgan özlü şampuan.",
+      "Szampon pokrzywowy do tłustych włosów.",
+      "Крапивный шампунь для жирных волос."
+    ]
   }
 ]

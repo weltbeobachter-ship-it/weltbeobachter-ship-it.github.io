@@ -7054,5 +7054,113 @@
     "digest": "a53a1aff0672d6a439e44ade086fccfc652d5edec94d384364ef8aed4745b223",
     "path": "art/products/a53a1aff0672d6a439e4.webp",
     "review": "original-editorial-only"
+  },
+  "obf-03614223736485": {
+    "name": "Adipure Deodorant · 200 ml",
+    "brand": "adidas",
+    "source": "7a7003fef2a42f0a153becc0b143875ee7f49fdb22efbc80b666822a6339feef",
+    "panel": 0,
+    "digest": "960e5ebf107c4d865cda6e19f11a2aa0b6c60ef854536b373821b8dc511e11c4",
+    "path": "art/products/960e5ebf107c4d865cda.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-03614271333971": {
+    "name": "L’Homme Ultime Eau de Parfum · 100 ml",
+    "brand": "Yves Saint Laurent",
+    "source": "7a7003fef2a42f0a153becc0b143875ee7f49fdb22efbc80b666822a6339feef",
+    "panel": 1,
+    "digest": "e097bab388ff74826cbf67fc1de231c411a1f4b97d4f863d5e41b13b42759ea5",
+    "path": "art/products/e097bab388ff74826cbf.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-03616303440558": {
+    "name": "Control Anti-Perspirant Spray · 150 ml",
+    "brand": "adidas",
+    "source": "7a7003fef2a42f0a153becc0b143875ee7f49fdb22efbc80b666822a6339feef",
+    "panel": 2,
+    "digest": "6cbc74a472763050949facfc75abe0ac6db6d69c08a1bb2603c4023262caa3e7",
+    "path": "art/products/6cbc74a472763050949f.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-03616303458973": {
+    "name": "Ice Dive Shower Gel · 400 ml",
+    "brand": "adidas",
+    "source": "7a7003fef2a42f0a153becc0b143875ee7f49fdb22efbc80b666822a6339feef",
+    "panel": 3,
+    "digest": "dbdedaccfed7109820fd6a87ad0b5bef506954d6e8644759bd23e39098fb85fc",
+    "path": "art/products/dbdedaccfed7109820fd.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-03660005130248": {
+    "name": "Gel Douche Solide Algue Sauvage & Criste Marine · 100 g",
+    "brand": "Yves Rocher",
+    "source": "5208a0a5834c1497517dc0f3bf6c68fcc6ab6c8ce6e05cecba49fd1a34c6618a",
+    "panel": 0,
+    "digest": "3e9e9afeec7f19653bc87136ac29a0faba8c816a5cf930a565406bbff85ec370",
+    "path": "art/products/3e9e9afeec7f19653bc8.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-03660005289595": {
+    "name": "Mangue Coriandre Bain Douche · 50 ml",
+    "brand": "Yves Rocher",
+    "source": "5208a0a5834c1497517dc0f3bf6c68fcc6ab6c8ce6e05cecba49fd1a34c6618a",
+    "panel": 1,
+    "digest": "cff99a539a91448b7766102328d76131e7bc5207e67e8c718bae407593e7504e",
+    "path": "art/products/cff99a539a91448b7766.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-03660005299761": {
+    "name": "Vanille Bourbon Bain Douche · 50 ml",
+    "brand": "Yves Rocher",
+    "source": "5208a0a5834c1497517dc0f3bf6c68fcc6ab6c8ce6e05cecba49fd1a34c6618a",
+    "panel": 2,
+    "digest": "210492307a875a3e98dc560f5878d01790a8c15feb6e103ea4b38b52d0bed986",
+    "path": "art/products/210492307a875a3e98dc.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-03660005306636": {
+    "name": "Nature Bois de Cèdre et Citron Vert · 75 ml",
+    "brand": "Yves Rocher",
+    "source": "5208a0a5834c1497517dc0f3bf6c68fcc6ab6c8ce6e05cecba49fd1a34c6618a",
+    "panel": 3,
+    "digest": "74b0c94d18f46dea9988a3d86f4d0d28547f8d860ebd189b1813d512df7e69f6",
+    "path": "art/products/74b0c94d18f46dea9988.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-03660005367316": {
+    "name": "Bleu Végétal Gel Douche · 50 ml",
+    "brand": "Yves Rocher",
+    "source": "0162be39ad9725944c55095bff336c4f35aecde0c414218ae597327448836cd4",
+    "panel": 0,
+    "digest": "584afda405f88accc71fccff40d9fdaffb0dc027e17904d9bf42d477edcc4f75",
+    "path": "art/products/584afda405f88accc71f.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-03660005427256": {
+    "name": "Low Shampoo Crème Lavante Délicate · 200 ml",
+    "brand": "Yves Rocher",
+    "source": "0162be39ad9725944c55095bff336c4f35aecde0c414218ae597327448836cd4",
+    "panel": 1,
+    "digest": "7fff08536fcf756537e3fd00cbf528d431f0c18f760a1fe3a6aaf0bd4864b71e",
+    "path": "art/products/7fff08536fcf756537e3.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-03660005563152": {
+    "name": "Déodorant Senteur Coton · 50 ml",
+    "brand": "Yves Rocher",
+    "source": "0162be39ad9725944c55095bff336c4f35aecde0c414218ae597327448836cd4",
+    "panel": 2,
+    "digest": "13223c1315030f6f155ffe58f7712377d919958b05f49ce513ce561b52804f8e",
+    "path": "art/products/13223c1315030f6f155f.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-03660005563718": {
+    "name": "Pureté Shampooing Purifiant · 300 ml",
+    "brand": "Yves Rocher",
+    "source": "0162be39ad9725944c55095bff336c4f35aecde0c414218ae597327448836cd4",
+    "panel": 3,
+    "digest": "f67f62b3fe42243de3e75cc59ee33436c287b66db75eb76666ef957728c4748c",
+    "path": "art/products/f67f62b3fe42243de3e7.webp",
+    "review": "original-editorial-only"
   }
 }
