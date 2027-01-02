@@ -3790,5 +3790,197 @@ export const extra=[
       "Osobna odżywka do normalnych włosów.",
       "Отдельный кондиционер для нормальных волос."
     ]
+  },
+  {
+    "id": "obf-04015600862459",
+    "code": "4015600862459",
+    "brand": "Old Spice",
+    "name": "Wolfthorn Roll-On · 50 ml",
+    "category": "personal-care",
+    "sha256": "6e503e3377afe10af6d204e59de593777160875b301ffd9d772106b6d8369525",
+    "notes": [
+      "Wolfthorn als Antitranspirant-Roller.",
+      "Wolfthorn roll-on antiperspirant.",
+      "مضاد تعرّق وولفثورن دوار.",
+      "Wolfthorn ter önleyici roll-on.",
+      "Antyperspirant Wolfthorn w kulce.",
+      "Роликовый антиперспирант Wolfthorn."
+    ]
+  },
+  {
+    "id": "obf-04015600862640",
+    "code": "4015600862640",
+    "brand": "Old Spice",
+    "name": "Bearglove Deodorant Stick · 50 ml",
+    "category": "personal-care",
+    "sha256": "b7746645a257f6c480e691db7344e1e9422f773553782f9953f6b6f7636918dc",
+    "notes": [
+      "Festes Deo im roten Stick.",
+      "Solid deodorant in a red stick.",
+      "مزيل عرق صلب بعبوة حمراء.",
+      "Kırmızı kutuda katı deodorant.",
+      "Dezodorant w czerwonym sztyfcie.",
+      "Твёрдый дезодорант в красном стике."
+    ]
+  },
+  {
+    "id": "obf-04015600869236",
+    "code": "4015600869236",
+    "brand": "Old Spice",
+    "name": "Danger Time Shower Gel · 250 ml",
+    "category": "personal-care",
+    "sha256": "3906ab71da0777462e6ba76d0b968899d77ca46029416506ca78328a0e289e35",
+    "notes": [
+      "Duschgel mit grünem Strahlenmotiv.",
+      "Shower gel with a green sunburst label.",
+      "جل استحمام بملصق أشعة خضراء.",
+      "Yeşil ışın desenli duş jeli.",
+      "Żel z motywem zielonych promieni.",
+      "Гель с зелёными лучами на этикетке."
+    ]
+  },
+  {
+    "id": "obf-04015600917876",
+    "code": "4015600917876",
+    "brand": "Aussie",
+    "name": "3 Minute Miracle Shine · 250 ml",
+    "category": "personal-care",
+    "sha256": "a796bea1907d7c1e7fc2711616407377ef886908f8b6f29d015f0d210484d128",
+    "notes": [
+      "Intensivkur für glanzloses Haar.",
+      "Intensive treatment for dull hair.",
+      "عناية مكثفة للشعر الباهت.",
+      "Mat saçlar için yoğun bakım.",
+      "Intensywna pielęgnacja matowych włosów.",
+      "Интенсивный уход для тусклых волос."
+    ]
+  },
+  {
+    "id": "obf-04021457602667",
+    "code": "4021457602667",
+    "brand": "lavera",
+    "name": "Anti-Schuppen Shampoo · 200 ml",
+    "category": "personal-care",
+    "sha256": "399dcac0fbf99ff844aafe9f28a2211c08d4da6c46d177fef0402eb02e1d189a",
+    "notes": [
+      "Kornblume und Salbei bei Schuppen.",
+      "Cornflower and sage anti-dandruff shampoo.",
+      "شامبو ضد القشرة بالقنطريون والميرمية.",
+      "Peygamber çiçekli ve adaçaylı şampuan.",
+      "Szampon z chabrem i szałwią.",
+      "Шампунь с васильком и шалфеем."
+    ]
+  },
+  {
+    "id": "obf-04021457606641",
+    "code": "4021457606641",
+    "brand": "lavera",
+    "name": "Anti-Fett Shampoo · 200 ml",
+    "category": "personal-care",
+    "sha256": "8d1a8138131b5e3d2c28779da775f4b0ac3c760661ee7fe131bb73e1cef35aee",
+    "notes": [
+      "Für schnell nachfettendes Haar.",
+      "For hair that becomes oily quickly.",
+      "للشعر الذي يصبح دهنياً بسرعة.",
+      "Çabuk yağlanan saçlar için.",
+      "Do szybko przetłuszczających się włosów.",
+      "Для быстро жирнеющих волос."
+    ]
+  },
+  {
+    "id": "obf-04021457606658",
+    "code": "4021457606658",
+    "brand": "lavera",
+    "name": "Sensitiv Shampoo · 200 ml",
+    "category": "personal-care",
+    "sha256": "375089d1abb45c6d7c2e8c10bc093dad51e1bd142c186a3f4e7c45e09eaa1ce4",
+    "notes": [
+      "Für empfindliche Kopfhaut.",
+      "For sensitive scalps.",
+      "لفروة الرأس الحساسة.",
+      "Hassas saç derisi için.",
+      "Do wrażliwej skóry głowy.",
+      "Для чувствительной кожи головы."
+    ]
+  },
+  {
+    "id": "obf-04021457606672",
+    "code": "4021457606672",
+    "brand": "lavera",
+    "name": "Volumen Shampoo · 200 ml",
+    "category": "personal-care",
+    "sha256": "43a3d72e52d4b847b278ad95fa7ed669b38695bfa24163543a1ccb409f73863b",
+    "notes": [
+      "Für feines Haar ohne Volumen.",
+      "For fine hair lacking volume.",
+      "للشعر الرفيع الذي يفتقر للكثافة.",
+      "Hacimsiz ince saçlar için.",
+      "Do cienkich włosów bez objętości.",
+      "Для тонких волос без объёма."
+    ]
+  },
+  {
+    "id": "obf-04021457606689",
+    "code": "4021457606689",
+    "brand": "lavera",
+    "name": "Color Glanz Shampoo · 200 ml",
+    "category": "personal-care",
+    "sha256": "940af7bf76fa14c14822316355e9fcd5cf5d2314a56713ebf6fb14e816052902",
+    "notes": [
+      "Shampoo für gefärbtes Haar.",
+      "Shampoo for colour-treated hair.",
+      "شامبو للشعر المصبوغ.",
+      "Boyalı saçlar için şampuan.",
+      "Szampon do włosów farbowanych.",
+      "Шампунь для окрашенных волос."
+    ]
+  },
+  {
+    "id": "obf-04021457606726",
+    "code": "4021457606726",
+    "brand": "lavera",
+    "name": "Repair Pflege Haarkur · 125 ml",
+    "category": "personal-care",
+    "sha256": "2bc5ce6575c8c1805136b669ddd1ec4536ec0d94677992f0841bf2836d7f1eb8",
+    "notes": [
+      "Haarkur für trockenes, strapaziertes Haar.",
+      "Hair mask for dry and damaged hair.",
+      "قناع للشعر الجاف والتالف.",
+      "Kuru ve yıpranmış saç maskesi.",
+      "Maska do suchych i zniszczonych włosów.",
+      "Маска для сухих и повреждённых волос."
+    ]
+  },
+  {
+    "id": "obf-04021457614219",
+    "code": "4021457614219",
+    "brand": "lavera",
+    "name": "Basis Sensitiv Soin & Brillance · 200 ml",
+    "category": "personal-care",
+    "sha256": "2326202afaba2883a6df96691752caeb5d7ae01f27b831b09d904cd0f1e89458",
+    "notes": [
+      "Avocado und Weizen für normales Haar.",
+      "Avocado and wheat shampoo for normal hair.",
+      "شامبو بالأفوكادو والقمح للشعر العادي.",
+      "Normal saçlar için avokado ve buğdaylı şampuan.",
+      "Szampon z awokado i pszenicą do normalnych włosów.",
+      "Шампунь с авокадо и пшеницей для нормальных волос."
+    ]
+  },
+  {
+    "id": "obf-04021457615278",
+    "code": "4021457615278",
+    "brand": "lavera",
+    "name": "Sun Sensitiv Sun Cream SPF 30 · 75 ml",
+    "category": "beauty-skincare",
+    "sha256": "5886b1966c52262d0a2ad86b3ff79297ede94aa291360293914caa662ab01427",
+    "notes": [
+      "Mineralische Sonnencreme LSF 30.",
+      "Mineral sunscreen SPF 30.",
+      "واقي شمس معدني بمعامل ٣٠.",
+      "SPF 30 mineral güneş kremi.",
+      "Mineralny krem SPF 30.",
+      "Минеральный крем SPF 30."
+    ]
   }
 ]

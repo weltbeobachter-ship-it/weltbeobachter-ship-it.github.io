@@ -7747,5 +7747,113 @@
     "digest": "82f9f6345afca9d9feff7f0dd517b5b36893365188fbe35958bcdb1a0236735e",
     "path": "art/products/82f9f6345afca9d9feff.webp",
     "review": "original-editorial-only"
+  },
+  "obf-04015600862459": {
+    "name": "Wolfthorn Roll-On · 50 ml",
+    "brand": "Old Spice",
+    "source": "dede53ef0bfb40128a16856018166988aac141eb9318bad7aa21eb7990bc71ff",
+    "panel": 0,
+    "digest": "bd8fbf3e2ef58e4427f6b2ffee2601fbc0da5fd191dbdc137ca42ce7266bb96c",
+    "path": "art/products/bd8fbf3e2ef58e4427f6.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-04015600862640": {
+    "name": "Bearglove Deodorant Stick · 50 ml",
+    "brand": "Old Spice",
+    "source": "dede53ef0bfb40128a16856018166988aac141eb9318bad7aa21eb7990bc71ff",
+    "panel": 1,
+    "digest": "806783135362dfc0aa7a6927ae89589f1d42b1cfe6508c323345d4b8d3919f2a",
+    "path": "art/products/806783135362dfc0aa7a.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-04015600869236": {
+    "name": "Danger Time Shower Gel · 250 ml",
+    "brand": "Old Spice",
+    "source": "dede53ef0bfb40128a16856018166988aac141eb9318bad7aa21eb7990bc71ff",
+    "panel": 2,
+    "digest": "779e82a78df17538b5db8233b05057c116213c1f0976ce9a4602659fa2149a64",
+    "path": "art/products/779e82a78df17538b5db.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-04015600917876": {
+    "name": "3 Minute Miracle Shine · 250 ml",
+    "brand": "Aussie",
+    "source": "dede53ef0bfb40128a16856018166988aac141eb9318bad7aa21eb7990bc71ff",
+    "panel": 3,
+    "digest": "67d41dd2ab3e07b1e57d610a09e6cd299ebdfc2d357fa8c32efb2de36547b692",
+    "path": "art/products/67d41dd2ab3e07b1e57d.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-04021457602667": {
+    "name": "Anti-Schuppen Shampoo · 200 ml",
+    "brand": "lavera",
+    "source": "c7e3dbd5c32c289f26f847664bf60c9727022bd250a1910680e01bf37c8fe86a",
+    "panel": 0,
+    "digest": "fe54f91261636588af08ddca94c3840fcc254df30bdab012213b8b627863965a",
+    "path": "art/products/fe54f91261636588af08.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-04021457606641": {
+    "name": "Anti-Fett Shampoo · 200 ml",
+    "brand": "lavera",
+    "source": "c7e3dbd5c32c289f26f847664bf60c9727022bd250a1910680e01bf37c8fe86a",
+    "panel": 1,
+    "digest": "075456d70edb27d4c21794d670fe037934220fc7e32ff5817547eb716377ed63",
+    "path": "art/products/075456d70edb27d4c217.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-04021457606658": {
+    "name": "Sensitiv Shampoo · 200 ml",
+    "brand": "lavera",
+    "source": "c7e3dbd5c32c289f26f847664bf60c9727022bd250a1910680e01bf37c8fe86a",
+    "panel": 2,
+    "digest": "012e488e24d809ae258431bd92d92f927e6248084d6a67a99b340452902c21d0",
+    "path": "art/products/012e488e24d809ae2584.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-04021457606672": {
+    "name": "Volumen Shampoo · 200 ml",
+    "brand": "lavera",
+    "source": "c7e3dbd5c32c289f26f847664bf60c9727022bd250a1910680e01bf37c8fe86a",
+    "panel": 3,
+    "digest": "408ccc2247e3cae779e56e8429a3ed73389a602093381d06756420c742e15064",
+    "path": "art/products/408ccc2247e3cae779e5.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-04021457606689": {
+    "name": "Color Glanz Shampoo · 200 ml",
+    "brand": "lavera",
+    "source": "fffd424dde5ba51b805488d0e041593062cb741ee7290a763f5b448ec50ba110",
+    "panel": 0,
+    "digest": "ae0dfdd5d8418e54d618bf69f0e295d6517c6671c3905870220bfd66f5ef9074",
+    "path": "art/products/ae0dfdd5d8418e54d618.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-04021457606726": {
+    "name": "Repair Pflege Haarkur · 125 ml",
+    "brand": "lavera",
+    "source": "fffd424dde5ba51b805488d0e041593062cb741ee7290a763f5b448ec50ba110",
+    "panel": 1,
+    "digest": "40f171cb25b93d534a0d6f41dcc8cd23f1d02349752d89d63ac548a661eb1784",
+    "path": "art/products/40f171cb25b93d534a0d.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-04021457614219": {
+    "name": "Basis Sensitiv Soin & Brillance · 200 ml",
+    "brand": "lavera",
+    "source": "fffd424dde5ba51b805488d0e041593062cb741ee7290a763f5b448ec50ba110",
+    "panel": 2,
+    "digest": "7b0a297a4628cf506b16f4a4796c5843d777ab4bf9fece5c0117570c4983f674",
+    "path": "art/products/7b0a297a4628cf506b16.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-04021457615278": {
+    "name": "Sun Sensitiv Sun Cream SPF 30 · 75 ml",
+    "brand": "lavera",
+    "source": "fffd424dde5ba51b805488d0e041593062cb741ee7290a763f5b448ec50ba110",
+    "panel": 3,
+    "digest": "0f5df74b09f99995d97074d60456da6712d412720d2a70d8b839c3a4064df385",
+    "path": "art/products/0f5df74b09f99995d970.webp",
+    "review": "original-editorial-only"
   }
 }
