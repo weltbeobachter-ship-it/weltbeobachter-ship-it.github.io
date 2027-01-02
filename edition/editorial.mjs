@@ -1694,5 +1694,309 @@ export const extra=[
       "Żel pod prysznic z aloesem i wodą z kwiatów pomarańczy.",
       "Гель для душа с алоэ и водой из цветков апельсина."
     ]
+  },
+  {
+    "id": "obf-03574661239279",
+    "code": "3574661239279",
+    "brand": "Neutrogena",
+    "name": "Visibly Clear Correct & Perfect CC Crème Claire · 50 ml",
+    "category": "makeup",
+    "sha256": "651253955f2c40504b987bff674f6672c4b93a069c0f8f881373d9c40af9977c",
+    "notes": [
+      "CC-Creme im hellen Farbton.",
+      "CC cream in the light shade.",
+      "كريم سي سي بالدرجة الفاتحة.",
+      "Açık tonlu CC krem.",
+      "Krem CC w jasnym odcieniu.",
+      "CC-крем светлого оттенка."
+    ]
+  },
+  {
+    "id": "obf-03574661254463",
+    "code": "3574661254463",
+    "brand": "Le Petit Marseillais",
+    "name": "Gel Douche Extra Doux Sel Marin · 250 ml",
+    "category": "personal-care",
+    "sha256": "2dc30c90369d532e7016d157ba2d0abe4ab10940ab3094c9c2f288a27027c8fa",
+    "notes": [
+      "Duschgel mit Meersalz.",
+      "Sea salt shower gel.",
+      "جل استحمام بملح البحر.",
+      "Deniz tuzlu duş jeli.",
+      "Żel pod prysznic z solą morską.",
+      "Гель для душа с морской солью."
+    ]
+  },
+  {
+    "id": "obf-03574661347424",
+    "code": "3574661347424",
+    "brand": "Le Petit Marseillais",
+    "name": "Lait de Vanille Douche Crème Extra Doux · 250 ml",
+    "category": "personal-care",
+    "sha256": "e80ae65d80ba90e829d2478376101609e5140bef2f604505bc783b9613f5269f",
+    "notes": [
+      "Duschcreme mit Vanillemilch.",
+      "Vanilla milk shower cream.",
+      "كريم استحمام بحليب الفانيليا.",
+      "Vanilya sütlü duş kremi.",
+      "Krem pod prysznic z mleczkiem waniliowym.",
+      "Крем для душа с ванильным молочком."
+    ]
+  },
+  {
+    "id": "obf-03574661549668",
+    "code": "3574661549668",
+    "brand": "Le Petit Marseillais",
+    "name": "Pêche Blanche Bio & Nectarine Bio · 650 ml",
+    "category": "personal-care",
+    "sha256": "7eae04838c19a06403ab92296acfe71a0cec8d0ad8ef6304f69646610de2ef93",
+    "notes": [
+      "Duschbad mit weißem Pfirsich und Nektarine.",
+      "White peach and nectarine bath and shower gel.",
+      "جل استحمام بالخوخ الأبيض والنكتارين.",
+      "Beyaz şeftali ve nektarinli duş jeli.",
+      "Żel z białą brzoskwinią i nektarynką.",
+      "Гель с белым персиком и нектарином."
+    ]
+  },
+  {
+    "id": "obf-03574661578422",
+    "code": "3574661578422",
+    "brand": "Le Petit Marseillais",
+    "name": "Douche Crème Lait d’Amande Douce · 250 ml",
+    "category": "personal-care",
+    "sha256": "b6f8c9dff1887ece2957b5a35c3e877f95719293ca8fb6290bb8c3dd80284dbf",
+    "notes": [
+      "Duschcreme mit süßer Mandelmilch.",
+      "Sweet almond milk shower cream.",
+      "كريم استحمام بحليب اللوز الحلو.",
+      "Tatlı badem sütlü duş kremi.",
+      "Krem pod prysznic z mleczkiem ze słodkich migdałów.",
+      "Крем для душа с молочком сладкого миндаля."
+    ]
+  },
+  {
+    "id": "obf-03574661593951",
+    "code": "3574661593951",
+    "brand": "Le Petit Marseillais",
+    "name": "Force & Éclat Pomme & Olivier Bio · 250 ml",
+    "category": "personal-care",
+    "sha256": "c815c209a7384b34f3b117b31303cc3be0c39c401f1f4dfcdaa9885eac1de61b",
+    "notes": [
+      "Silikonfreies Shampoo für alle Haartypen.",
+      "Silicone-free shampoo for all hair types.",
+      "شامبو خالٍ من السيليكون لجميع أنواع الشعر.",
+      "Tüm saçlar için silikonsuz şampuan.",
+      "Szampon bez silikonów do każdego rodzaju włosów.",
+      "Шампунь без силиконов для всех типов волос."
+    ]
+  },
+  {
+    "id": "obf-03574661662411",
+    "code": "3574661662411",
+    "brand": "Neutrogena",
+    "name": "Deep Moisture Hypoallergenic Body Lotion · 400 ml",
+    "category": "personal-care",
+    "sha256": "c0d77066374b73bc23a13c2344b9aa5e20307a9ee3364306fa4641c2d9ddd486",
+    "notes": [
+      "Parfümfreie Körperlotion für trockene Haut.",
+      "Fragrance-free body lotion for dry skin.",
+      "لوشن جسم بلا عطر للبشرة الجافة.",
+      "Kuru ciltler için parfümsüz vücut losyonu.",
+      "Bezzapachowy balsam do suchej skóry.",
+      "Лосьон без отдушки для сухой кожи."
+    ]
+  },
+  {
+    "id": "obf-03574661619576",
+    "code": "3574661619576",
+    "brand": "Neutrogena",
+    "name": "T/Gel Sensitive Scalp Shampoo · 150 ml",
+    "category": "personal-care",
+    "sha256": "5c7adf814ca9887d4faa650d9149000fe359f103efc466cb009097ce019f5e37",
+    "notes": [
+      "Anti-Schuppen-Shampoo für empfindliche Kopfhaut.",
+      "Anti-dandruff shampoo for sensitive scalps.",
+      "شامبو مضاد للقشرة لفروة الرأس الحساسة.",
+      "Hassas saç derisi için kepek karşıtı şampuan.",
+      "Szampon przeciwłupieżowy do wrażliwej skóry głowy.",
+      "Шампунь против перхоти для чувствительной кожи головы."
+    ]
+  },
+  {
+    "id": "obf-03574661686509",
+    "code": "3574661686509",
+    "brand": "Neutrogena",
+    "name": "Norveç Formülü El Kremi Konsantre Parfümsüz · 75 ml",
+    "category": "personal-care",
+    "sha256": "7f064bc39b06e148308ca37d649cc918bc059bc8d5688bc83847b91ab0006b32",
+    "notes": [
+      "Konzentrierte Handcreme ohne Duftstoffe.",
+      "Concentrated fragrance-free hand cream.",
+      "كريم يدين مركز خالٍ من العطر.",
+      "Parfümsüz konsantre el kremi.",
+      "Skoncentrowany krem do rąk bez zapachu.",
+      "Концентрированный крем для рук без отдушки."
+    ]
+  },
+  {
+    "id": "obf-03574661687032",
+    "code": "3574661687032",
+    "brand": "Neutrogena",
+    "name": "Norwegian Formula Hand & Nail · 75 ml",
+    "category": "personal-care",
+    "sha256": "517d8328849c59d949b06dd35175ec3f7046c9f3b11bb3b7a5e5b2b4e894df3f",
+    "notes": [
+      "Hand- und Nagelcreme mit Glycerin und Vitamin E.",
+      "Hand and nail cream with glycerin and vitamin E.",
+      "كريم لليدين والأظافر بالغليسرين وفيتامين هـ.",
+      "Gliserin ve E vitaminli el ve tırnak kremi.",
+      "Krem do rąk i paznokci z gliceryną i witaminą E.",
+      "Крем для рук и ногтей с глицерином и витамином Е."
+    ]
+  },
+  {
+    "id": "obf-03574661699493",
+    "code": "3574661699493",
+    "brand": "Le Petit Marseillais",
+    "name": "Gel Douche Extra Doux Fleur de Tiaré · 250 ml",
+    "category": "personal-care",
+    "sha256": "88e97dc88c504f5d1c53a990c74a204fff7248088679f779f642735e85c7670e",
+    "notes": [
+      "Duschgel mit Tiaréblütenduft.",
+      "Tiaré blossom scented shower gel.",
+      "جل استحمام بعطر زهرة التياري.",
+      "Tiare çiçeği kokulu duş jeli.",
+      "Żel pod prysznic o zapachu kwiatu tiare.",
+      "Гель для душа с ароматом цветка тиаре."
+    ]
+  },
+  {
+    "id": "obf-03574661823522",
+    "code": "3574661823522",
+    "brand": "Le Petit Marseillais",
+    "name": "Crème au Lait Peaux Très Sèches · 360 ml",
+    "category": "personal-care",
+    "sha256": "0662349adda2eb9c5b10a5073f8d018bf959ccee12ae23243eac9c5d81e8fc92",
+    "notes": [
+      "Milchcreme für Gesicht, Hände und Körper.",
+      "Milk cream for face, hands and body.",
+      "كريم بالحليب للوجه واليدين والجسم.",
+      "Yüz, el ve vücut için süt kremi.",
+      "Krem mleczny do twarzy, dłoni i ciała.",
+      "Молочный крем для лица, рук и тела."
+    ]
+  },
+  {
+    "id": "obf-03574661875255",
+    "code": "3574661875255",
+    "brand": "Neutrogena",
+    "name": "Ultra Sheer Oil Control LSF 50+ · 50 ml",
+    "category": "beauty-skincare",
+    "sha256": "61e3bb6a4c423700bc1d3517877937239d1e87eccf61a1b335f32314b7d9af57",
+    "notes": [
+      "Sonnenschutzfluid mit Niacinamid.",
+      "SPF 50+ sunscreen fluid with niacinamide.",
+      "واقي شمس سائل بالنياسيناميد بمعامل حماية ٥٠+.",
+      "Niasinamidli SPF 50+ güneş sıvısı.",
+      "Fluid z niacynamidem i filtrem SPF 50+.",
+      "Солнцезащитный флюид с ниацинамидом SPF 50+."
+    ]
+  },
+  {
+    "id": "obf-03596202568372",
+    "code": "3596202568372",
+    "brand": "Weleda",
+    "name": "Arnica Gel Douche Sport · 200 ml",
+    "category": "personal-care",
+    "sha256": "413337d80b9b44fbce6116fdd1d2f6b6f9577f937e9d337e82d36f0769493a0a",
+    "notes": [
+      "Arnika-Duschgel für die Dusche nach dem Sport.",
+      "Arnica shower gel for after sport.",
+      "جل استحمام بالأرنيكا لما بعد الرياضة.",
+      "Spor sonrası için arnikalı duş jeli.",
+      "Żel pod prysznic z arniką po treningu.",
+      "Гель для душа с арникой после спорта."
+    ]
+  },
+  {
+    "id": "obf-03596205108063",
+    "code": "3596205108063",
+    "brand": "Weleda",
+    "name": "Bouleau Crème de Douche Gommante · 150 ml",
+    "category": "personal-care",
+    "sha256": "02564ddfdc56ab1f6e102a2c700c4b0d1d998f92c0cd606ab60974e3a1417346",
+    "notes": [
+      "Birkenpeeling mit Wachsperlen.",
+      "Birch shower scrub with wax beads.",
+      "مقشر استحمام بالبتولا وحبيبات الشمع.",
+      "Balmumu tanecikli huş ağacı peelingi.",
+      "Brzozowy peeling z drobinkami wosku.",
+      "Берёзовый скраб с гранулами воска."
+    ]
+  },
+  {
+    "id": "obf-03596205152127",
+    "code": "3596205152127",
+    "brand": "Weleda",
+    "name": "Blé Shampooing Équilibrant · 190 ml",
+    "category": "personal-care",
+    "sha256": "8138bd7f5fb19fddd821a958b2d23f056e24563aef13b3afc4fe843f79c81b48",
+    "notes": [
+      "Weizenshampoo für schuppige Kopfhaut.",
+      "Wheat shampoo for flaky scalps.",
+      "شامبو القمح لفروة الرأس المعرضة للقشرة.",
+      "Kepekli saç derisi için buğdaylı şampuan.",
+      "Szampon pszeniczny do skóry głowy z łupieżem.",
+      "Пшеничный шампунь для кожи головы с перхотью."
+    ]
+  },
+  {
+    "id": "obf-03596205152158",
+    "code": "3596205152158",
+    "brand": "Weleda",
+    "name": "Avoine Shampooing Régénérant · 190 ml",
+    "category": "personal-care",
+    "sha256": "0a5cd2075996f995169161064fd789e967459557b24b11bdc26b73b9f6984f7f",
+    "notes": [
+      "Hafershampoo für trockenes Haar.",
+      "Oat shampoo for dry hair.",
+      "شامبو الشوفان للشعر الجاف.",
+      "Kuru saçlar için yulaflı şampuan.",
+      "Szampon owsiany do suchych włosów.",
+      "Овсяный шампунь для сухих волос."
+    ]
+  },
+  {
+    "id": "obf-03600522107781",
+    "code": "3600522107781",
+    "brand": "L'Oréal Paris",
+    "name": "Men Expert Carbon Protect · 50 ml",
+    "category": "personal-care",
+    "sha256": "89deb9e9a5cfa3b0d578599e28afe17e3129cf8b1ffc7325c537eca7c992dbfd",
+    "notes": [
+      "Antitranspirant im schwarzen Roll-on.",
+      "Antiperspirant in a black roll-on bottle.",
+      "مضاد تعرّق بعبوة سوداء ذات كرة دوارة.",
+      "Siyah şişede ter önleyici roll-on.",
+      "Antyperspirant w czarnej butelce z kulką.",
+      "Шариковый антиперспирант в чёрном флаконе."
+    ]
+  },
+  {
+    "id": "obf-03600522372554",
+    "code": "3600522372554",
+    "brand": "L'Oréal Paris",
+    "name": "Men Expert Shirt Protect · 50 ml",
+    "category": "personal-care",
+    "sha256": "f0fadc583e659acd7b0af1560437f83ebb62b6eb7528395cf9c3aaf3468c0901",
+    "notes": [
+      "Roll-on mit extragroßer Kugel.",
+      "Shirt Protect roll-on with an extra-large ball.",
+      "مضاد تعرّق بكرة كبيرة لتوزيع المستحضر.",
+      "Ekstra büyük bilyeli roll-on.",
+      "Antyperspirant z powiększoną kulką.",
+      "Антиперспирант с увеличенным роликом."
+    ]
   }
 ]
