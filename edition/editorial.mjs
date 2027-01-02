@@ -1998,5 +1998,69 @@ export const extra=[
       "Antyperspirant z powiększoną kulką.",
       "Антиперспирант с увеличенным роликом."
     ]
+  },
+  {
+    "id": "obf-03600522459552",
+    "code": "3600522459552",
+    "brand": "L'Oréal Paris",
+    "name": "Color Riche Extraordinaire 204 · 6 ml",
+    "category": "makeup",
+    "sha256": "ef0566101b97acdc9fe819dbb3f8256b62c1a4ed641f0d9d00541c15fb6efe7d",
+    "notes": [
+      "Lippenlack in Farbton 204.",
+      "Lip lacquer in shade 204.",
+      "طلاء شفاه بدرجة ٢٠٤.",
+      "204 numaralı dudak lakı.",
+      "Lakier do ust w odcieniu 204.",
+      "Лак для губ оттенка 204."
+    ]
+  },
+  {
+    "id": "obf-03600522632573",
+    "code": "3600522632573",
+    "brand": "L'Oréal Paris",
+    "name": "Men Expert Heat Protect · 150 ml",
+    "category": "personal-care",
+    "sha256": "17b76d7f8f7b86594f29f885e5612e471499452c86f147e63aa49a0212d75926",
+    "notes": [
+      "Antitranspirant als Spray.",
+      "Heat Protect antiperspirant spray.",
+      "بخاخ مضاد للتعرّق من مجموعة هيت بروتكت.",
+      "Ter önleyici sprey.",
+      "Antyperspirant w sprayu.",
+      "Антиперспирант в спрее."
+    ]
+  },
+  {
+    "id": "obf-03600523289851",
+    "code": "3600523289851",
+    "brand": "L'Oréal Paris",
+    "name": "Elvital Fibralogy · 300 ml",
+    "category": "personal-care",
+    "sha256": "6f49c53b994b5b31f368726864cf3b290d3796b29b24ab36f63e17dbc885cb0f",
+    "notes": [
+      "Shampoo für feines Haar.",
+      "Shampoo for fine hair.",
+      "شامبو للشعر الرفيع.",
+      "İnce telli saçlar için şampuan.",
+      "Szampon do cienkich włosów.",
+      "Шампунь для тонких волос."
+    ]
+  },
+  {
+    "id": "obf-03600523461103",
+    "code": "3600523461103",
+    "brand": "L'Oréal Paris",
+    "name": "Eau Biphase Micellaire · 400 ml",
+    "category": "beauty-skincare",
+    "sha256": "2016a9c3632a71bdbdb445b8e3df63441cd4a765b493cfdf7b33c6613ba2ddd4",
+    "notes": [
+      "Zweiphasiges Mizellenwasser.",
+      "Two-phase micellar water.",
+      "ماء ميسيلار ثنائي الطور.",
+      "Çift fazlı misel su.",
+      "Dwufazowy płyn micelarny.",
+      "Двухфазная мицеллярная вода."
+    ]
   }
 ]

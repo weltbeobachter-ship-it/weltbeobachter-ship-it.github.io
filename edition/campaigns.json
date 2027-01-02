@@ -6739,5 +6739,41 @@
     "digest": "2f7d4d3cee16d5eb51b8ac45c09ba45a88a5870b0e6932e0f4be7de373f25e5e",
     "path": "art/products/2f7d4d3cee16d5eb51b8.webp",
     "review": "original-editorial-only"
+  },
+  "obf-03600522459552": {
+    "name": "Color Riche Extraordinaire 204 · 6 ml",
+    "brand": "L'Oréal Paris",
+    "source": "7f3fcab9d349fe36d8212343fff917f2c83156c44d3362aa380ff4f7c9ef6e23",
+    "panel": 0,
+    "digest": "b178acaf3bde36b797d273b7e51dc138ff1d77be9ea3807e57243a7746370165",
+    "path": "art/products/b178acaf3bde36b797d2.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-03600522632573": {
+    "name": "Men Expert Heat Protect · 150 ml",
+    "brand": "L'Oréal Paris",
+    "source": "7f3fcab9d349fe36d8212343fff917f2c83156c44d3362aa380ff4f7c9ef6e23",
+    "panel": 1,
+    "digest": "e0369e037a560950d8b69b2d5802f51150a9e52d3f99f4ae024562de19ebd313",
+    "path": "art/products/e0369e037a560950d8b6.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-03600523289851": {
+    "name": "Elvital Fibralogy · 300 ml",
+    "brand": "L'Oréal Paris",
+    "source": "7f3fcab9d349fe36d8212343fff917f2c83156c44d3362aa380ff4f7c9ef6e23",
+    "panel": 2,
+    "digest": "8ab23cc850db41f0d8fa5a5e44f28dbf7d6057ae30f3aa80d5a809365474e545",
+    "path": "art/products/8ab23cc850db41f0d8fa.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-03600523461103": {
+    "name": "Eau Biphase Micellaire · 400 ml",
+    "brand": "L'Oréal Paris",
+    "source": "7f3fcab9d349fe36d8212343fff917f2c83156c44d3362aa380ff4f7c9ef6e23",
+    "panel": 3,
+    "digest": "4562e60ee79f3dee4911b5950472b80f3f5e5a1fe089f3be76582aa85a145907",
+    "path": "art/products/4562e60ee79f3dee4911.webp",
+    "review": "original-editorial-only"
   }
 }
