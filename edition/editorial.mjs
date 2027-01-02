@@ -510,5 +510,197 @@ export const extra=[
       "Balsam z olejem z awokado i pantenolem.",
       "Лосьон для тела с маслом авокадо и пантенолом."
     ]
+  },
+  {
+    "id": "obf-00000020317225",
+    "code": "20317225",
+    "brand": "Cien",
+    "name": "Gel Douche Pour Homme · 300 ml",
+    "category": "personal-care",
+    "sha256": "8e8b8e2cefec9bbfcf102ae3ea874b36fe37ef8eb64948c91555e8243dc1da6c",
+    "notes": [
+      "Duschgel für Körper und Haare.",
+      "Men’s hair and body wash.",
+      "جل استحمام رجالي للجسم والشعر.",
+      "Saç ve vücut için erkek duş jeli.",
+      "Żel dla mężczyzn do ciała i włosów.",
+      "Мужской гель для тела и волос."
+    ]
+  },
+  {
+    "id": "obf-00000020382933",
+    "code": "20382933",
+    "brand": "Cien",
+    "name": "Sun Classic Sonnenmilch LSF 30 · 250 ml",
+    "category": "beauty-skincare",
+    "sha256": "ec246fac8edc25b2804f40fafe1398764703c9f2fbcb698401ac1b87d3802f74",
+    "notes": [
+      "Sonnenmilch mit Vitamin E laut Etikett.",
+      "Sun milk with vitamin E listed on the label.",
+      "حليب شمسي يذكر ملصقه فيتامين هـ.",
+      "Etiketinde E vitamini belirtilen güneş sütü.",
+      "Mleczko z witaminą E według etykiety.",
+      "Солнцезащитное молочко с витамином E по этикетке."
+    ]
+  },
+  {
+    "id": "obf-00000020434182",
+    "code": "20434182",
+    "brand": "Cien",
+    "name": "Gold Crème de Jour Or 1% · 50 ml",
+    "category": "beauty-skincare",
+    "sha256": "a92a6ac446061ecd117e813ce2e88cb317c245ae989ed7b164356cdc27f11256",
+    "notes": [
+      "Tagescreme mit der Aufschrift Or 1%.",
+      "Day cream identified by the gold Or 1% stripe.",
+      "كريم نهاري يحمل شريطًا ذهبيًا بنقش Or 1%.",
+      "Or 1% şeritli gündüz kremi.",
+      "Krem na dzień ze złotym paskiem Or 1%.",
+      "Дневной крем с золотой полосой Or 1%."
+    ]
+  },
+  {
+    "id": "obf-00000020540173",
+    "code": "20540173",
+    "brand": "Cien",
+    "name": "Savon Liquide Grenade Recharge · 750 ml",
+    "category": "personal-care",
+    "sha256": "041d1358c60b5ce97c5a22a0129fcbed75c85a5d99907e8a1ce171264e8ebc76",
+    "notes": [
+      "Nachfüllbeutel für Handseife mit Granatapfelduft.",
+      "Pomegranate hand soap refill pouch.",
+      "كيس إعادة تعبئة لصابون اليدين برائحة الرمان.",
+      "Nar kokulu el sabunu yedeği.",
+      "Zapas mydła do rąk o zapachu granatu.",
+      "Сменный пакет мыла для рук с ароматом граната."
+    ]
+  },
+  {
+    "id": "obf-00000020553531",
+    "code": "20553531",
+    "brand": "Cien",
+    "name": "Handseife Granatapfel · 500 ml",
+    "category": "personal-care",
+    "sha256": "fa48df9319f73970ca0fd4633d43c0f4e18e88243f88fcbc6020ec96ce7d0afd",
+    "notes": [
+      "Granatapfel-Handseife im Pumpspender.",
+      "Pomegranate hand soap in a pump bottle.",
+      "صابون يدين بالرمان في عبوة بمضخة.",
+      "Pompalı şişede narlı el sabunu.",
+      "Mydło do rąk o zapachu granatu z pompką.",
+      "Мыло для рук с ароматом граната во флаконе с помпой."
+    ]
+  },
+  {
+    "id": "obf-00000020624910",
+    "code": "20624910",
+    "brand": "Cien",
+    "name": "Sels de Bain Moussants Mangue-Papaye · 600 g",
+    "category": "personal-care",
+    "sha256": "7ed480d4a9d3424d2c638266b58d8f397ee882c4c2a297d491815c24aa00182b",
+    "notes": [
+      "Schäumendes Badesalz mit Mango und Papaya.",
+      "Foaming bath salts with mango and papaya extracts.",
+      "أملاح استحمام رغوية بخلاصات المانجو والبابايا.",
+      "Mango ve papaya özlü köpüren banyo tuzu.",
+      "Pieniąca sól do kąpieli z mango i papają.",
+      "Пенящаяся соль для ванны с манго и папайей."
+    ]
+  },
+  {
+    "id": "obf-00000020827397",
+    "code": "20827397",
+    "brand": "Cien",
+    "name": "Sensitive Hand Soap · 500 ml",
+    "category": "personal-care",
+    "sha256": "4d8e150a66843865a3d950a651faf548bbb25c5c667a257f9a3fed22a6fd3007",
+    "notes": [
+      "Laut Etikett ohne Parfüm und Farbstoffe.",
+      "The label specifies no fragrance or colourants.",
+      "يذكر الملصق أن الصابون خالٍ من العطور والأصباغ.",
+      "Etikete göre parfüm ve boya içermez.",
+      "Według etykiety bez perfum i barwników.",
+      "По этикетке без отдушки и красителей."
+    ]
+  },
+  {
+    "id": "obf-00000020250867",
+    "code": "20250867",
+    "brand": "Cien",
+    "name": "Après-Shampooing Color & Shine · 300 ml",
+    "category": "personal-care",
+    "sha256": "247d7c0ae5536de9d45d17b97910e375893290d91766a3fef13401f560a1646a",
+    "notes": [
+      "Spülung für gefärbtes oder gesträhntes Haar.",
+      "Conditioner for coloured or highlighted hair.",
+      "بلسم للشعر المصبوغ أو ذي الخصل المفتّحة.",
+      "Boyalı veya röfleli saçlar için saç kremi.",
+      "Odżywka do włosów farbowanych lub z pasemkami.",
+      "Кондиционер для окрашенных или мелированных волос."
+    ]
+  },
+  {
+    "id": "obf-00000020982850",
+    "code": "20982850",
+    "brand": "Cien",
+    "name": "Crème Lavante Grenade · 1 l",
+    "category": "personal-care",
+    "sha256": "999190e1bf3f02ce6c05f9c2a0058c500fb554bd91e11ea7da58633af5796038",
+    "notes": [
+      "Waschcreme mit fruchtigem Granatapfelduft.",
+      "Pomegranate-scented cleansing cream in a refill pouch.",
+      "كريم تنظيف برائحة الرمان في كيس تعبئة.",
+      "Nar kokulu temizleme kremi yedeği.",
+      "Krem myjący o zapachu granatu w saszetce.",
+      "Крем для мытья с ароматом граната в пакете."
+    ]
+  },
+  {
+    "id": "obf-03052503281315",
+    "code": "3052503281315",
+    "brand": "Bourjois",
+    "name": "Gommage Visage Booster d’Éclat · 75 ml",
+    "category": "beauty-skincare",
+    "sha256": "bcc39bd75c772ecbbd6bd329345b36f323cb984cfd671aa8209094222da40d7b",
+    "notes": [
+      "Gesichtspeeling mit Bambuspulver und Orangenfruchtfleisch.",
+      "Face scrub with bamboo powder and orange pulp.",
+      "مقشّر وجه بمسحوق الخيزران ولب البرتقال.",
+      "Bambu tozu ve portakal posalı yüz peelingi.",
+      "Peeling do twarzy z proszkiem bambusowym i miąższem pomarańczy.",
+      "Скраб для лица с бамбуковой пудрой и мякотью апельсина."
+    ]
+  },
+  {
+    "id": "obf-03052503505657",
+    "code": "3052503505657",
+    "brand": "Bourjois",
+    "name": "Grains de Beauté Envie de Vitalité · 200 ml",
+    "category": "personal-care",
+    "sha256": "847c47d14aa60d1dd4d2fd4c8b788e15caf48728aacc788756850d6c8a479b47",
+    "notes": [
+      "Gelbes Duschgel der Reihe Grains de Beauté.",
+      "Yellow shower gel in the Grains de Beauté range.",
+      "جل استحمام أصفر من سلسلة Grains de Beauté.",
+      "Grains de Beauté serisinden sarı duş jeli.",
+      "Żółty żel pod prysznic z serii Grains de Beauté.",
+      "Жёлтый гель для душа серии Grains de Beauté."
+    ]
+  },
+  {
+    "id": "obf-03058320006001",
+    "code": "3058320006001",
+    "brand": "Mixa",
+    "name": "Bébé Lait de Toilette Très Doux · 250 ml",
+    "category": "personal-care",
+    "sha256": "ef1921b1e71d17f8eb2bd692b868934b9b351488352a507006c93ebd94411a0b",
+    "notes": [
+      "Reinigungsmilch mit Vitamin E und Mandelöl.",
+      "Cleansing milk with vitamin E and sweet almond oil.",
+      "حليب تنظيف بفيتامين هـ وزيت اللوز الحلو.",
+      "E vitaminli ve tatlı badem yağlı temizleme sütü.",
+      "Mleczko z witaminą E i olejem ze słodkich migdałów.",
+      "Очищающее молочко с витамином E и маслом сладкого миндаля."
+    ]
   }
 ]

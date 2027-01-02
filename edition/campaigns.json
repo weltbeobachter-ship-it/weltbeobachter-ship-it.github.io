@@ -5902,5 +5902,113 @@
     "digest": "5488eb8051321c57456ae8257580ed4e218b1c56d57abd67b8c6fb8521343823",
     "path": "art/products/5488eb8051321c57456a.webp",
     "review": "original-editorial-only"
+  },
+  "obf-00000020317225": {
+    "name": "Gel Douche Pour Homme · 300 ml",
+    "brand": "Cien",
+    "source": "6d3e0f9a9375d4e3fba9380356618115afb5f47a7e37ea18a9e43b0f416c08da",
+    "panel": 0,
+    "digest": "bb029566954b83c06e747477ec326cae90f5f2df34cf017cf330f48607da43c4",
+    "path": "art/products/bb029566954b83c06e74.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-00000020382933": {
+    "name": "Sun Classic Sonnenmilch LSF 30 · 250 ml",
+    "brand": "Cien",
+    "source": "6d3e0f9a9375d4e3fba9380356618115afb5f47a7e37ea18a9e43b0f416c08da",
+    "panel": 1,
+    "digest": "c3c42d6e4eb25c5d3a700a17781a392ebcd2d6e257b0404add19fed20e7cc421",
+    "path": "art/products/c3c42d6e4eb25c5d3a70.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-00000020434182": {
+    "name": "Gold Crème de Jour Or 1% · 50 ml",
+    "brand": "Cien",
+    "source": "6d3e0f9a9375d4e3fba9380356618115afb5f47a7e37ea18a9e43b0f416c08da",
+    "panel": 2,
+    "digest": "a5b3a80ecdeed9d013b7fe3a25fc1a4b2064422c2b389db476a2f1eedf86cb33",
+    "path": "art/products/a5b3a80ecdeed9d013b7.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-00000020540173": {
+    "name": "Savon Liquide Grenade Recharge · 750 ml",
+    "brand": "Cien",
+    "source": "6d3e0f9a9375d4e3fba9380356618115afb5f47a7e37ea18a9e43b0f416c08da",
+    "panel": 3,
+    "digest": "74ccc1e457ee884d69acdacd2ca3797a4aa89aa6c7f4f4ec5525ac2e4add0140",
+    "path": "art/products/74ccc1e457ee884d69ac.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-00000020553531": {
+    "name": "Handseife Granatapfel · 500 ml",
+    "brand": "Cien",
+    "source": "7a2bc433cb84fc714391e5c2492c0bd8bc2eb98f7182575e644192c9c988c332",
+    "panel": 0,
+    "digest": "05024a472cc271588a1db2b3064bee30aa011741449912a2156e1bb3c268e608",
+    "path": "art/products/05024a472cc271588a1d.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-00000020624910": {
+    "name": "Sels de Bain Moussants Mangue-Papaye · 600 g",
+    "brand": "Cien",
+    "source": "7a2bc433cb84fc714391e5c2492c0bd8bc2eb98f7182575e644192c9c988c332",
+    "panel": 1,
+    "digest": "80e7a978d77f749062209462c633f1ae3ac6b91dcb453314b129a1f233b0f478",
+    "path": "art/products/80e7a978d77f74906220.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-00000020827397": {
+    "name": "Sensitive Hand Soap · 500 ml",
+    "brand": "Cien",
+    "source": "7a2bc433cb84fc714391e5c2492c0bd8bc2eb98f7182575e644192c9c988c332",
+    "panel": 2,
+    "digest": "d1108e36ae29110385e6214e8144352759fc79b9cb9242997a8299d61aa0f7c1",
+    "path": "art/products/d1108e36ae29110385e6.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-00000020250867": {
+    "name": "Après-Shampooing Color & Shine · 300 ml",
+    "brand": "Cien",
+    "source": "7a2bc433cb84fc714391e5c2492c0bd8bc2eb98f7182575e644192c9c988c332",
+    "panel": 3,
+    "digest": "6cc19b473132248c06e69f0e740634a0ab880089039c79cf1e98b6cafe507514",
+    "path": "art/products/6cc19b473132248c06e6.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-00000020982850": {
+    "name": "Crème Lavante Grenade · 1 l",
+    "brand": "Cien",
+    "source": "97e3da14d4c627d27ca739eadf9d6d03c48879713ce7f552c22aff87cfd1d0fd",
+    "panel": 0,
+    "digest": "f34dbb2bf32f3ffe8635f56146676e00b9481890870872ecfe4f522a39982c84",
+    "path": "art/products/f34dbb2bf32f3ffe8635.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-03052503281315": {
+    "name": "Gommage Visage Booster d’Éclat · 75 ml",
+    "brand": "Bourjois",
+    "source": "97e3da14d4c627d27ca739eadf9d6d03c48879713ce7f552c22aff87cfd1d0fd",
+    "panel": 1,
+    "digest": "f056205b82d591ca46d66d9d3816809741f893c6b34209d7a3f1da19ed5d01bf",
+    "path": "art/products/f056205b82d591ca46d6.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-03052503505657": {
+    "name": "Grains de Beauté Envie de Vitalité · 200 ml",
+    "brand": "Bourjois",
+    "source": "97e3da14d4c627d27ca739eadf9d6d03c48879713ce7f552c22aff87cfd1d0fd",
+    "panel": 2,
+    "digest": "0039d1f9a52418b1fb5d41fd87562ef1ab9aafb2d528112190b2d13c7271d167",
+    "path": "art/products/0039d1f9a52418b1fb5d.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-03058320006001": {
+    "name": "Bébé Lait de Toilette Très Doux · 250 ml",
+    "brand": "Mixa",
+    "source": "97e3da14d4c627d27ca739eadf9d6d03c48879713ce7f552c22aff87cfd1d0fd",
+    "panel": 3,
+    "digest": "69ada6f038ec2326ca9b6cf6a602b35141c8dde9bcfdc18d2af7ab35fab0e59c",
+    "path": "art/products/69ada6f038ec2326ca9b.webp",
+    "review": "original-editorial-only"
   }
 }
