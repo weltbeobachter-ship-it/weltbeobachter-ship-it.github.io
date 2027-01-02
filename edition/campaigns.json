@@ -5326,5 +5326,329 @@
     "digest": "ab0b6c241269dbc3a4c3f370bc619219842aa5909ef81dffad434dedbd166d26",
     "path": "art/products/ab0b6c241269dbc3a4c3.webp",
     "review": "original-editorial-only"
+  },
+  "beqva-shiseido-vital-perfection-uplifting-firming-advanced-day-cream-50-ml": {
+    "name": "Vital Perfection Uplifting & Firming Advanced Day Cream · 50 ml",
+    "brand": "Shiseido",
+    "source": "bae49851574c0179eae366b56cdf84a4426a254a8ee4a1b1c3869da1d3a68b48",
+    "panel": 0,
+    "digest": "8f04991cdf17c9a8f028dd57ed7343ef93752773ddfa347e881bebfa8284a3f8",
+    "path": "art/products/8f04991cdf17c9a8f028.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-american-crew-shaving-skin-care-revitalizing-toner-after-shave-lotion-150-ml": {
+    "name": "Shaving Skin Care Revitalizing Toner After Shave Lotion · 150 ml",
+    "brand": "American Crew",
+    "source": "bae49851574c0179eae366b56cdf84a4426a254a8ee4a1b1c3869da1d3a68b48",
+    "panel": 1,
+    "digest": "86ab7db144eed807c6c3b24ac0de8b58718285903ca1f5c8e85f54ecdd9c4387",
+    "path": "art/products/86ab7db144eed807c6c3.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-american-crew-shave-precision-shave-gel-rasiergel-150-ml": {
+    "name": "Shave Precision Shave Gel Rasiergel · 150 ml",
+    "brand": "American Crew",
+    "source": "bae49851574c0179eae366b56cdf84a4426a254a8ee4a1b1c3869da1d3a68b48",
+    "panel": 2,
+    "digest": "aaa49ba54e78f6b47dbe207e2b866d3d78eef3902a44ee53a806128ceb2aef70",
+    "path": "art/products/aaa49ba54e78f6b47dbe.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-american-crew-shaving-skin-care-face-balm-170-ml": {
+    "name": "Shaving Skin Care Face Balm · 170 ml",
+    "brand": "American Crew",
+    "source": "bae49851574c0179eae366b56cdf84a4426a254a8ee4a1b1c3869da1d3a68b48",
+    "panel": 3,
+    "digest": "e71a1b84c8054dca5a4f949cd803ea99382419de1adb245fc1aa201d8638c5cb",
+    "path": "art/products/e71a1b84c8054dca5a4f.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-filorga-skin-prep-nourishing-cleansing-oil-reinigungs-l-150-ml": {
+    "name": "SKIN-PREP Nourishing Cleansing Oil Reinigungsöl · 150 ml",
+    "brand": "Filorga",
+    "source": "58d67f5100e1eca3324b620df06a4831a52a92252fc44fef4630c9625041f526",
+    "panel": 0,
+    "digest": "22f57a252a5b73e8ca992612586a706095a71e321b15dcf9ad218f87cf6d639c",
+    "path": "art/products/22f57a252a5b73e8ca99.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-kms-hairplay-molding-paste-haarpaste-100-ml": {
+    "name": "HAIRPLAY Molding Paste Haarpaste · 100 ml",
+    "brand": "KMS",
+    "source": "58d67f5100e1eca3324b620df06a4831a52a92252fc44fef4630c9625041f526",
+    "panel": 1,
+    "digest": "90a9e6b686741127c96dba88c03d9bbca117b40dfd002a6666161a04257c50dd",
+    "path": "art/products/90a9e6b686741127c96d.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-kms-hairplay-dry-wax-texturizing-spray-150-ml": {
+    "name": "HAIRPLAY Dry Wax Texturizing Spray · 150 ml",
+    "brand": "KMS",
+    "source": "58d67f5100e1eca3324b620df06a4831a52a92252fc44fef4630c9625041f526",
+    "panel": 2,
+    "digest": "2201dd68673c87e5db0d65030d1045464faae9e4d023cce4178a8c0418ddd2b2",
+    "path": "art/products/2201dd68673c87e5db0d.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-goldwell-stylesign-volume-f-llegebendes-brillanz-mousse-schaumfestiger-300-ml": {
+    "name": "Stylesign Volume Füllegebendes Brillanz-Mousse Schaumfestiger · 300 ml",
+    "brand": "Goldwell",
+    "source": "58d67f5100e1eca3324b620df06a4831a52a92252fc44fef4630c9625041f526",
+    "panel": 3,
+    "digest": "1056840335578540f1b494fdf698a25d1519d16a3bf4dc586f0530c373f860a9",
+    "path": "art/products/1056840335578540f1b4.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-kms-hairplay-sea-salt-spray-texturizing-spray-200-ml": {
+    "name": "HAIRPLAY Sea Salt Spray Texturizing Spray · 200 ml",
+    "brand": "KMS",
+    "source": "e600a693e1712627c8b99e76c864e219d4edd0c00488f2c1908ea755f9fe36eb",
+    "panel": 0,
+    "digest": "0e04cc1fbd03c196575e04bc58f3aa0d589456de8d89f2a86baeccdf6c7ed0a9",
+    "path": "art/products/0e04cc1fbd03c196575e.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-tigi-hard-head-wax-stick-haarwachs-73-g": {
+    "name": "Hard Head Wax Stick Haarwachs · 73 g",
+    "brand": "TIGI",
+    "source": "e600a693e1712627c8b99e76c864e219d4edd0c00488f2c1908ea755f9fe36eb",
+    "panel": 1,
+    "digest": "aaea740758e970b36a6e363f7ae9ea50c155dbb7366e3b6a1599d96028028158",
+    "path": "art/products/aaea740758e970b36a6e.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-kms-hairplay-styling-gel-eu-haargel-200-ml": {
+    "name": "HAIRPLAY Styling Gel (EU) Haargel · 200 ml",
+    "brand": "KMS",
+    "source": "e600a693e1712627c8b99e76c864e219d4edd0c00488f2c1908ea755f9fe36eb",
+    "panel": 2,
+    "digest": "41718f22480286d0172522e72230fb27c5128064ece2429cf3e9538e48e0e854",
+    "path": "art/products/41718f22480286d01725.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-american-crew-styling-classic-boost-powder-haarpuder-10-g": {
+    "name": "Styling Classic Boost Powder Haarpuder · 10 g",
+    "brand": "American Crew",
+    "source": "e600a693e1712627c8b99e76c864e219d4edd0c00488f2c1908ea755f9fe36eb",
+    "panel": 3,
+    "digest": "89650314b4a7202d377090cf9ca24d5aab23cd30fc2a62292429d961828da8d7",
+    "path": "art/products/89650314b4a7202d3770.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-kms-thermashape-hot-flex-spray-hitzeschutzspray-200-ml": {
+    "name": "THERMASHAPE Hot Flex Spray Hitzeschutzspray · 200 ml",
+    "brand": "KMS",
+    "source": "9965aefafc558ba4e15303654ab48f327d43cd85fb22dc14d6e3674ebe5a932b",
+    "panel": 0,
+    "digest": "dd9b612ebee9ae9ac44fe77aa0549a393d6d077feca2d4250fed90d837cb1832",
+    "path": "art/products/dd9b612ebee9ae9ac44f.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-redken-acidic-bonding-concentrate-hair-bandage-balm-haarcreme-75-ml": {
+    "name": "Acidic Bonding Concentrate Hair Bandage Balm Haarcreme · 75 ml",
+    "brand": "Redken",
+    "source": "9965aefafc558ba4e15303654ab48f327d43cd85fb22dc14d6e3674ebe5a932b",
+    "panel": 2,
+    "digest": "e62a859ba69c9397ae06670a81deebc4f899f709ff72f88be6f0139da1e4a82b",
+    "path": "art/products/e62a859ba69c9397ae06.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-wella-professionals-invigo-color-brilliance-vibrant-color-fine-conditioner-200-ml": {
+    "name": "Invigo Color Brilliance Vibrant Color Fine Conditioner · 200 ml",
+    "brand": "Wella Professionals",
+    "source": "745d352f1956ec776c972d3e52094da87b1935bfd153e6839d8912c5c64e192c",
+    "panel": 0,
+    "digest": "756425ace0a6a8783b5a5b5e5ced5fdc3db4913ea14886260796db0cec1b01fd",
+    "path": "art/products/756425ace0a6a8783b5a.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-rabanne-1-million-parfum-50-ml": {
+    "name": "1 Million Parfum · 50 ml",
+    "brand": "Rabanne",
+    "source": "c1def2f35a73b6897210c7b8e41bd95a57822718c5b63559f719684ed251b9e4",
+    "panel": 0,
+    "digest": "e3b4ec81830876094bae467734762536ce1adc6085963455cefc07e666082022",
+    "path": "art/products/e3b4ec81830876094bae.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-yves-saint-laurent-libre-intense-eau-de-parfum-90-ml": {
+    "name": "Libre Intense Eau de Parfum · 90 ml",
+    "brand": "Yves Saint Laurent",
+    "source": "c1def2f35a73b6897210c7b8e41bd95a57822718c5b63559f719684ed251b9e4",
+    "panel": 1,
+    "digest": "283b73dfbdf8e82144c1295839dcfe008d60752e44ee8217c2f2afc3c462ee41",
+    "path": "art/products/283b73dfbdf8e82144c1.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-yves-saint-laurent-libre-flowers-flames-eau-de-parfum-30-ml": {
+    "name": "Libre Flowers & Flames Eau de Parfum · 30 ml",
+    "brand": "Yves Saint Laurent",
+    "source": "c1def2f35a73b6897210c7b8e41bd95a57822718c5b63559f719684ed251b9e4",
+    "panel": 3,
+    "digest": "5c7401609cb5bb982d3a29d3302d8b3a41a884ebadb7a7e22cd09c589028464d",
+    "path": "art/products/5c7401609cb5bb982d3a.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-maybelline-super-stay-24h-skin-tint-30-ml-nr-02-naked-ivory": {
+    "name": "Super Stay 24H Skin Tint · 30 ml · Nr. 02 - Naked Ivory",
+    "brand": "Maybelline",
+    "source": "89e1b9010e89d656bbedfaf26ca7ac823c198445cf5853dc2cecaf87f3d2d4b1",
+    "panel": 2,
+    "digest": "b9a06097799cf31beaa99bcf27af9d531b524c298be1d92ccbba1f39e76af1df",
+    "path": "art/products/b9a06097799cf31beaa9.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-artdeco-camouflage-abdeckcreme-4-5-g-nr-1-neutralizing-green": {
+    "name": "Camouflage Abdeckcreme · 4.5 g · Nr. 1 - Neutralizing Green",
+    "brand": "ARTDECO",
+    "source": "f8aad4fff0681e34129304956154fd8ddb65a6f4783bcdfe7863b1cbb392a5b7",
+    "panel": 0,
+    "digest": "5c73ff3b295dd8777ebaff3534cebe7cacc44f3dafca782e23e0e668f0dd89ed",
+    "path": "art/products/5c73ff3b295dd8777eba.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-artdeco-eye-brow-pen-augenbrauenstift-1-1-g-nr-1-black": {
+    "name": "Eye Brow Pen Augenbrauenstift · 1.1 g · Nr. 1 Black",
+    "brand": "ARTDECO",
+    "source": "f8aad4fff0681e34129304956154fd8ddb65a6f4783bcdfe7863b1cbb392a5b7",
+    "panel": 1,
+    "digest": "1eaa59ed346a4d56ed1538abf716d2cb09f4b4712aa0c5735de4c21b84372ce4",
+    "path": "art/products/1eaa59ed346a4d56ed15.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-artdeco-eye-brow-designer-augenbrauenstift-1-g-nr-2-dark-brown": {
+    "name": "Eye Brow Designer Augenbrauenstift · 1 g · Nr. 2 - Dark Brown",
+    "brand": "ARTDECO",
+    "source": "f8aad4fff0681e34129304956154fd8ddb65a6f4783bcdfe7863b1cbb392a5b7",
+    "panel": 2,
+    "digest": "c9a699725d199a7cebf5902a4ac33d8bc2365d0c4bed3a1d6085a2f040bf7f49",
+    "path": "art/products/c9a699725d199a7cebf5.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-est-e-lauder-double-wear-24h-waterproof-gel-eye-pencil-eyeliner-1-2-g-smoke": {
+    "name": "Double Wear 24h Waterproof Gel Eye Pencil Eyeliner · 1.2 g · Smoke",
+    "brand": "Estée Lauder",
+    "source": "f8aad4fff0681e34129304956154fd8ddb65a6f4783bcdfe7863b1cbb392a5b7",
+    "panel": 3,
+    "digest": "4bbae29c0b95b2be8eea555d2ad9a89db838dc0e7dee15feec49e680e036c3b5",
+    "path": "art/products/4bbae29c0b95b2be8eea.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-round-lab-birch-juice-moisturizing-sunscreen-sonnencreme-50-ml": {
+    "name": "Birch Juice Moisturizing Sunscreen Sonnencreme · 50 ml",
+    "brand": "Round Lab",
+    "source": "59a628287123a498ee17ecce2b5174caa69dff18dfe05793a1cad99c9e91e124",
+    "panel": 0,
+    "digest": "b22d28896f1c74d61ddffa63d42507ecdf5ba5541664ce8f9a06460900978acf",
+    "path": "art/products/b22d28896f1c74d61ddf.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-maybelline-brow-ultra-slim-augenbrauenstift-1-stk-nr-06-black-brown": {
+    "name": "Brow Ultra Slim Augenbrauenstift · 1 Stk · Nr. 06 - Black Brown",
+    "brand": "Maybelline",
+    "source": "59a628287123a498ee17ecce2b5174caa69dff18dfe05793a1cad99c9e91e124",
+    "panel": 1,
+    "digest": "4d9e3b75d743fce82e3196996887fd5045081e30ad7cc46a2442087061d01337",
+    "path": "art/products/4d9e3b75d743fce82e31.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-marvis-jasmin-mint-zahnpasta-85-ml": {
+    "name": "Jasmin Mint Zahnpasta · 85 ml",
+    "brand": "Marvis",
+    "source": "59a628287123a498ee17ecce2b5174caa69dff18dfe05793a1cad99c9e91e124",
+    "panel": 2,
+    "digest": "40023fa116edcf244fcde7f2f9fcc95d8eefe4b883a096e7117ca9b3fd7ac308",
+    "path": "art/products/40023fa116edcf244fcd.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-jimmy-choo-i-want-choo-forever-eau-de-parfum-100-ml": {
+    "name": "I Want Choo Forever Eau de Parfum · 100 ml",
+    "brand": "Jimmy Choo",
+    "source": "59a628287123a498ee17ecce2b5174caa69dff18dfe05793a1cad99c9e91e124",
+    "panel": 3,
+    "digest": "234000f9592250b7086800e796abc0fb0c21c00eea7d067dde8bdadca7963fe0",
+    "path": "art/products/234000f9592250b70868.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-real-techniques-makeupsaver-sponge-brush-set-gesicht-make-up-set-1-stk": {
+    "name": "Makeupsaver Sponge + Brush Set Gesicht Make-up Set · 1 Stk",
+    "brand": "Real Techniques",
+    "source": "c93fbec2e936bc69d2f3448a409eb754389fe46e826357f721f03056a7e8966d",
+    "panel": 0,
+    "digest": "588681c8828c0260d37f2f457e50f1d2768cffc2019ce8a565067852cadea957",
+    "path": "art/products/588681c8828c0260d37f.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-yves-saint-laurent-libre-eau-de-parfum-50-ml": {
+    "name": "Libre Eau de Parfum · 50 ml",
+    "brand": "Yves Saint Laurent",
+    "source": "c93fbec2e936bc69d2f3448a409eb754389fe46e826357f721f03056a7e8966d",
+    "panel": 2,
+    "digest": "e9a6c1ab57f62c8214f0b271d777e9b20024bb5ac9a155b35ff342a34e023229",
+    "path": "art/products/e9a6c1ab57f62c8214f0.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-maybelline-lash-sensational-firework-mascara-10-ml-nr-1-very-black": {
+    "name": "Lash Sensational Firework Mascara · 10 ml · Nr. 1 - Very Black",
+    "brand": "Maybelline",
+    "source": "d56a49ae43a3302eccab0a253fa43a48f5ade4f3c8a096d1aee5961a53e34a91",
+    "panel": 2,
+    "digest": "d2c939fa70699269b04b8ea415739eb4b59bb5b2e32339b15757d5185bc55f69",
+    "path": "art/products/d2c939fa70699269b04b.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-artdeco-hydra-mineral-compact-mineral-make-up-10-g-nr-60-light-beige": {
+    "name": "Hydra Mineral Compact Mineral Make-up · 10 g · Nr. 60 Light Beige",
+    "brand": "ARTDECO",
+    "source": "d56a49ae43a3302eccab0a253fa43a48f5ade4f3c8a096d1aee5961a53e34a91",
+    "panel": 3,
+    "digest": "835f93ed777d8e2efbe8e67df23a77469a85f8d0d305805bcda421fcdff7e501",
+    "path": "art/products/835f93ed777d8e2efbe8.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-weleda-mama-schwangerschafts-pflege-l-k-rper-l-100-ml": {
+    "name": "Mama Schwangerschafts-Pflegeöl Körperöl · 100 ml",
+    "brand": "Weleda",
+    "source": "17f3df1c35a1e44fe76af9b51712f15387fb5718cc2eb0cb5e5cd8d370a95ec6",
+    "panel": 0,
+    "digest": "600859fcc3d2da8fa3e60e6a5b380f08fca139e1fd017bb15157306da924636b",
+    "path": "art/products/600859fcc3d2da8fa3e6.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-mugler-alien-eau-de-parfum-30-ml": {
+    "name": "Alien Eau de Parfum · 30 ml",
+    "brand": "Mugler",
+    "source": "eef497a14bd866b5b1d7ae6355d09fe429535a0d5f6ab212ea3859071b794937",
+    "panel": 0,
+    "digest": "b57f80d3934ecd20807b89dcd09324179a015c6e1a02729267f2f2f575ad147e",
+    "path": "art/products/b57f80d3934ecd20807b.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-mugler-alien-goddess-supra-florale-eau-de-parfum-60-ml": {
+    "name": "Alien Goddess Supra Florale Eau de Parfum · 60 ml",
+    "brand": "Mugler",
+    "source": "eef497a14bd866b5b1d7ae6355d09fe429535a0d5f6ab212ea3859071b794937",
+    "panel": 1,
+    "digest": "5fe35d2b433e882510fe247ad30fe24316e14c35fb2ee6fe3bdee4d36da7b591",
+    "path": "art/products/5fe35d2b433e882510fe.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-mugler-alien-pulp-refillable-eau-de-parfum-60-ml": {
+    "name": "Alien Pulp Refillable Eau de Parfum · 60 ml",
+    "brand": "Mugler",
+    "source": "eef497a14bd866b5b1d7ae6355d09fe429535a0d5f6ab212ea3859071b794937",
+    "panel": 2,
+    "digest": "ea2aa91e82e0c0573428662c22a70c3ba0977028f292c85d4651d427952874b1",
+    "path": "art/products/ea2aa91e82e0c0573428.webp",
+    "review": "original-editorial-only"
+  },
+  "beqva-mugler-alien-hypersense-refillable-eau-de-parfum-60-ml": {
+    "name": "Alien Hypersense Refillable Eau de Parfum · 60 ml",
+    "brand": "Mugler",
+    "source": "eef497a14bd866b5b1d7ae6355d09fe429535a0d5f6ab212ea3859071b794937",
+    "panel": 3,
+    "digest": "050faf504f2e4ad177869c108553598abebea15e2235628aedf6f4c8a4698d92",
+    "path": "art/products/050faf504f2e4ad17786.webp",
+    "review": "original-editorial-only"
   }
 }
