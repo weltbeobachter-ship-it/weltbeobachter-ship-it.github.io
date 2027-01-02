@@ -190,5 +190,69 @@ export const extra=[
       "Lakier do włosów o utrwaleniu 4 na 5.",
       "Лак для волос с фиксацией 4 из 5."
     ]
+  },
+  {
+    "id": "obf-00062600621757",
+    "code": "0062600621757",
+    "brand": "Neutrogena",
+    "name": "Stubborn Texture Niacinamide Serum · 29 ml",
+    "category": "beauty-skincare",
+    "sha256": "86386201cbd5b9e6de19a509e0c018c3daf7ad9440dd0faf9e97006795a3020a",
+    "notes": [
+      "Parfümfreies Niacinamidserum.",
+      "Fragrance-free niacinamide serum.",
+      "سيروم نياسيناميد خالٍ من العطر.",
+      "Parfümsüz niasinamid serumu.",
+      "Bezzapachowe serum z niacynamidem.",
+      "Сыворотка с ниацинамидом без отдушки."
+    ]
+  },
+  {
+    "id": "obf-00080878195008",
+    "code": "0080878195008",
+    "brand": "Pantene",
+    "name": "Pro-V Repair & Protect Conditioner · 308 mL",
+    "category": "personal-care",
+    "sha256": "57d79bde1ec2330b9f845a785ed99b10caf6938573a08f27d5a942c9a22f4442",
+    "notes": [
+      "Spülung in der goldenen Verschlusstube.",
+      "Conditioner in the gold-capped tube.",
+      "بلسم في أنبوب بغطاء ذهبي.",
+      "Altın kapaklı tüpte saç kremi.",
+      "Odżywka w tubie ze złotą nakrętką.",
+      "Кондиционер в тубе с золотистой крышкой."
+    ]
+  },
+  {
+    "id": "obf-00080878195657",
+    "code": "0080878195657",
+    "brand": "Pantene",
+    "name": "Pro-V Repair & Protect 2 in 1 · 355 ml",
+    "category": "personal-care",
+    "sha256": "2cd37081380552aa286833142a118b23218676b796569e0601a04bf86b56f228",
+    "notes": [
+      "Shampoo und Spülung in einem.",
+      "Shampoo and conditioner in one bottle.",
+      "شامبو وبلسم في عبوة واحدة.",
+      "Şampuan ve saç kremi bir arada.",
+      "Szampon z odżywką w jednej butelce.",
+      "Шампунь и кондиционер в одном флаконе."
+    ]
+  },
+  {
+    "id": "obf-00062600953674",
+    "code": "0062600953674",
+    "brand": "Neutrogena",
+    "name": "Ultra Sheer Dry-Touch Sunscreen SPF 110 · 88 mL",
+    "category": "beauty-skincare",
+    "sha256": "61797bc16f11610395054c3e1fe789bb36c1468800f0903379f09540203e37ee",
+    "notes": [
+      "Sonnenlotion mit dem Verpackungsaufdruck SPF 110.",
+      "Sun lotion labelled SPF 110 on this regional pack.",
+      "لوشن شمسي تحمل هذه النسخة منه علامة SPF 110.",
+      "Ambalajında SPF 110 yazan güneş losyonu.",
+      "Balsam do opalania z oznaczeniem SPF 110 na opakowaniu.",
+      "Солнцезащитный лосьон с маркировкой SPF 110 на упаковке."
+    ]
   }
 ]

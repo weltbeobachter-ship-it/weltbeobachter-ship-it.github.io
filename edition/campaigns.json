@@ -5722,5 +5722,41 @@
     "digest": "a8fe3adbf1402da2cd6ba681ae48735ba287a6193cb6be0d006a58bba85d2a03",
     "path": "art/products/a8fe3adbf1402da2cd6b.webp",
     "review": "original-editorial-only"
+  },
+  "obf-00062600621757": {
+    "name": "Stubborn Texture Niacinamide Serum · 29 ml",
+    "brand": "Neutrogena",
+    "source": "48ea5117a0fdace253d0b5d34cb35dd3061b8cc43d4fb2d2b0cdf211f33039dd",
+    "panel": 0,
+    "digest": "c852946a8a3e341e3ce949c2bc0467d13656cca82c167ae50611a90f09188fb1",
+    "path": "art/products/c852946a8a3e341e3ce9.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-00080878195008": {
+    "name": "Pro-V Repair & Protect Conditioner · 308 mL",
+    "brand": "Pantene",
+    "source": "48ea5117a0fdace253d0b5d34cb35dd3061b8cc43d4fb2d2b0cdf211f33039dd",
+    "panel": 1,
+    "digest": "5808b7dc12093dcb32317e75c0ffe54933aee22425020d5863671212ae074c2f",
+    "path": "art/products/5808b7dc12093dcb3231.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-00080878195657": {
+    "name": "Pro-V Repair & Protect 2 in 1 · 355 ml",
+    "brand": "Pantene",
+    "source": "48ea5117a0fdace253d0b5d34cb35dd3061b8cc43d4fb2d2b0cdf211f33039dd",
+    "panel": 2,
+    "digest": "562972cf76b1b6ee1a3c5b65559addeed1ebfb6d199a68e2d43ae7376c0d4466",
+    "path": "art/products/562972cf76b1b6ee1a3c.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-00062600953674": {
+    "name": "Ultra Sheer Dry-Touch Sunscreen SPF 110 · 88 mL",
+    "brand": "Neutrogena",
+    "source": "48ea5117a0fdace253d0b5d34cb35dd3061b8cc43d4fb2d2b0cdf211f33039dd",
+    "panel": 3,
+    "digest": "39779f213be01e5e84a3cffc911cf7f4423e1360f90793aba767bfcf23ae06c4",
+    "path": "art/products/39779f213be01e5e84a3.webp",
+    "review": "original-editorial-only"
   }
 }
