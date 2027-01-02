@@ -2254,5 +2254,117 @@ export const extra=[
       "Sprasowany dezodorant waniliowy w sprayu.",
       "Компактный дезодорант с ароматом ванили."
     ]
+  },
+  {
+    "id": "obf-03600551036724",
+    "code": "3600551036724",
+    "brand": "DOP",
+    "name": "Bio Shampooing Très Doux Noix de Coco · 400 ml",
+    "category": "personal-care",
+    "sha256": "ffae852ed494e306bc03ccca2829312651128a9f9fe654570b815c1d9db25e25",
+    "notes": [
+      "Kokosshampoo für trockenes und lockiges Haar.",
+      "Coconut shampoo for dry and curly hair.",
+      "شامبو جوز الهند للشعر الجاف والمجعد.",
+      "Kuru ve kıvırcık saçlar için Hindistan cevizli şampuan.",
+      "Szampon kokosowy do suchych i kręconych włosów.",
+      "Кокосовый шампунь для сухих и кудрявых волос."
+    ]
+  },
+  {
+    "id": "obf-03600551142135",
+    "code": "3600551142135",
+    "brand": "DOP",
+    "name": "Shampooing 2 en 1 Karité · 500 ml",
+    "category": "personal-care",
+    "sha256": "091f63ed60f7f58d92fa5b92513344391ea0259a39134f78ac54216b10b5822a",
+    "notes": [
+      "Shea-Shampoo im Familienformat.",
+      "Family-size two-in-one shea shampoo.",
+      "شامبو بالشيا اثنان في واحد بحجم عائلي.",
+      "Aile boyu ikisi bir arada shea şampuanı.",
+      "Rodzinny szampon shea dwa w jednym.",
+      "Семейный шампунь два в одном с маслом ши."
+    ]
+  },
+  {
+    "id": "obf-03600551152967",
+    "code": "3600551152967",
+    "brand": "Ushuaïa",
+    "name": "Gel Douche Grenade des Açores · 400 ml",
+    "category": "personal-care",
+    "sha256": "1849dcdb2ed8d7ec2d06e87a72ff84f0a5b686c9cfcbd7a7138c57f31d019b36",
+    "notes": [
+      "Duschgel mit Granatapfel von den Azoren.",
+      "Azores pomegranate shower gel.",
+      "جل استحمام برمان جزر الأزور.",
+      "Azor narlı duş jeli.",
+      "Żel pod prysznic z granatem z Azorów.",
+      "Гель для душа с гранатом с Азорских островов."
+    ]
+  },
+  {
+    "id": "obf-03600551150482",
+    "code": "3600551150482",
+    "brand": "Ushuaïa",
+    "name": "Mandarine Verte d’Italie · 50 ml",
+    "category": "personal-care",
+    "sha256": "f8a6bc70e86c886466ffbf8c0bb8e478535b918e5160128cc838222c90ea3599",
+    "notes": [
+      "Roll-on mit grüner Mandarine.",
+      "Green mandarin roll-on.",
+      "مضاد تعرّق برائحة اليوسفي الأخضر.",
+      "Yeşil mandalinalı roll-on.",
+      "Antyperspirant w kulce z zieloną mandarynką.",
+      "Роликовый антиперспирант с зелёным мандарином."
+    ]
+  },
+  {
+    "id": "obf-03600551154947",
+    "code": "3600551154947",
+    "brand": "Ushuaïa",
+    "name": "Vanille de Madagascar · 50 ml",
+    "category": "personal-care",
+    "sha256": "14db955fd4feb2beee52de536908b0e716148b5d7b2468e0517d70f2ca9aa8d8",
+    "notes": [
+      "Alkoholfreier Vanille-Roll-on.",
+      "Alcohol-free vanilla roll-on.",
+      "مضاد تعرّق بالفانيليا بلا كحول.",
+      "Alkolsüz vanilyalı roll-on.",
+      "Waniliowy antyperspirant bez alkoholu.",
+      "Ванильный антиперспирант без спирта."
+    ]
+  },
+  {
+    "id": "obf-03600551172293",
+    "code": "3600551172293",
+    "brand": "DOP",
+    "name": "Shampooing 2-en-1 Renforçant Miel · 480 ml",
+    "category": "personal-care",
+    "sha256": "c75af492d6c6b142a0356b3f65ab7b1ed1a6ff4d800d3cddd3a34c7faa28f036",
+    "notes": [
+      "Honigshampoo für trockenes, brüchiges Haar.",
+      "Honey shampoo for dry, brittle hair.",
+      "شامبو بالعسل للشعر الجاف والهش.",
+      "Kuru ve kırılgan saçlara ballı şampuan.",
+      "Szampon miodowy do suchych i łamliwych włosów.",
+      "Медовый шампунь для сухих и ломких волос."
+    ]
+  },
+  {
+    "id": "obf-03600551172316",
+    "code": "3600551172316",
+    "brand": "DOP",
+    "name": "Shampooing Antipelliculaire Parfum de Menthe · 480 ml",
+    "category": "personal-care",
+    "sha256": "8905e6bf23fafdbd330918de718a4065f72cb1efb4ff14c1f608e7d5bcb1c91d",
+    "notes": [
+      "Anti-Schuppen-Shampoo mit Minzduft.",
+      "Mint-scented anti-dandruff shampoo.",
+      "شامبو ضد القشرة بعطر النعناع.",
+      "Nane kokulu kepek karşıtı şampuan.",
+      "Szampon przeciwłupieżowy o zapachu mięty.",
+      "Шампунь против перхоти с ароматом мяты."
+    ]
   }
 ]

@@ -6883,5 +6883,68 @@
     "digest": "06a72d397c2fd52468c32548d0f2eec8154a202e2f30a5e7fbcaabed870af898",
     "path": "art/products/06a72d397c2fd52468c3.webp",
     "review": "original-editorial-only"
+  },
+  "obf-03600551036724": {
+    "name": "Bio Shampooing Très Doux Noix de Coco · 400 ml",
+    "brand": "DOP",
+    "source": "9afe997b2cfc5e64c42a0bc305524bd543411a79e0024bdda56e7ea7f51c1ff7",
+    "panel": 0,
+    "digest": "fe096e847871518282fe5ab424875bb4d1e0563fb171862a22c6358bb6f0aa35",
+    "path": "art/products/fe096e847871518282fe.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-03600551142135": {
+    "name": "Shampooing 2 en 1 Karité · 500 ml",
+    "brand": "DOP",
+    "source": "9afe997b2cfc5e64c42a0bc305524bd543411a79e0024bdda56e7ea7f51c1ff7",
+    "panel": 1,
+    "digest": "fe7b900a4a475297a2ac0dacd76a0b571ebc461c487126387becab3592dc6faf",
+    "path": "art/products/fe7b900a4a475297a2ac.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-03600551152967": {
+    "name": "Gel Douche Grenade des Açores · 400 ml",
+    "brand": "Ushuaïa",
+    "source": "9afe997b2cfc5e64c42a0bc305524bd543411a79e0024bdda56e7ea7f51c1ff7",
+    "panel": 3,
+    "digest": "56f93190f35bcaf87939ed5f3003831f0d4b36937ff2acf1fc1171d40ac7993e",
+    "path": "art/products/56f93190f35bcaf87939.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-03600551150482": {
+    "name": "Mandarine Verte d’Italie · 50 ml",
+    "brand": "Ushuaïa",
+    "source": "5179009386854d277f848bfec40fc3d6899377003afdb67ca19f3fd02a3abedb",
+    "panel": 0,
+    "digest": "96a1114564524eb4b284e067ab284e0ae8cd8d4ffc5644bfc8ddc750e54ab466",
+    "path": "art/products/96a1114564524eb4b284.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-03600551154947": {
+    "name": "Vanille de Madagascar · 50 ml",
+    "brand": "Ushuaïa",
+    "source": "5179009386854d277f848bfec40fc3d6899377003afdb67ca19f3fd02a3abedb",
+    "panel": 1,
+    "digest": "8791f519d9d942432a31d2b99154956b844656fa04770fe5e552eb74e37ae43e",
+    "path": "art/products/8791f519d9d942432a31.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-03600551172293": {
+    "name": "Shampooing 2-en-1 Renforçant Miel · 480 ml",
+    "brand": "DOP",
+    "source": "5179009386854d277f848bfec40fc3d6899377003afdb67ca19f3fd02a3abedb",
+    "panel": 2,
+    "digest": "d44c54eed4be35a02aa74e7490ba6b9254a71144a5f8caae33d291afecdda0a7",
+    "path": "art/products/d44c54eed4be35a02aa7.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-03600551172316": {
+    "name": "Shampooing Antipelliculaire Parfum de Menthe · 480 ml",
+    "brand": "DOP",
+    "source": "5179009386854d277f848bfec40fc3d6899377003afdb67ca19f3fd02a3abedb",
+    "panel": 3,
+    "digest": "ed6d612725904d7d05cde39d572e3cf9651a24869e5036f1d6af3c3f2e09611e",
+    "path": "art/products/ed6d612725904d7d05cd.webp",
+    "review": "original-editorial-only"
   }
 }
