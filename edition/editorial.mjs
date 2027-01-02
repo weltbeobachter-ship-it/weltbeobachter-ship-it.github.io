@@ -62,5 +62,133 @@ export const extra=[
       "Szampon z olejem kokosowym.",
       "Шампунь с кокосовым маслом."
     ]
+  },
+  {
+    "id": "obf-00012044045381",
+    "code": "0012044045381",
+    "brand": "Old Spice",
+    "name": "Alpine Deodorant · 85 g",
+    "category": "personal-care",
+    "sha256": "72ff21fd84df22406662ceeebd93d7e70c787b38119dabee73440634a4705adc",
+    "notes": [
+      "Deostick mit Hanfsamenöl.",
+      "Deodorant stick with hemp seed oil.",
+      "مزيل عرق صلب بزيت بذور القنب.",
+      "Kenevir tohumu yağlı stick deodorant.",
+      "Dezodorant w sztyfcie z olejem konopnym.",
+      "Дезодорант-стик с маслом семян конопли."
+    ]
+  },
+  {
+    "id": "obf-00020714434878",
+    "code": "0020714434878",
+    "brand": "Clinique",
+    "name": "Redness Solutions Instant Relief Mineral Pressed Powder · 11.6 g",
+    "category": "makeup",
+    "sha256": "731c3ba7884511ce4dfb8dd82a433eb82b73323a3e9f9c4fda0c09d8fb716366",
+    "notes": [
+      "Gepresster Mineralpuder der Linie Redness Solutions.",
+      "Pressed mineral powder from the Redness Solutions range.",
+      "بودرة معدنية مضغوطة من مجموعة Redness Solutions.",
+      "Redness Solutions serisinden sıkıştırılmış mineral pudra.",
+      "Prasowany puder mineralny z linii Redness Solutions.",
+      "Компактная минеральная пудра серии Redness Solutions."
+    ]
+  },
+  {
+    "id": "obf-00022400011776",
+    "code": "0022400011776",
+    "brand": "TRESemmé",
+    "name": "Keratin Repair Bond Plex Shampoo · 828 ml",
+    "category": "personal-care",
+    "sha256": "6e90b3d18b251658324e985332da6afab68f1884fcf079018a4955a72f78211d",
+    "notes": [
+      "Shampoo im schwarzen Spender, vor der Spülung.",
+      "Black pump bottle, the shampoo step before conditioner.",
+      "الشامبو في العبوة السوداء بمضخة، يُستخدم قبل البلسم.",
+      "Saç kreminden önce kullanılan siyah pompalı şampuan.",
+      "Szampon w czarnej butelce z pompką, przed odżywką.",
+      "Шампунь в чёрном флаконе с помпой, до кондиционера."
+    ]
+  },
+  {
+    "id": "obf-00022400011813",
+    "code": "0022400011813",
+    "brand": "TRESemmé",
+    "name": "Keratin Repair Bond Plex Conditioner · 828 ml",
+    "category": "personal-care",
+    "sha256": "7243df84299c4184d8393e88537f93e78d8fdc93d16a1308c72064cf656cf21d",
+    "notes": [
+      "Die weiße Flasche enthält die Spülung für die Haarwäsche.",
+      "The white bottle is the conditioning step after shampoo.",
+      "العبوة البيضاء للبلسم بعد غسل الشعر بالشامبو.",
+      "Beyaz şişedeki saç kremi şampuandan sonra kullanılır.",
+      "Biała butelka zawiera odżywkę po szamponie.",
+      "В белом флаконе кондиционер после шампуня."
+    ]
+  },
+  {
+    "id": "obf-00037000393160",
+    "code": "0037000393160",
+    "brand": "Old Spice",
+    "name": "Pure Sport Body Wash · 532 ml",
+    "category": "personal-care",
+    "sha256": "64efa2f4daecf5a00c6b98b6f088c05e0f976a3d1eee6fa4708d5985c9365bfb",
+    "notes": [
+      "Duschgel der Duftlinie Pure Sport.",
+      "Body wash in the Pure Sport scent.",
+      "غسول للجسم برائحة بيور سبورت.",
+      "Pure Sport kokulu duş jeli.",
+      "Żel pod prysznic o zapachu Pure Sport.",
+      "Гель для душа с ароматом Pure Sport."
+    ]
+  },
+  {
+    "id": "obf-00037000733591",
+    "code": "0037000733591",
+    "brand": "Old Spice",
+    "name": "Bearglove Body + Face Wash · 987 ml",
+    "category": "personal-care",
+    "sha256": "af27bb7788e382ae2507070d1fd3a9aaf9a2cc9fd2a36d583bfb5be28c75fe23",
+    "notes": [
+      "Für Gesicht und Körper mit fruchtigem Duft.",
+      "Face and body wash with a crisp orchard scent.",
+      "غسول للوجه والجسم برائحة فواكه البستان.",
+      "Meyve bahçesi kokulu yüz ve vücut temizleyici.",
+      "Żel do twarzy i ciała o zapachu owocowego sadu.",
+      "Гель для лица и тела с ароматом фруктового сада."
+    ]
+  },
+  {
+    "id": "obf-00037000789291",
+    "code": "0037000789291",
+    "brand": "Old Spice",
+    "name": "High Seas Deodorant · 85 g",
+    "category": "personal-care",
+    "sha256": "7bd11553b67286330b4a2ef8312676ced5c0df6f8e5cf73a8067b1ef7563297d",
+    "notes": [
+      "Deostick mit maritimem Duftprofil.",
+      "Deodorant stick with an ocean-inspired scent.",
+      "مزيل عرق صلب بطابع عطري بحري.",
+      "Deniz esintili stick deodorant.",
+      "Dezodorant w sztyfcie o morskim zapachu.",
+      "Дезодорант-стик с морским ароматом."
+    ]
+  },
+  {
+    "id": "obf-00055451787109",
+    "code": "0055451787109",
+    "brand": "TRESemmé",
+    "name": "Extra Hold Hairspray · 311 g",
+    "category": "personal-care",
+    "sha256": "7f16b9985599edec94e464db76ae56631b80fe6fa0b64690808924d38da52dce",
+    "notes": [
+      "Haarspray mit Halt 4 von 5.",
+      "Hairspray rated 4 out of 5 for hold.",
+      "بخاخ شعر بدرجة تثبيت ٤ من ٥.",
+      "Tutuş seviyesi 5 üzerinden 4 olan saç spreyi.",
+      "Lakier do włosów o utrwaleniu 4 na 5.",
+      "Лак для волос с фиксацией 4 из 5."
+    ]
   }
 ]

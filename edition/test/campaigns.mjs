@@ -15,7 +15,7 @@ try{
  const [id,r]=rows[i]
  await p.goto(site+'/ar/product/'+route(id),{waitUntil:'domcontentloaded'})
  const img=p.locator('.profile img.campaign')
- await img.waitFor()
+ await img.waitFor({timeout:15000}).catch(async()=>{console.log(id,p.url(),(await p.title()));throw Error(id)})
  const packed=await img.getAttribute('data-art');assert.equal(packed||new URL(await img.getAttribute('src'),site).pathname.slice(1),r.path)
  assert.equal(await p.locator('.profile h3').first().textContent(),r.name)
  await img.scrollIntoViewIfNeeded()

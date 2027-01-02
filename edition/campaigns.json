@@ -5650,5 +5650,77 @@
     "digest": "050faf504f2e4ad177869c108553598abebea15e2235628aedf6f4c8a4698d92",
     "path": "art/products/050faf504f2e4ad17786.webp",
     "review": "original-editorial-only"
+  },
+  "obf-00012044045381": {
+    "name": "Alpine Deodorant · 85 g",
+    "brand": "Old Spice",
+    "source": "6ea3aa10f4a1d05cf6200c4eb5a059ce7cc8dc27e7fcfb1b306bef9831f80f9e",
+    "panel": 0,
+    "digest": "bad0701cb020bad72659f6aca8adf3d9762d6ea76bba5de23e1f653208fb951e",
+    "path": "art/products/bad0701cb020bad72659.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-00020714434878": {
+    "name": "Redness Solutions Instant Relief Mineral Pressed Powder · 11.6 g",
+    "brand": "Clinique",
+    "source": "6ea3aa10f4a1d05cf6200c4eb5a059ce7cc8dc27e7fcfb1b306bef9831f80f9e",
+    "panel": 1,
+    "digest": "1eefbab304ae16445ea7cde0ea389457c52ae11b6c68532481182223f8c67462",
+    "path": "art/products/1eefbab304ae16445ea7.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-00022400011776": {
+    "name": "Keratin Repair Bond Plex Shampoo · 828 ml",
+    "brand": "TRESemmé",
+    "source": "6ea3aa10f4a1d05cf6200c4eb5a059ce7cc8dc27e7fcfb1b306bef9831f80f9e",
+    "panel": 2,
+    "digest": "1e59209d870dfde3021493446e3eb4c04cfa9abd40a12da266d22a62ddd35d02",
+    "path": "art/products/1e59209d870dfde30214.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-00022400011813": {
+    "name": "Keratin Repair Bond Plex Conditioner · 828 ml",
+    "brand": "TRESemmé",
+    "source": "6ea3aa10f4a1d05cf6200c4eb5a059ce7cc8dc27e7fcfb1b306bef9831f80f9e",
+    "panel": 3,
+    "digest": "75273008b836d34a84af7735a0b085ce5d683cad041773094cc229c6b2bf6b7f",
+    "path": "art/products/75273008b836d34a84af.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-00037000393160": {
+    "name": "Pure Sport Body Wash · 532 ml",
+    "brand": "Old Spice",
+    "source": "3d834128ceb049b39d876031a8ba3b6890e8d3711e2cd21b22bf68e9768d66b0",
+    "panel": 0,
+    "digest": "53666cd3100f88dbb05c59995e2f52caee782a0941d0bca566833db970967652",
+    "path": "art/products/53666cd3100f88dbb05c.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-00037000733591": {
+    "name": "Bearglove Body + Face Wash · 987 ml",
+    "brand": "Old Spice",
+    "source": "3d834128ceb049b39d876031a8ba3b6890e8d3711e2cd21b22bf68e9768d66b0",
+    "panel": 1,
+    "digest": "3d990ce6700f8da94cc92eeb123a5bf5376b57bf1e5236cee031c2c5d4c175d5",
+    "path": "art/products/3d990ce6700f8da94cc9.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-00037000789291": {
+    "name": "High Seas Deodorant · 85 g",
+    "brand": "Old Spice",
+    "source": "3d834128ceb049b39d876031a8ba3b6890e8d3711e2cd21b22bf68e9768d66b0",
+    "panel": 2,
+    "digest": "1a930bb355b5cf2c2bd485d78fe58833c9bdaf1b685d5e1683b186b21a01012e",
+    "path": "art/products/1a930bb355b5cf2c2bd4.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-00055451787109": {
+    "name": "Extra Hold Hairspray · 311 g",
+    "brand": "TRESemmé",
+    "source": "3d834128ceb049b39d876031a8ba3b6890e8d3711e2cd21b22bf68e9768d66b0",
+    "panel": 3,
+    "digest": "a8fe3adbf1402da2cd6ba681ae48735ba287a6193cb6be0d006a58bba85d2a03",
+    "path": "art/products/a8fe3adbf1402da2cd6b.webp",
+    "review": "original-editorial-only"
   }
 }
