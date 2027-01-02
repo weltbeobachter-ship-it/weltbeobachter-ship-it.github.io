@@ -7639,5 +7639,113 @@
     "digest": "1c34b4fc5c9da4d00b3c390a502db7f2f43c0a0fd4ac3de8f74a74c18eee34b1",
     "path": "art/products/1c34b4fc5c9da4d00b3c.webp",
     "review": "original-editorial-only"
+  },
+  "obf-04010355218711": {
+    "name": "Invisible 48h Deo Roll-On · 50 ml",
+    "brand": "alverde",
+    "source": "5e4ec77b46896bfabe87db11c987abdd71f6498ac2ddf89f5321e600e02ffa5b",
+    "panel": 0,
+    "digest": "fee21524b70e3ee1fff8e18b7ac0d60995bfc7f66aa12308b76f3ce8324e2d48",
+    "path": "art/products/fee21524b70e3ee1fff8.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-04010355306555": {
+    "name": "Anti-Schuppen Shampoo · 200 ml",
+    "brand": "alverde",
+    "source": "5e4ec77b46896bfabe87db11c987abdd71f6498ac2ddf89f5321e600e02ffa5b",
+    "panel": 1,
+    "digest": "9ac677a66592a01f219956178d772b5350928528e6d3f6e840e43929cb0bd80c",
+    "path": "art/products/9ac677a66592a01f2199.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-04010355341372": {
+    "name": "Shampoo Volumen Maracuja · 300 ml",
+    "brand": "Balea",
+    "source": "5e4ec77b46896bfabe87db11c987abdd71f6498ac2ddf89f5321e600e02ffa5b",
+    "panel": 2,
+    "digest": "a19194d909e802df700c6e0bb3b541011ca8d6a2883b8f91982bc34a066a1c71",
+    "path": "art/products/a19194d909e802df700c.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-04010355347282": {
+    "name": "Volumen Shampoo · 200 ml",
+    "brand": "alverde",
+    "source": "5e4ec77b46896bfabe87db11c987abdd71f6498ac2ddf89f5321e600e02ffa5b",
+    "panel": 3,
+    "digest": "0829b88a0837b0fa1eb2420ba300e2d49b9cd519dc909fc870d917b416da2e07",
+    "path": "art/products/0829b88a0837b0fa1eb2.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-04010355295064": {
+    "name": "Men Fresh Anti-Transpirant Spray · 200 ml",
+    "brand": "Balea",
+    "source": "1b2fd2f0b1aa045701bf84f70927a0ea43820a97bf53f6341cc3609cfe83ff3d",
+    "panel": 0,
+    "digest": "ec03477612774cc027ef90d99ef1caa5302209a6776ffca4972b9f12093cd8f3",
+    "path": "art/products/ec03477612774cc027ef.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-04010355409256": {
+    "name": "Men Fresh Anti-Transpirant Roll-On · 50 ml",
+    "brand": "Balea",
+    "source": "1b2fd2f0b1aa045701bf84f70927a0ea43820a97bf53f6341cc3609cfe83ff3d",
+    "panel": 1,
+    "digest": "cb1d50d0bd88ac2638d6eef378169199eb3067c2b1d7e5ca844d8330de496102",
+    "path": "art/products/cb1d50d0bd88ac2638d6.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-04015600723446": {
+    "name": "Apple Fresh · 300 ml",
+    "brand": "Head & Shoulders",
+    "source": "1b2fd2f0b1aa045701bf84f70927a0ea43820a97bf53f6341cc3609cfe83ff3d",
+    "panel": 2,
+    "digest": "73abc27e16ac69bb85b4d3d7c0e239928bfd7e22f79205e3964ea78136c34a74",
+    "path": "art/products/73abc27e16ac69bb85b4.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-04015600723583": {
+    "name": "Classic 2 in 1 · 270 ml",
+    "brand": "Head & Shoulders",
+    "source": "1b2fd2f0b1aa045701bf84f70927a0ea43820a97bf53f6341cc3609cfe83ff3d",
+    "panel": 3,
+    "digest": "81d5bb6498129ca8aaec4875c0fff8bb9b18643fbe4a9103689311bc178b8743",
+    "path": "art/products/81d5bb6498129ca8aaec.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-04015600723613": {
+    "name": "Anti-Démangeaisons Eucalyptus · 300 ml",
+    "brand": "Head & Shoulders",
+    "source": "8f8548b9e332695fcdd674f0ba5847876cb51550c7b95cc6278516d5c409af05",
+    "panel": 0,
+    "digest": "438b7347c942e744d2b8935bc7ffbbfdf9f646067fe1aca3b022ca25b4bc427b",
+    "path": "art/products/438b7347c942e744d2b8.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-04015600723675": {
+    "name": "Menthol Fresh · 300 ml",
+    "brand": "Head & Shoulders",
+    "source": "8f8548b9e332695fcdd674f0ba5847876cb51550c7b95cc6278516d5c409af05",
+    "panel": 1,
+    "digest": "130bfaf1e50a9ccdd98ce8b06e15bc71c9b9b0810a1e86f4e3428d1a9a8da77a",
+    "path": "art/products/130bfaf1e50a9ccdd98c.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-04015600723736": {
+    "name": "Sensitive 2 in 1 · 270 ml",
+    "brand": "Head & Shoulders",
+    "source": "8f8548b9e332695fcdd674f0ba5847876cb51550c7b95cc6278516d5c409af05",
+    "panel": 2,
+    "digest": "6f92a02f68141c4b0ffb26fba5510391c4a6a28e0c8068475fc21cc90bd1be47",
+    "path": "art/products/6f92a02f68141c4b0ffb.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-04015600734350": {
+    "name": "Classic Conditioner · 250 ml",
+    "brand": "Head & Shoulders",
+    "source": "8f8548b9e332695fcdd674f0ba5847876cb51550c7b95cc6278516d5c409af05",
+    "panel": 3,
+    "digest": "82f9f6345afca9d9feff7f0dd517b5b36893365188fbe35958bcdb1a0236735e",
+    "path": "art/products/82f9f6345afca9d9feff.webp",
+    "review": "original-editorial-only"
   }
 }

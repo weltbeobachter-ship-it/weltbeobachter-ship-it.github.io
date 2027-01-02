@@ -3598,5 +3598,197 @@ export const extra=[
       "Żel z limbą i dębem.",
       "Гель с кедровой сосной и дубом."
     ]
+  },
+  {
+    "id": "obf-04010355218711",
+    "code": "4010355218711",
+    "brand": "alverde",
+    "name": "Invisible 48h Deo Roll-On · 50 ml",
+    "category": "personal-care",
+    "sha256": "e1529e95c65a47e992b08f855fea0dbe660446581233ec589b4c022ba55c0c7e",
+    "notes": [
+      "Ohne Zusatz von Aluminiumsalzen.",
+      "Roll-on without added aluminium salts.",
+      "مزيل عرق دوار دون أملاح ألومنيوم مضافة.",
+      "Alüminyum tuzu ilavesiz roll-on.",
+      "Dezodorant bez dodatku soli glinu.",
+      "Дезодорант без добавления солей алюминия."
+    ]
+  },
+  {
+    "id": "obf-04010355306555",
+    "code": "4010355306555",
+    "brand": "alverde",
+    "name": "Anti-Schuppen Shampoo · 200 ml",
+    "category": "personal-care",
+    "sha256": "d38a7b2b61c60cee47f05bef7b0c2ed396240c86e768ddc39a01e8c7ffc21fc2",
+    "notes": [
+      "Paranuss und Rosmarin für schuppige Kopfhaut.",
+      "Brazil nut and rosemary anti-dandruff shampoo.",
+      "شامبو ضد القشرة بالجوز البرازيلي وإكليل الجبل.",
+      "Brezilya cevizli ve biberiyeli kepek şampuanı.",
+      "Szampon z orzechem brazylijskim i rozmarynem.",
+      "Шампунь с бразильским орехом и розмарином."
+    ]
+  },
+  {
+    "id": "obf-04010355341372",
+    "code": "4010355341372",
+    "brand": "Balea",
+    "name": "Shampoo Volumen Maracuja · 300 ml",
+    "category": "personal-care",
+    "sha256": "244cf98751825f28a5ad5fbbd0940dfb939e6ee70537f4a76970a4c9e48df750",
+    "notes": [
+      "Maracujaduft für feines Haar.",
+      "Passion fruit scented shampoo for fine hair.",
+      "شامبو للشعر الرفيع بعطر الباشن فروت.",
+      "İnce telli saçlara çarkıfelek kokulu şampuan.",
+      "Szampon o zapachu marakui do cienkich włosów.",
+      "Шампунь с ароматом маракуйи для тонких волос."
+    ]
+  },
+  {
+    "id": "obf-04010355347282",
+    "code": "4010355347282",
+    "brand": "alverde",
+    "name": "Volumen Shampoo · 200 ml",
+    "category": "personal-care",
+    "sha256": "30b14fdcf4c1f238cd077c6f70c4127e9597b9f33b16cab186f360fcf3f66b8d",
+    "notes": [
+      "Bambus und Orangenminze für feines Haar.",
+      "Bamboo and orange mint shampoo for fine hair.",
+      "شامبو بالخيزران ونعناع البرتقال للشعر الرفيع.",
+      "Bambu ve portakal naneli şampuan.",
+      "Szampon z bambusem i miętą pomarańczową.",
+      "Шампунь с бамбуком и апельсиновой мятой."
+    ]
+  },
+  {
+    "id": "obf-04010355295064",
+    "code": "4010355295064",
+    "brand": "Balea",
+    "name": "Men Fresh Anti-Transpirant Spray · 200 ml",
+    "category": "personal-care",
+    "sha256": "d7bf2365d1309b268308ef1ae39629f5bf019785cfb44ca678aa5495ff0fb7de",
+    "notes": [
+      "Alkoholfreies Spray der Fresh-Serie.",
+      "Alcohol-free Fresh spray.",
+      "بخاخ فريش بلا كحول.",
+      "Alkolsüz Fresh sprey.",
+      "Spray Fresh bez alkoholu.",
+      "Спрей Fresh без спирта."
+    ]
+  },
+  {
+    "id": "obf-04010355409256",
+    "code": "4010355409256",
+    "brand": "Balea",
+    "name": "Men Fresh Anti-Transpirant Roll-On · 50 ml",
+    "category": "personal-care",
+    "sha256": "9f039365ce4a7b9ec395d2fe5a01779f97dedee2d4fffc90697326599b228444",
+    "notes": [
+      "Alkoholfreier Fresh-Roller.",
+      "Alcohol-free Fresh roll-on.",
+      "فريش بعبوة دوارة بلا كحول.",
+      "Alkolsüz Fresh roll-on.",
+      "Fresh w kulce bez alkoholu.",
+      "Роликовый Fresh без спирта."
+    ]
+  },
+  {
+    "id": "obf-04015600723446",
+    "code": "4015600723446",
+    "brand": "Head & Shoulders",
+    "name": "Apple Fresh · 300 ml",
+    "category": "personal-care",
+    "sha256": "43f984ffea7b13876fb64ea08bb52d9bb90b019d1302aa36a5b25953c09ad94d",
+    "notes": [
+      "Anti-Schuppen-Shampoo mit Apfelduft.",
+      "Apple-scented anti-dandruff shampoo.",
+      "شامبو ضد القشرة برائحة التفاح.",
+      "Elma kokulu kepek karşıtı şampuan.",
+      "Szampon przeciwłupieżowy o zapachu jabłka.",
+      "Шампунь против перхоти с ароматом яблока."
+    ]
+  },
+  {
+    "id": "obf-04015600723583",
+    "code": "4015600723583",
+    "brand": "Head & Shoulders",
+    "name": "Classic 2 in 1 · 270 ml",
+    "category": "personal-care",
+    "sha256": "765ee4e55d9e0f87779f2e7aa174d49bee5addf6a99d229edc05f2fe543163ad",
+    "notes": [
+      "Shampoo und Spülung in einer Flasche.",
+      "Shampoo and conditioner in one bottle.",
+      "شامبو وبلسم في عبوة واحدة.",
+      "Şampuan ve saç kremi bir arada.",
+      "Szampon i odżywka w jednej butelce.",
+      "Шампунь и кондиционер в одном флаконе."
+    ]
+  },
+  {
+    "id": "obf-04015600723613",
+    "code": "4015600723613",
+    "brand": "Head & Shoulders",
+    "name": "Anti-Démangeaisons Eucalyptus · 300 ml",
+    "category": "personal-care",
+    "sha256": "7401c7204fbdc04d0ce63b3a141ed8592e192df3a9155e3284c0785fef3ff888",
+    "notes": [
+      "Anti-Schuppen-Shampoo mit Eukalyptus.",
+      "Eucalyptus anti-dandruff shampoo.",
+      "شامبو ضد القشرة بالأوكالبتوس.",
+      "Okaliptüslü kepek karşıtı şampuan.",
+      "Szampon przeciwłupieżowy z eukaliptusem.",
+      "Шампунь против перхоти с эвкалиптом."
+    ]
+  },
+  {
+    "id": "obf-04015600723675",
+    "code": "4015600723675",
+    "brand": "Head & Shoulders",
+    "name": "Menthol Fresh · 300 ml",
+    "category": "personal-care",
+    "sha256": "3566d42902902119b574fd7c9225f125966f1d5e4c547f0410f84d3ef927aec3",
+    "notes": [
+      "Anti-Schuppen-Shampoo mit Menthol.",
+      "Menthol anti-dandruff shampoo.",
+      "شامبو ضد القشرة بالمنثول.",
+      "Mentollü kepek karşıtı şampuan.",
+      "Szampon przeciwłupieżowy z mentolem.",
+      "Шампунь против перхоти с ментолом."
+    ]
+  },
+  {
+    "id": "obf-04015600723736",
+    "code": "4015600723736",
+    "brand": "Head & Shoulders",
+    "name": "Sensitive 2 in 1 · 270 ml",
+    "category": "personal-care",
+    "sha256": "5a948a823d123519f36cc16e2ddcaa44ed5ba161bd8894971b8d1fcd9b6856d8",
+    "notes": [
+      "Shampoo und Spülung mit Aloe vera.",
+      "Combined shampoo and conditioner with aloe vera.",
+      "شامبو وبلسم بالألوفيرا.",
+      "Aloe veralı şampuan ve saç kremi.",
+      "Szampon z odżywką i aloesem.",
+      "Шампунь-кондиционер с алоэ."
+    ]
+  },
+  {
+    "id": "obf-04015600734350",
+    "code": "4015600734350",
+    "brand": "Head & Shoulders",
+    "name": "Classic Conditioner · 250 ml",
+    "category": "personal-care",
+    "sha256": "df69facbebf2eae41444d757326eff1f7acc1d716238904f958b8d676789b234",
+    "notes": [
+      "Separate Spülung für normales Haar.",
+      "Standalone conditioner for normal hair.",
+      "بلسم منفصل للشعر العادي.",
+      "Normal saçlar için ayrı saç kremi.",
+      "Osobna odżywka do normalnych włosów.",
+      "Отдельный кондиционер для нормальных волос."
+    ]
   }
 ]
