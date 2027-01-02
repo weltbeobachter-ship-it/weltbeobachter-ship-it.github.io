@@ -18,7 +18,7 @@ const products=allowed.products.map(({id,name,brand,category})=>{
 })
 import {extra} from './editorial.mjs'
 for(const {id,name,brand,category,code,sha256,notes} of extra){
- assert(/^\d{13}$/.test(code)&&id==='obf-'+code.padStart(14,'0')&&!byId.has(id)&&notes.length===langs.length)
+ assert(/^(?:\d{8}|\d{13})$/.test(code)&&[...code].reverse().reduce((s,c,i)=>s+c*(i%2?3:1),0)%10===0&&id==='obf-'+code.padStart(14,'0')&&!byId.has(id)&&notes.length===langs.length)
  const art=JSON.parse(read('campaigns.json'))[id]
  assert(art?.review==='original-editorial-only'&&/^[a-f0-9]{64}$/.test(sha256))
  const file='site/'+art.path

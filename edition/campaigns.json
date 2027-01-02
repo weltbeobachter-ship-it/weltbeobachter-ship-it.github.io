@@ -5794,5 +5794,113 @@
     "digest": "3545b769d5435736039cbc9b7a648b32e1b0413e446703a2dee86b260a518faf",
     "path": "art/products/3545b769d5435736039c.webp",
     "review": "original-editorial-only"
+  },
+  "obf-00769915195835": {
+    "name": "Lactic Acid 10% + HA · 30 ml",
+    "brand": "The Ordinary",
+    "source": "863dd7123df75e541f0abe4ac3038a0a45cc187fc45a97a91aa847d0f225dae7",
+    "panel": 0,
+    "digest": "469db98e15681e4f41f59b66aed85c6130c09a244123b5d53e37c1c07fedfe66",
+    "path": "art/products/469db98e15681e4f41f5.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-00773602690183": {
+    "name": "Skinfinish Sunstruck Matte Bronzer · 8 g",
+    "brand": "MAC",
+    "source": "1fb5966f4a06f5ae2b5ee64e94e859832e343687edde1fa09babed4119227cd3",
+    "panel": 1,
+    "digest": "55b544c39493592f96426426385c8e61e10d2447312b3989e7ff6e196b82901a",
+    "path": "art/products/55b544c39493592f9642.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-00773602736850": {
+    "name": "Studio Fix Powder Plus Foundation NC13 · 12 g",
+    "brand": "MAC",
+    "source": "1fb5966f4a06f5ae2b5ee64e94e859832e343687edde1fa09babed4119227cd3",
+    "panel": 2,
+    "digest": "1732f6b2a8186e2fed074e3ffc234ee64f6013591780ba558f8c55fb8230080a",
+    "path": "art/products/1732f6b2a8186e2fed07.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-00850005911395": {
+    "name": "Clean + Fresh Face & Body Soap · 100 g",
+    "brand": "AXE",
+    "source": "1fb5966f4a06f5ae2b5ee64e94e859832e343687edde1fa09babed4119227cd3",
+    "panel": 3,
+    "digest": "2024845120c933c6f5f582b9d9a1419c23636a310bc8c3472c49bf488f5751b6",
+    "path": "art/products/2024845120c933c6f5f5.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-00000001208559": {
+    "name": "LIPS Mauve · 10 ml",
+    "brand": "Cien",
+    "source": "35af1f7987326f49b98afffa239f57d0a243849724fcb828aaffdf5c553ca1b1",
+    "panel": 0,
+    "digest": "a55387d57ecf617cd9b6b894ff321e2a1f83df245b35215359ae1b563da1f6d3",
+    "path": "art/products/a55387d57ecf617cd9b6.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-00000020057060": {
+    "name": "Crème de Soin Corps · 250 ml",
+    "brand": "Cien",
+    "source": "35af1f7987326f49b98afffa239f57d0a243849724fcb828aaffdf5c553ca1b1",
+    "panel": 1,
+    "digest": "6daf91ac2acbc5746cdd33bfedeb46b5238a4e643f1fd4abc018809d9926bffd",
+    "path": "art/products/6daf91ac2acbc5746cdd.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-00000020179069": {
+    "name": "Moisturising Hand Cream · 75 ml",
+    "brand": "Cien",
+    "source": "35af1f7987326f49b98afffa239f57d0a243849724fcb828aaffdf5c553ca1b1",
+    "panel": 2,
+    "digest": "649be9aa40cef3472bfd022df11e7bfd5b49709c3c8d7c776e52b5ae89121e56",
+    "path": "art/products/649be9aa40cef3472bfd.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-00000020182199": {
+    "name": "Cream & Care Bain Moussant · 1000 ml",
+    "brand": "Cien",
+    "source": "35af1f7987326f49b98afffa239f57d0a243849724fcb828aaffdf5c553ca1b1",
+    "panel": 3,
+    "digest": "8c2c71e0dcaf0a20e898d41a4269a4c2496b23981482745a857b8e2a477caed2",
+    "path": "art/products/8c2c71e0dcaf0a20e898.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-00000020251970": {
+    "name": "Crème de Douche Sensitive · 300 ml",
+    "brand": "Cien",
+    "source": "306859f1e7e2e3e2ec6229eeca229b738c7a4050edc07746998e78c0abfbdf4e",
+    "panel": 0,
+    "digest": "80a4ecc1e21da3ec865df5bbe042f4b08888e0945f1afb6e2a739e9fb85ecf3b",
+    "path": "art/products/80a4ecc1e21da3ec865d.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-00000020277246": {
+    "name": "24h Time Control Crème pour la Peau · 50 ml",
+    "brand": "Cien",
+    "source": "306859f1e7e2e3e2ec6229eeca229b738c7a4050edc07746998e78c0abfbdf4e",
+    "panel": 1,
+    "digest": "51befc207fb2d0ef31df20c6a8824dd6871ee41392dab9a1dfb41843cadd1c66",
+    "path": "art/products/51befc207fb2d0ef31df.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-00000020283131": {
+    "name": "Q10 Crème de Jour · 50 ml",
+    "brand": "Cien",
+    "source": "306859f1e7e2e3e2ec6229eeca229b738c7a4050edc07746998e78c0abfbdf4e",
+    "panel": 2,
+    "digest": "5cc6eed14bc60effef8fee9438a42ddc158565a7de439332c61056df060cd055",
+    "path": "art/products/5cc6eed14bc60effef8f.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-00000020297190": {
+    "name": "Lotion pour le Corps · 250 ml",
+    "brand": "Cien",
+    "source": "306859f1e7e2e3e2ec6229eeca229b738c7a4050edc07746998e78c0abfbdf4e",
+    "panel": 3,
+    "digest": "5488eb8051321c57456ae8257580ed4e218b1c56d57abd67b8c6fb8521343823",
+    "path": "art/products/5488eb8051321c57456a.webp",
+    "review": "original-editorial-only"
   }
 }

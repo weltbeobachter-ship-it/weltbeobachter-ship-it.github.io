@@ -318,5 +318,197 @@ export const extra=[
       "Emulsja z serii retinoidów, odrębna od wersji w skwalanie.",
       "Эмульсия из серии ретиноидов, отличная от версии в сквалане."
     ]
+  },
+  {
+    "id": "obf-00769915195835",
+    "code": "0769915195835",
+    "brand": "The Ordinary",
+    "name": "Lactic Acid 10% + HA · 30 ml",
+    "category": "beauty-skincare",
+    "sha256": "6fa0212427b55210167e8a8d442cc58bd6e0cddae08fc5a2198df3f353d82ab6",
+    "notes": [
+      "Milchsäure in der 10%-Variante mit HA.",
+      "The 10% lactic acid variant with HA.",
+      "تركيبة حمض اللاكتيك بتركيز ١٠٪ مع HA.",
+      "HA içeren %10 laktik asit.",
+      "Wariant z 10% kwasu mlekowego i HA.",
+      "Вариант с 10% молочной кислоты и HA."
+    ]
+  },
+  {
+    "id": "obf-00773602690183",
+    "code": "0773602690183",
+    "brand": "MAC",
+    "name": "Skinfinish Sunstruck Matte Bronzer · 8 g",
+    "category": "makeup",
+    "sha256": "32063ec5f9dae695cc580a34c9740cb77dcae2b2883eeee520cadcf4cf1d37cf",
+    "notes": [
+      "Matter Bronzer in einer kupferfarbenen Dose.",
+      "Matte bronzer in a copper-toned compact.",
+      "برونزر مطفي في علبة نحاسية اللون.",
+      "Bakır renkli kutuda mat bronzer.",
+      "Matowy bronzer w miedzianym opakowaniu.",
+      "Матовый бронзер в футляре медного цвета."
+    ]
+  },
+  {
+    "id": "obf-00773602736850",
+    "code": "0773602736850",
+    "brand": "MAC",
+    "name": "Studio Fix Powder Plus Foundation NC13 · 12 g",
+    "category": "makeup",
+    "sha256": "3169b352f9484ee62cf497c8f42e243a96696c1c723c267f08682a68e2da2f62",
+    "notes": [
+      "Kompaktfoundation im Farbton NC13.",
+      "Powder foundation in shade NC13.",
+      "كريم أساس بودرة بدرجة NC13.",
+      "NC13 tonunda pudra fondöten.",
+      "Podkład w pudrze w odcieniu NC13.",
+      "Пудра-основа оттенка NC13."
+    ]
+  },
+  {
+    "id": "obf-00850005911395",
+    "code": "0850005911395",
+    "brand": "AXE",
+    "name": "Clean + Fresh Face & Body Soap · 100 g",
+    "category": "personal-care",
+    "sha256": "ace05eff389c30d522ddfcd15ca2143808d921d9d148bdfd22b66980f7c41577",
+    "notes": [
+      "Seife mit Zedernholzduft für Gesicht und Körper.",
+      "Cedarwood-scented face and body soap.",
+      "صابون للوجه والجسم برائحة خشب الأرز.",
+      "Sedir kokulu yüz ve vücut sabunu.",
+      "Mydło do twarzy i ciała o zapachu cedru.",
+      "Мыло для лица и тела с ароматом кедра."
+    ]
+  },
+  {
+    "id": "obf-00000001208559",
+    "code": "01208559",
+    "brand": "Cien",
+    "name": "LIPS Mauve · 10 ml",
+    "category": "makeup",
+    "sha256": "52ba4eed9e197ea6abb426575a89bc80a108296be36098218aa7e440512798b7",
+    "notes": [
+      "Lippenkonturenstift und flüssiger Lippenstift in Mauve.",
+      "Mauve lip liner and liquid lipstick duo.",
+      "مجموعة موف تضم محدد شفاه وأحمر شفاه سائلًا.",
+      "Mauve dudak kalemi ve likit ruj seti.",
+      "Konturówka i pomadka w płynie w odcieniu Mauve.",
+      "Карандаш и жидкая помада в оттенке Mauve."
+    ]
+  },
+  {
+    "id": "obf-00000020057060",
+    "code": "20057060",
+    "brand": "Cien",
+    "name": "Crème de Soin Corps · 250 ml",
+    "category": "personal-care",
+    "sha256": "8be3ec342799d4c0860c2a80f32bcb9d9bc997092c2fa88100facbc108cdadee",
+    "notes": [
+      "Körpercreme im blauen Tiegel für trockene Haut.",
+      "Body cream for dry skin in a blue tub.",
+      "كريم جسم للبشرة الجافة في علبة زرقاء.",
+      "Kuru ciltler için mavi kutuda vücut kremi.",
+      "Krem do ciała dla suchej skóry w niebieskim słoiku.",
+      "Крем для тела для сухой кожи в синей банке."
+    ]
+  },
+  {
+    "id": "obf-00000020179069",
+    "code": "20179069",
+    "brand": "Cien",
+    "name": "Moisturising Hand Cream · 75 ml",
+    "category": "personal-care",
+    "sha256": "7522418c75ca00bb0f0a136a3f55a6207d4461568dfcb3787a1c60bf3ab2d1af",
+    "notes": [
+      "Handcreme mit kolloidalem Hafer.",
+      "Hand cream with colloidal oatmeal.",
+      "كريم لليدين بالشوفان الغروي.",
+      "Kolloidal yulaflı el kremi.",
+      "Krem do rąk z owsem koloidalnym.",
+      "Крем для рук с коллоидной овсянкой."
+    ]
+  },
+  {
+    "id": "obf-00000020182199",
+    "code": "20182199",
+    "brand": "Cien",
+    "name": "Cream & Care Bain Moussant · 1000 ml",
+    "category": "personal-care",
+    "sha256": "99c676330887b98c9a5c252913e36edf088c3f32eeb6e88cd0a212d843188f32",
+    "notes": [
+      "Schaumbad der Linie Cream & Care.",
+      "Bubble bath in the Cream & Care range.",
+      "رغوة استحمام من مجموعة Cream & Care.",
+      "Cream & Care serisinden banyo köpüğü.",
+      "Płyn do kąpieli z serii Cream & Care.",
+      "Пена для ванны серии Cream & Care."
+    ]
+  },
+  {
+    "id": "obf-00000020251970",
+    "code": "20251970",
+    "brand": "Cien",
+    "name": "Crème de Douche Sensitive · 300 ml",
+    "category": "personal-care",
+    "sha256": "b23f26d47097b886309264316e5efcabb113d2bdb6a4338dfff524d42ac84603",
+    "notes": [
+      "Duschcreme der Sensitive-Linie.",
+      "Shower cream from the Sensitive line.",
+      "كريم استحمام من مجموعة سينسيتيف.",
+      "Sensitive serisinden duş kremi.",
+      "Krem pod prysznic z linii Sensitive.",
+      "Крем для душа серии Sensitive."
+    ]
+  },
+  {
+    "id": "obf-00000020277246",
+    "code": "20277246",
+    "brand": "Cien",
+    "name": "24h Time Control Crème pour la Peau · 50 ml",
+    "category": "beauty-skincare",
+    "sha256": "241ae4737acaea2744a68f7e5bc455552d4dfde4630f86a3ee346314487bd2f6",
+    "notes": [
+      "Hautcreme mit Hyaluronsäure und Panthenol.",
+      "Skin cream with hyaluronic acid and panthenol.",
+      "كريم للبشرة بحمض الهيالورونيك والبانثينول.",
+      "Hyalüronik asit ve pantenollü krem.",
+      "Krem z kwasem hialuronowym i pantenolem.",
+      "Крем с гиалуроновой кислотой и пантенолом."
+    ]
+  },
+  {
+    "id": "obf-00000020283131",
+    "code": "20283131",
+    "brand": "Cien",
+    "name": "Q10 Crème de Jour · 50 ml",
+    "category": "beauty-skincare",
+    "sha256": "86c0d32319bfac5da7f2f10250b2678d373eed761979fd95287a97b76f397e92",
+    "notes": [
+      "Tagescreme mit Q10 und Vitamin E.",
+      "Day cream with Q10 and vitamin E.",
+      "كريم نهاري مع Q10 وفيتامين هـ.",
+      "Q10 ve E vitaminli gündüz kremi.",
+      "Krem na dzień z Q10 i witaminą E.",
+      "Дневной крем с Q10 и витамином E."
+    ]
+  },
+  {
+    "id": "obf-00000020297190",
+    "code": "20297190",
+    "brand": "Cien",
+    "name": "Lotion pour le Corps · 250 ml",
+    "category": "personal-care",
+    "sha256": "9e0a1af767da3dd4cdad2553c597aaa9c849090d2a3cbb8053e26ebcf16512b4",
+    "notes": [
+      "Körperlotion mit Avocadoöl und Panthenol.",
+      "Body lotion with avocado oil and panthenol.",
+      "لوشن جسم بزيت الأفوكادو والبانثينول.",
+      "Avokado yağlı ve pantenollü vücut losyonu.",
+      "Balsam z olejem z awokado i pantenolem.",
+      "Лосьон для тела с маслом авокадо и пантенолом."
+    ]
   }
 ]
