@@ -6010,5 +6010,41 @@
     "digest": "69ada6f038ec2326ca9b6cf6a602b35141c8dde9bcfdc18d2af7ab35fab0e59c",
     "path": "art/products/69ada6f038ec2326ca9b.webp",
     "review": "original-editorial-only"
+  },
+  "obf-03145891134308": {
+    "name": "COCO Eau de Parfum · 50 ml",
+    "brand": "Chanel",
+    "source": "2429db7f0210aafd065d4ade21cb9b4a694f680dc45cc39434f71c74090db9d2",
+    "panel": 0,
+    "digest": "37caf6b6b3be74ce0014977c58463d75c15454e15044502156f04384a3c5c216",
+    "path": "art/products/37caf6b6b3be74ce0014.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-03145891165708": {
+    "name": "COCO Mademoiselle Eau de Parfum · 200 ml",
+    "brand": "Chanel",
+    "source": "2429db7f0210aafd065d4ade21cb9b4a694f680dc45cc39434f71c74090db9d2",
+    "panel": 1,
+    "digest": "bd50f0c747fd9d5ce10cea77ad2db4ec1148c6a452ce8add0d85787cd9d2929a",
+    "path": "art/products/bd50f0c747fd9d5ce10c.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-03145891255607": {
+    "name": "N°5 Eau de Parfum · 200 ml",
+    "brand": "Chanel",
+    "source": "2429db7f0210aafd065d4ade21cb9b4a694f680dc45cc39434f71c74090db9d2",
+    "panel": 2,
+    "digest": "a88c50d4277e76537cdb72d18c3b58f6d3dd5c47a7fd62ba55d58c386d33f69c",
+    "path": "art/products/a88c50d4277e76537cdb.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-03181730142042": {
+    "name": "Dermo Hypo-Allergenic · 250 ml",
+    "brand": "Sanex",
+    "source": "2429db7f0210aafd065d4ade21cb9b4a694f680dc45cc39434f71c74090db9d2",
+    "panel": 3,
+    "digest": "8dad560179825c1ca33d7224bfde656d6ec4bce7f127552888e7a402f6da479f",
+    "path": "art/products/8dad560179825c1ca33d.webp",
+    "review": "original-editorial-only"
   }
 }

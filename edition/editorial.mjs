@@ -702,5 +702,69 @@ export const extra=[
       "Mleczko z witaminą E i olejem ze słodkich migdałów.",
       "Очищающее молочко с витамином E и маслом сладкого миндаля."
     ]
+  },
+  {
+    "id": "obf-03145891134308",
+    "code": "3145891134308",
+    "brand": "Chanel",
+    "name": "COCO Eau de Parfum · 50 ml",
+    "category": "fragrances",
+    "sha256": "3831e6ae2bd6759886c93578897625e15073ecb85dec0ec75ebb3270174b5915",
+    "notes": [
+      "COCO im Glasflakon mit schwarzem Etikett.",
+      "COCO in the black-label glass bottle.",
+      "كوكو بزجاجة تحمل ملصقًا أسود.",
+      "Siyah etiketli cam şişede COCO.",
+      "COCO w szklanym flakonie z czarną etykietą.",
+      "COCO в стеклянном флаконе с чёрной этикеткой."
+    ]
+  },
+  {
+    "id": "obf-03145891165708",
+    "code": "3145891165708",
+    "brand": "Chanel",
+    "name": "COCO Mademoiselle Eau de Parfum · 200 ml",
+    "category": "fragrances",
+    "sha256": "2f63e05b2e1d73f602a1c60ab8b769d931af0577378ba7bb587f6e8947787622",
+    "notes": [
+      "Großformat als Eau-de-Parfum-Spray.",
+      "Large-format eau de parfum spray.",
+      "عبوة بخاخ ماء العطر الكبيرة.",
+      "Büyük boy parfüm spreyi.",
+      "Duży format wody perfumowanej z atomizerem.",
+      "Большой формат парфюмерной воды с распылителем."
+    ]
+  },
+  {
+    "id": "obf-03145891255607",
+    "code": "3145891255607",
+    "brand": "Chanel",
+    "name": "N°5 Eau de Parfum · 200 ml",
+    "category": "fragrances",
+    "sha256": "297dbf9a91cba9f4fbb28755d46941c6aa4bac1f0194deb6ead64d055919f764",
+    "notes": [
+      "N°5 als Eau de Parfum im elfenbeinfarbenen Karton.",
+      "N°5 eau de parfum in the ivory carton.",
+      "ماء عطر رقم ٥ بعلبة عاجية.",
+      "Fildişi kutuda N°5 parfüm.",
+      "N°5 w pudełku w kolorze kości słoniowej.",
+      "Парфюмерная вода N°5 в коробке цвета слоновой кости."
+    ]
+  },
+  {
+    "id": "obf-03181730142042",
+    "code": "3181730142042",
+    "brand": "Sanex",
+    "name": "Dermo Hypo-Allergenic · 250 ml",
+    "category": "personal-care",
+    "sha256": "d3ac57b3ef1f8a67a86d39285b65ae336023d366b07c56d00f9a9c5239dcb2eb",
+    "notes": [
+      "Duschgel laut Etikett ohne Seife.",
+      "Shower gel labelled soap-free.",
+      "جل استحمام خالٍ من الصابون وفق الملصق.",
+      "Etikete göre sabunsuz duş jeli.",
+      "Według etykiety żel bez mydła.",
+      "Гель для душа без мыла согласно этикетке."
+    ]
   }
 ]
