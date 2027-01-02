@@ -4174,5 +4174,197 @@ export const extra=[
       "Szampon z awokado i masłem shea do łamliwych włosów.",
       "Шампунь с авокадо и маслом ши для ломких волос."
     ]
+  },
+  {
+    "id": "obf-04059729407443",
+    "code": "4059729407443",
+    "brand": "essence",
+    "name": "Tinted Kiss Hydrating Lip Tint · 4 ml",
+    "category": "makeup",
+    "sha256": "f93d15c222b6ea58ba9a6c53e7e0057495b5f7cc2a456fdb58144e52c9b86515",
+    "notes": [
+      "Flüssige Lippenfarbe ohne bestätigte Farbnummer.",
+      "Liquid lip tint, shade number unconfirmed.",
+      "ملوّن شفاه سائل، رقم الدرجة غير مؤكد.",
+      "Ton numarası doğrulanmamış likit dudak boyası.",
+      "Płynny tint bez potwierdzonego numeru koloru.",
+      "Жидкий тинт, номер оттенка не подтверждён."
+    ]
+  },
+  {
+    "id": "obf-04059729445438",
+    "code": "4059729445438",
+    "brand": "Catrice",
+    "name": "Care in Colours 040 Hot Take · 3 g",
+    "category": "makeup",
+    "sha256": "7aa8ceef6662a0b2c6cf019569fd73a030587e97707a39f1b3c0f45bd5aee4c3",
+    "notes": [
+      "Getönter Lippenbalsam in Hot Take.",
+      "Tinted lip balm in Hot Take.",
+      "بلسم شفاه ملون بدرجة هوت تيك.",
+      "Hot Take renkli dudak balmı.",
+      "Balsam w odcieniu Hot Take.",
+      "Бальзам оттенка Hot Take."
+    ]
+  },
+  {
+    "id": "obf-04059729518644",
+    "code": "4059729518644",
+    "brand": "essence",
+    "name": "The Super Peptide 03 Toffeetastic · 10 ml",
+    "category": "makeup",
+    "sha256": "cb0f5869977c010733162a337e02cf963d096f4d157659cb6a06c2c37d542109",
+    "notes": [
+      "Glänzende Lippenpflege in der Tube.",
+      "Glossy lip treatment in a squeeze tube.",
+      "عناية لامعة للشفاه بأنبوب ضغط.",
+      "Tüpte parlak dudak bakımı.",
+      "Błyszcząca pielęgnacja ust w tubce.",
+      "Блестящий уход для губ в тюбике."
+    ]
+  },
+  {
+    "id": "obf-04059729518712",
+    "code": "4059729518712",
+    "brand": "essence",
+    "name": "Hydra Kiss Lip Oil 06 Cranberry Is Back · 4 ml",
+    "category": "makeup",
+    "sha256": "77c2be946b7049eed432f28e13a4655cfd27d753955cddc51ed6c2afee3ac986",
+    "notes": [
+      "Lippenöl mit weichem Applikator.",
+      "Lip oil with a soft applicator.",
+      "زيت شفاه بأداة توزيع ناعمة.",
+      "Yumuşak aplikatörlü dudak yağı.",
+      "Olejek do ust z miękkim aplikatorem.",
+      "Масло для губ с мягким аппликатором."
+    ]
+  },
+  {
+    "id": "obf-04058172880070",
+    "code": "4058172880070",
+    "brand": "Balea",
+    "name": "Augen Make-up Entferner · 100 ml",
+    "category": "beauty-skincare",
+    "sha256": "a03615d30f0704305d8a6a0fc51e59f51108467c3193382024c16f7947aef79e",
+    "notes": [
+      "Ölfrei für wasserlösliches Make-up.",
+      "Oil-free remover for water-soluble eye makeup.",
+      "مزيل بلا زيوت لمكياج العيون القابل للذوبان في الماء.",
+      "Suda çözünen göz makyajı için yağsız temizleyici.",
+      "Beztłuszczowy płyn do zmywalnego makijażu oczu.",
+      "Средство без масел для снятия водорастворимого макияжа глаз."
+    ]
+  },
+  {
+    "id": "obf-04066447237429",
+    "code": "4066447237429",
+    "brand": "Balea",
+    "name": "Früchte Traum Family Shampoo · 500 ml",
+    "category": "personal-care",
+    "sha256": "613947426ab25f9e730c0ca098bda44966ead8a5f59d96c9ea6148ae6802ff7c",
+    "notes": [
+      "Fruchtiges Shampoo ohne Silikone.",
+      "Fruit-scented silicone-free shampoo.",
+      "شامبو بعطر الفواكه بلا سيليكون.",
+      "Meyve kokulu silikonsuz şampuan.",
+      "Owocowy szampon bez silikonów.",
+      "Шампунь без силиконов с фруктовым ароматом."
+    ]
+  },
+  {
+    "id": "obf-04066447376579",
+    "code": "4066447376579",
+    "brand": "Balea",
+    "name": "Soft Cotton Trockenshampoo · 200 ml",
+    "category": "personal-care",
+    "sha256": "297211dfb7315c5ec8e7b894d8089747c66a43765c0e1f8ceebc29ec4a200364",
+    "notes": [
+      "Trockenshampoo mit blumigem Duft.",
+      "Floral-scented dry shampoo.",
+      "شامبو جاف برائحة الأزهار.",
+      "Çiçek kokulu kuru şampuan.",
+      "Suchy szampon o kwiatowym zapachu.",
+      "Сухой шампунь с цветочным ароматом."
+    ]
+  },
+  {
+    "id": "obf-04066447384055",
+    "code": "4066447384055",
+    "brand": "alverde",
+    "name": "Men Fresh Nature Deocreme · 50 ml",
+    "category": "personal-care",
+    "sha256": "2b1658f8783136736a8ecc20ee6bf86f3daafb453bd5b48ea94eb5ca5b014ca2",
+    "notes": [
+      "Deocreme ohne Aluminiumsalze.",
+      "Cream deodorant without aluminium salts.",
+      "كريم مزيل للعرق بلا أملاح ألومنيوم.",
+      "Alüminyum tuzu içermeyen krem deodorant.",
+      "Dezodorant w kremie bez soli glinu.",
+      "Крем-дезодорант без солей алюминия."
+    ]
+  },
+  {
+    "id": "obf-04066447429411",
+    "code": "4066447429411",
+    "brand": "Balea",
+    "name": "Mandelblüte & Magnolie Cremedusche · 300 ml",
+    "category": "personal-care",
+    "sha256": "96503bcf852b2214953954e32052372d2109e345f62034c71215843820b5103e",
+    "notes": [
+      "Blumige Cremedusche",
+      "Floral shower cream",
+      "كريم استحمام بعبير الأزهار",
+      "Çiçek kokulu duş kremi",
+      "Kwiatowy krem pod prysznic",
+      "Цветочный крем для душа"
+    ]
+  },
+  {
+    "id": "obf-04066447468038",
+    "code": "4066447468038",
+    "brand": "Balea",
+    "name": "Feuchtigkeit Spülung Kokos und Papaya · 300 ml",
+    "category": "personal-care",
+    "sha256": "93a24208a51965566cee44bf4985a9d937b42c1064d39ddbc3cdf683df88fbca",
+    "notes": [
+      "Spülung mit Kokos- und Papayanote",
+      "Coconut and papaya conditioner",
+      "بلسم للشعر بجوز الهند والبابايا",
+      "Hindistan cevizli ve papayalı saç kremi",
+      "Odżywka kokos i papaja",
+      "Кондиционер с кокосом и папайей"
+    ]
+  },
+  {
+    "id": "obf-04066447523621",
+    "code": "4066447523621",
+    "brand": "alverde",
+    "name": "Shampoo Ultra Sensitiv · 200 ml",
+    "category": "personal-care",
+    "sha256": "fe9b91d8fc2846a80246e9db29f6249bad304053e862487406796d8045071a28",
+    "notes": [
+      "Shampoo ohne Parfum",
+      "Fragrance-free shampoo",
+      "شامبو خالٍ من العطر",
+      "Parfümsüz şampuan",
+      "Szampon bez substancji zapachowych",
+      "Шампунь без отдушки"
+    ]
+  },
+  {
+    "id": "obf-04066447806861",
+    "code": "4066447806861",
+    "brand": "Balea",
+    "name": "Professional Tiefenreinigung Shampoo · 250 ml",
+    "category": "personal-care",
+    "sha256": "ca840af91a7e3c941b208b4a2d018441aa4e6ddcd04e6f4cab6e9cad0eb9f281",
+    "notes": [
+      "Tiefenreinigung mit Menthol",
+      "Clarifying shampoo with menthol",
+      "شامبو للتنظيف العميق بالمنثول",
+      "Mentollü arındırıcı şampuan",
+      "Szampon oczyszczający z mentolem",
+      "Шампунь для глубокого очищения с ментолом"
+    ]
   }
 ]
