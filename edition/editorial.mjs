@@ -1006,5 +1006,69 @@ export const extra=[
       "Spray przeciwsłoneczny do ciała.",
       "Солнцезащитный спрей для тела."
     ]
+  },
+  {
+    "id": "obf-03337875474900",
+    "code": "3337875474900",
+    "brand": "Vichy",
+    "name": "Idéal Soleil SPF 30 · 200 ml",
+    "category": "beauty-skincare",
+    "sha256": "4bfa61a4adf544ea8fb26f7f4599d551facd4977b580aa3addfde18dd9fe66b5",
+    "notes": [
+      "Sonnengel für nasse oder trockene Haut laut Tube.",
+      "The tube identifies a milk-gel for wet or dry skin.",
+      "تصف العبوة قوامًا حليبيًا هلاميًا للبشرة المبللة أو الجافة.",
+      "Etikete göre ıslak veya kuru ciltler için süt jel.",
+      "Według etykiety mleczko w żelu na mokrą lub suchą skórę.",
+      "На тюбике указан гель-молочко для влажной или сухой кожи."
+    ]
+  },
+  {
+    "id": "obf-03337875543248",
+    "code": "3337875543248",
+    "brand": "Vichy",
+    "name": "Minéral 89 Daily Booster · 50 ml",
+    "category": "beauty-skincare",
+    "sha256": "648b42b10bb404393ebc1fd699b65c90ce2bef8e0fde04df2359a2d704f00a8e",
+    "notes": [
+      "Booster mit Mineralwasser und Hyaluronsäure.",
+      "Daily booster with mineral water and hyaluronic acid.",
+      "مستحضر يومي بمياه معدنية وحمض الهيالورونيك.",
+      "Mineralli su ve hyalüronik asit içeren günlük bakım.",
+      "Koncentrat z wodą mineralną i kwasem hialuronowym.",
+      "Концентрат с минеральной водой и гиалуроновой кислотой."
+    ]
+  },
+  {
+    "id": "obf-03337875597395",
+    "code": "3337875597395",
+    "brand": "CeraVe",
+    "name": "Moisturising Lotion · 473 ml",
+    "category": "beauty-skincare",
+    "sha256": "6e390bddeeb59c4becfa1bd94c564da83e577b75d0e375a6de68f0f620a05d08",
+    "notes": [
+      "Parfümfreie Lotion mit drei Ceramiden.",
+      "Fragrance-free lotion with three ceramides.",
+      "لوشن خالٍ من العطر بثلاثة أنواع من السيراميد.",
+      "Üç seramid içeren parfümsüz losyon.",
+      "Bezzapachowy balsam z trzema ceramidami.",
+      "Лосьон без отдушки с тремя церамидами."
+    ]
+  },
+  {
+    "id": "obf-03337875840620",
+    "code": "3337875840620",
+    "brand": "CeraVe",
+    "name": "Facial Moisturising Lotion AM SPF 30 · 52 ml",
+    "category": "beauty-skincare",
+    "sha256": "426b5d7f39200ceb5430b39b7f2fc5d6f2e94e0c11712ba5d5ade02ef2fb450b",
+    "notes": [
+      "Tagespflege mit Niacinamid und Ceramiden.",
+      "Daytime facial lotion with niacinamide and ceramides.",
+      "لوشن وجه نهاري بالنياسيناميد والسيراميد.",
+      "Niasinamid ve seramid içeren gündüz yüz losyonu.",
+      "Balsam do twarzy na dzień z niacynamidem i ceramidami.",
+      "Дневной лосьон для лица с ниацинамидом и церамидами."
+    ]
   }
 ]

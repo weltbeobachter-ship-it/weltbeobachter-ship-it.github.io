@@ -6181,5 +6181,41 @@
     "digest": "a4d3bf2d710bd64c4f9b96243f5f1864f7637134452c2a810841a0093608156e",
     "path": "art/products/a4d3bf2d710bd64c4f9b.webp",
     "review": "original-editorial-only"
+  },
+  "obf-03337875474900": {
+    "name": "Idéal Soleil SPF 30 · 200 ml",
+    "brand": "Vichy",
+    "source": "f7df5cda1ed45f217e6ea5fe8205dcae4428dae51f9221b540dc614252bc6f72",
+    "panel": 0,
+    "digest": "b01430bf9d52220ec071e4181a0a0730dd6102e6eb64adee24e96b83b31a1772",
+    "path": "art/products/b01430bf9d52220ec071.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-03337875543248": {
+    "name": "Minéral 89 Daily Booster · 50 ml",
+    "brand": "Vichy",
+    "source": "f7df5cda1ed45f217e6ea5fe8205dcae4428dae51f9221b540dc614252bc6f72",
+    "panel": 1,
+    "digest": "f9d15236136bfc0e9ad6e1bec6b4ca1a10c7b703a2c59bcc7b43930690c1104a",
+    "path": "art/products/f9d15236136bfc0e9ad6.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-03337875597395": {
+    "name": "Moisturising Lotion · 473 ml",
+    "brand": "CeraVe",
+    "source": "f7df5cda1ed45f217e6ea5fe8205dcae4428dae51f9221b540dc614252bc6f72",
+    "panel": 2,
+    "digest": "0a1cabbbd0d8f93ebc19115f7f293d8377a0f52bb8a1f359e30aa5dec9ea33c5",
+    "path": "art/products/0a1cabbbd0d8f93ebc19.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-03337875840620": {
+    "name": "Facial Moisturising Lotion AM SPF 30 · 52 ml",
+    "brand": "CeraVe",
+    "source": "f7df5cda1ed45f217e6ea5fe8205dcae4428dae51f9221b540dc614252bc6f72",
+    "panel": 3,
+    "digest": "82d8285f6345b138f242d72cbf9e27a57065fffcad954e4ef34e9a3064d7069e",
+    "path": "art/products/82d8285f6345b138f242.webp",
+    "review": "original-editorial-only"
   }
 }

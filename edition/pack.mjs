@@ -25,6 +25,6 @@ for(const l of langs){
 const archive=admin?'../studio.zip':'../edition.zip'
 execFileSync('tar.exe',['-a','-cf',archive,...files],{cwd:'dist'})
 const entries=execFileSync('tar.exe',['-tf',archive],{cwd:'dist',encoding:'utf8'}).split(/\r?\n/).filter(x=>x&&!x.endsWith('/'))
-assert(entries.length<1000)
+assert(entries.length<(process.argv.includes('--pages-cli')&&!admin?20000:1000))
 for(const [,p] of xml.matchAll(/<loc>https:\/\/magazin.beqva.de\/([^<]*)<\/loc>/g))assert(entries.includes(p.replace(/\/?$/,'/')+'index.html'))
 console.log(entries.length,archive)
