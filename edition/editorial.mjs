@@ -1262,5 +1262,245 @@ export const extra=[
       "Dezodorant w sztyfcie o zapachu piżma z pokrętłem.",
       "Дезодорант-стик с ароматом мускуса и колёсиком."
     ]
+  },
+  {
+    "id": "obf-03560070397921",
+    "code": "3560070397921",
+    "brand": "Carrefour",
+    "name": "Shampooing Doux Kiwi & Pamplemousse · 75 ml",
+    "category": "personal-care",
+    "sha256": "e65ce61f498fd8d3f0ceead62cd3806ef147da3a71a7aaee6fba8a0af99b6007",
+    "notes": [
+      "Reiseshampoo mit Kiwi- und Grapefruitmotiv.",
+      "Travel shampoo with kiwi and grapefruit on the label.",
+      "شامبو للسفر يحمل رسم الكيوي والجريب فروت.",
+      "Kivi ve greyfurt desenli seyahat şampuanı.",
+      "Szampon podróżny z motywem kiwi i grejpfruta.",
+      "Дорожный шампунь с рисунком киви и грейпфрута."
+    ]
+  },
+  {
+    "id": "obf-03560070883295",
+    "code": "3560070883295",
+    "brand": "Carrefour",
+    "name": "Gel Douche Orchidée · 250 ml",
+    "category": "personal-care",
+    "sha256": "384cc0a55af9da0eaab3143502b15d83c04ac854b8c1dee17c1d55d4e3f5b302",
+    "notes": [
+      "Duschgel mit Orchideenduft.",
+      "Orchid-scented shower gel.",
+      "جل استحمام بعبير الأوركيد.",
+      "Orkide kokulu duş jeli.",
+      "Żel pod prysznic o zapachu orchidei.",
+      "Гель для душа с ароматом орхидеи."
+    ]
+  },
+  {
+    "id": "obf-03560070883387",
+    "code": "3560070883387",
+    "brand": "Carrefour",
+    "name": "Gel Douche Menthe · 250 ml",
+    "category": "personal-care",
+    "sha256": "ced6ff14e7549ed636796d13bcd3da1a9dd201ad3769441cd47ff756b6453dc9",
+    "notes": [
+      "Minzduft im türkisfarbenen Duschgel.",
+      "Mint shower gel with a turquoise cap.",
+      "جل استحمام بالنعناع بغطاء فيروزي.",
+      "Turkuaz kapaklı naneli duş jeli.",
+      "Miętowy żel pod prysznic z turkusową nakrętką.",
+      "Мятный гель для душа с бирюзовой крышкой."
+    ]
+  },
+  {
+    "id": "obf-03560070883479",
+    "code": "3560070883479",
+    "brand": "Carrefour",
+    "name": "Gel Douche Hypoallergénique · 750 ml",
+    "category": "personal-care",
+    "sha256": "544adc40a285fa7b80dae84ed2d3f5bc79101b31278ba48388deac9ed6272f56",
+    "notes": [
+      "Duschgel für empfindliche Haut im Pumpspender.",
+      "Pump format labelled for sensitive skin.",
+      "جل استحمام بمضخة مخصص للبشرة الحساسة بحسب الملصق.",
+      "Hassas ciltler için pompalı duş jeli.",
+      "Żel do skóry wrażliwej w butelce z pompką.",
+      "Гель для чувствительной кожи с дозатором."
+    ]
+  },
+  {
+    "id": "obf-03560070900336",
+    "code": "3560070900336",
+    "brand": "Carrefour",
+    "name": "Shampooing Antipelliculaire Intensif Cheveux Gras · 400 ml",
+    "category": "personal-care",
+    "sha256": "35b5bb97fa23cbf15be6199829bdff9f0399723a30042c1f9dee24aeff7cd107",
+    "notes": [
+      "Grünes Etikett für fettiges Haar.",
+      "The green label marks the oily hair version.",
+      "الملصق الأخضر يميز شامبو القشرة للشعر الدهني.",
+      "Yeşil etiket yağlı saçlar içindir.",
+      "Zielona etykieta oznacza wersję do włosów tłustych.",
+      "Зелёная этикетка обозначает вариант для жирных волос."
+    ]
+  },
+  {
+    "id": "obf-03560070900367",
+    "code": "3560070900367",
+    "brand": "Carrefour",
+    "name": "Shampooing Antipelliculaire Intensif Cheveux Normaux · 400 ml",
+    "category": "personal-care",
+    "sha256": "028cc038fa3ec7e2c5512c5c9fb3d00ee78cb81f971ebd6067187fec6439463d",
+    "notes": [
+      "Blaues Etikett für normales Haar.",
+      "The blue label distinguishes the normal hair shampoo.",
+      "الملصق الأزرق يميز شامبو القشرة للشعر العادي.",
+      "Mavi etiketli şampuan normal saçlar içindir.",
+      "Niebieska etykieta oznacza szampon do włosów normalnych.",
+      "Синяя этикетка обозначает шампунь для нормальных волос."
+    ]
+  },
+  {
+    "id": "obf-03560070902613",
+    "code": "3560070902613",
+    "brand": "Carrefour",
+    "name": "Ocean Déodorant Roll-On · 50 ml",
+    "category": "personal-care",
+    "sha256": "93d5466cd01c92651db3725e2e1d5f68ab411e880c5f40269ffcc418f492a4a5",
+    "notes": [
+      "Ocean-Deoroller mit dunkelblauer Kappe.",
+      "Ocean roll-on with a navy cap.",
+      "مزيل عرق أوشن بكرية دوارة وغطاء كحلي.",
+      "Lacivert kapaklı Ocean roll-on.",
+      "Dezodorant Ocean w kulce z granatową nakrętką.",
+      "Роликовый дезодорант Ocean с тёмно-синим колпачком."
+    ]
+  },
+  {
+    "id": "obf-03560070883448",
+    "code": "3560070883448",
+    "brand": "Carrefour",
+    "name": "Gel Douche Hypoallergénique · 250 ml",
+    "category": "personal-care",
+    "sha256": "96546acf3d12e92b5ce6f491e27be27544e0a367429dd2569636fe238484fef2",
+    "notes": [
+      "Kleinere Flasche mit Klappdeckel für sensible Haut.",
+      "Smaller flip-cap bottle for sensitive skin.",
+      "نسخة البشرة الحساسة الأصغر بغطاء مفصلي.",
+      "Hassas ciltlere yönelik küçük kapaklı şişe.",
+      "Mniejsza butelka z klapką do skóry wrażliwej.",
+      "Меньший флакон с откидной крышкой для чувствительной кожи."
+    ]
+  },
+  {
+    "id": "obf-03560070902767",
+    "code": "3560070902767",
+    "brand": "Carrefour",
+    "name": "Men Fresh 3 in 1 · 300 ml",
+    "category": "personal-care",
+    "sha256": "d2342b30c88495387068fa1e0d4961526816320819f4e2c568b26e8837684b27",
+    "notes": [
+      "Für Gesicht, Körper und Haare laut Etikett.",
+      "The Fresh label lists face, body and hair.",
+      "إصدار فريش للوجه والجسم والشعر بحسب العبوة.",
+      "Fresh etiketi yüz, vücut ve saç kullanımını belirtir.",
+      "Wariant Fresh do twarzy, ciała i włosów.",
+      "Вариант Fresh для лица, тела и волос."
+    ]
+  },
+  {
+    "id": "obf-03560070902798",
+    "code": "3560070902798",
+    "brand": "Carrefour",
+    "name": "Fusion Gel 3 en 1 · 300 ml",
+    "category": "personal-care",
+    "sha256": "8570a5ae40f6ef9d252a71c424ffb9c05489a564764c634b4ff456dc73f76b6a",
+    "notes": [
+      "Kupferfarbene Fusion-Variante für Körper, Haare und Gesicht.",
+      "Copper-toned Fusion wash for body, hair and face.",
+      "غسول فيوجن النحاسي للجسم والشعر والوجه.",
+      "Vücut, saç ve yüz için bakır renkli Fusion jel.",
+      "Miedziany żel Fusion do ciała, włosów i twarzy.",
+      "Медный гель Fusion для тела, волос и лица."
+    ]
+  },
+  {
+    "id": "obf-03560070902828",
+    "code": "3560070902828",
+    "brand": "Carrefour",
+    "name": "Explosion Gel 3 en 1 · 300 ml",
+    "category": "personal-care",
+    "sha256": "5a5a32a82ba38cf7f6ac43f2a9c6ca50db3bab775196bdaa663bc2034a58ca57",
+    "notes": [
+      "Rote Explosion-Flasche mit schwarzem Klappdeckel.",
+      "The red Explosion wash has a black flip cap.",
+      "جل إكسبلوجن في العبوة الحمراء بغطاء أسود مفصلي.",
+      "Siyah kapaklı kırmızı Explosion şişesi.",
+      "Czerwona butelka Explosion z czarną klapką.",
+      "Красный флакон Explosion с чёрной откидной крышкой."
+    ]
+  },
+  {
+    "id": "obf-03560070911349",
+    "code": "3560070911349",
+    "brand": "Carrefour",
+    "name": "Shampooing Cheveux Gras · 500 ml",
+    "category": "personal-care",
+    "sha256": "95300040ddbc033e72018efbaa0d7bcf1f4b5f1e9bf96caab913e9cfb010c9a6",
+    "notes": [
+      "Grapefruitmotiv auf der Variante für fettiges Haar.",
+      "The oily hair shampoo has a grapefruit illustration.",
+      "رسم الجريب فروت يميز شامبو الشعر الدهني.",
+      "Yağlı saç şampuanında greyfurt görseli bulunur.",
+      "Szampon do włosów tłustych z ilustracją grejpfruta.",
+      "На шампуне для жирных волос изображён грейпфрут."
+    ]
+  },
+  {
+    "id": "obf-03560070947607",
+    "code": "3560070947607",
+    "brand": "Carrefour",
+    "name": "Shampooing 2 en 1 Amande Douce · 500 ml",
+    "category": "personal-care",
+    "sha256": "ec4679dc5118d36999cad505044601467306a08d03fbdb71b345fd4aac0a18dd",
+    "notes": [
+      "2-in-1-Shampoo mit Süßmandel für normales Haar.",
+      "Sweet almond two-in-one shampoo for normal hair.",
+      "شامبو اثنان في واحد باللوز الحلو للشعر العادي.",
+      "Normal saçlar için tatlı bademli ikisi bir arada şampuan.",
+      "Szampon 2 w 1 ze słodkimi migdałami do włosów normalnych.",
+      "Шампунь два в одном со сладким миндалём для нормальных волос."
+    ]
+  },
+  {
+    "id": "obf-03560071241865",
+    "code": "3560071241865",
+    "brand": "Carrefour",
+    "name": "Shampooing Cheveux Normaux · 500 ml",
+    "category": "personal-care",
+    "sha256": "4a3790116636622d41da63e6a5d0da582f8eaac4d14713597dde0fbbc722b810",
+    "notes": [
+      "Grünes Shampoo in der transparenten Flasche für normales Haar.",
+      "Green shampoo for normal hair in a transparent bottle.",
+      "شامبو أخضر للشعر العادي في عبوة شفافة.",
+      "Normal saçlar için şeffaf şişede yeşil şampuan.",
+      "Zielony szampon do włosów normalnych w przezroczystej butelce.",
+      "Зелёный шампунь для нормальных волос в прозрачном флаконе."
+    ]
+  },
+  {
+    "id": "obf-03560070902736",
+    "code": "3560070902736",
+    "brand": "Carrefour",
+    "name": "Tonic Gel 3 en 1 · 100 ml",
+    "category": "personal-care",
+    "sha256": "fff311e8faaff2dd50df9f667b2975594eac36876f533d3e117c89ca56b2e198",
+    "notes": [
+      "Kompaktes Duschgel für Körper, Haare und Gesicht.",
+      "Compact body, hair and face wash.",
+      "غسول بحجم صغير للجسم والشعر والوجه.",
+      "Vücut, saç ve yüz için küçük boy jel.",
+      "Mały żel do ciała, włosów i twarzy.",
+      "Компактный гель для тела, волос и лица."
+    ]
   }
 ]

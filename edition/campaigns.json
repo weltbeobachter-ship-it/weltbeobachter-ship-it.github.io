@@ -6325,5 +6325,140 @@
     "digest": "64408c6a958f9b276a7b59302d8bf3af7fbd2b75d3ef872abb586393ba2f0149",
     "path": "art/products/64408c6a958f9b276a7b.webp",
     "review": "original-editorial-only"
+  },
+  "obf-03560070397921": {
+    "name": "Shampooing Doux Kiwi & Pamplemousse · 75 ml",
+    "brand": "Carrefour",
+    "source": "0448c5abdb58d7434f3ebf27b43c5168df044ac8cdf8611611e7ad73b8e0406b",
+    "panel": 0,
+    "digest": "3b8da02853171aa332021388b6da6f739b03c5ef57e61f27168ba5a60b04c781",
+    "path": "art/products/3b8da02853171aa33202.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-03560070883295": {
+    "name": "Gel Douche Orchidée · 250 ml",
+    "brand": "Carrefour",
+    "source": "0448c5abdb58d7434f3ebf27b43c5168df044ac8cdf8611611e7ad73b8e0406b",
+    "panel": 1,
+    "digest": "622ac49b1e36581c2bc8c8904b27c80b43986ba6f4e1134517508d0084604b3e",
+    "path": "art/products/622ac49b1e36581c2bc8.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-03560070883387": {
+    "name": "Gel Douche Menthe · 250 ml",
+    "brand": "Carrefour",
+    "source": "0448c5abdb58d7434f3ebf27b43c5168df044ac8cdf8611611e7ad73b8e0406b",
+    "panel": 2,
+    "digest": "7e8c876062cca5c748df8c53e4aef2a7e9aa6a3d48d417451a4d7356734fc490",
+    "path": "art/products/7e8c876062cca5c748df.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-03560070883479": {
+    "name": "Gel Douche Hypoallergénique · 750 ml",
+    "brand": "Carrefour",
+    "source": "0448c5abdb58d7434f3ebf27b43c5168df044ac8cdf8611611e7ad73b8e0406b",
+    "panel": 3,
+    "digest": "c86e5d38dcaec07c6092d4ad24473198b80cc7a0064920524491f4c8f585feb6",
+    "path": "art/products/c86e5d38dcaec07c6092.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-03560070900336": {
+    "name": "Shampooing Antipelliculaire Intensif Cheveux Gras · 400 ml",
+    "brand": "Carrefour",
+    "source": "4cd30b147d16565bb483170b6ba543f017f7951de3dde9d90208c4b5668e951b",
+    "panel": 0,
+    "digest": "9fcd33101440224d688af648676880af6a9a6efa7d4374e975faf72fdc5cd143",
+    "path": "art/products/9fcd33101440224d688a.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-03560070900367": {
+    "name": "Shampooing Antipelliculaire Intensif Cheveux Normaux · 400 ml",
+    "brand": "Carrefour",
+    "source": "4cd30b147d16565bb483170b6ba543f017f7951de3dde9d90208c4b5668e951b",
+    "panel": 1,
+    "digest": "9eb8b7f1af44dde1798091e37859ad06c97235c3e2e4523de0b828c0eb55cc41",
+    "path": "art/products/9eb8b7f1af44dde17980.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-03560070902613": {
+    "name": "Ocean Déodorant Roll-On · 50 ml",
+    "brand": "Carrefour",
+    "source": "4cd30b147d16565bb483170b6ba543f017f7951de3dde9d90208c4b5668e951b",
+    "panel": 2,
+    "digest": "d4bc0f4f22b489f1c4d5a9098b6ca48b51479a365f4915d5093eb5b52890a115",
+    "path": "art/products/d4bc0f4f22b489f1c4d5.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-03560070883448": {
+    "name": "Gel Douche Hypoallergénique · 250 ml",
+    "brand": "Carrefour",
+    "source": "4cd30b147d16565bb483170b6ba543f017f7951de3dde9d90208c4b5668e951b",
+    "panel": 3,
+    "digest": "66952d498df89a2ba12df715c2a75f36bcc4b1acae6c5e44a5f6de767281cbba",
+    "path": "art/products/66952d498df89a2ba12d.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-03560070902767": {
+    "name": "Men Fresh 3 in 1 · 300 ml",
+    "brand": "Carrefour",
+    "source": "fbaa32037b197e4ef995dba6c8b55c477717c796c3684e4677dc492dd0842996",
+    "panel": 1,
+    "digest": "bba1399ec1c6be80712e8ade351c61934bd960f252c3545b829e804b3353c63f",
+    "path": "art/products/bba1399ec1c6be80712e.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-03560070902798": {
+    "name": "Fusion Gel 3 en 1 · 300 ml",
+    "brand": "Carrefour",
+    "source": "fbaa32037b197e4ef995dba6c8b55c477717c796c3684e4677dc492dd0842996",
+    "panel": 2,
+    "digest": "f32a8984ee89a3b0e0abac8d616d2319d656fd7fcf1eb4866251aea9ce724a5e",
+    "path": "art/products/f32a8984ee89a3b0e0ab.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-03560070902828": {
+    "name": "Explosion Gel 3 en 1 · 300 ml",
+    "brand": "Carrefour",
+    "source": "fbaa32037b197e4ef995dba6c8b55c477717c796c3684e4677dc492dd0842996",
+    "panel": 3,
+    "digest": "13fb6265c3935cfb5d00e4ab5ff670b649be453dd1170373c171fc572ca3e041",
+    "path": "art/products/13fb6265c3935cfb5d00.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-03560070911349": {
+    "name": "Shampooing Cheveux Gras · 500 ml",
+    "brand": "Carrefour",
+    "source": "cf3facf72d6a3c9a15d3cca39cc53bb85319252f1057fe2d951b78f17a8b2f0a",
+    "panel": 0,
+    "digest": "f83d3b2f37127b597103080f96321f5ad3267bd861596c72813f620f1d062810",
+    "path": "art/products/f83d3b2f37127b597103.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-03560070947607": {
+    "name": "Shampooing 2 en 1 Amande Douce · 500 ml",
+    "brand": "Carrefour",
+    "source": "cf3facf72d6a3c9a15d3cca39cc53bb85319252f1057fe2d951b78f17a8b2f0a",
+    "panel": 1,
+    "digest": "d1cd75137ebae6a378698307c95f79439c47c145ec057419bfc87c30403dad28",
+    "path": "art/products/d1cd75137ebae6a37869.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-03560071241865": {
+    "name": "Shampooing Cheveux Normaux · 500 ml",
+    "brand": "Carrefour",
+    "source": "cf3facf72d6a3c9a15d3cca39cc53bb85319252f1057fe2d951b78f17a8b2f0a",
+    "panel": 2,
+    "digest": "a618fbe28e23d7cd97af095e461acfd54fe91192500d7d1455b179781590f6ad",
+    "path": "art/products/a618fbe28e23d7cd97af.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-03560070902736": {
+    "name": "Tonic Gel 3 en 1 · 100 ml",
+    "brand": "Carrefour",
+    "source": "cf3facf72d6a3c9a15d3cca39cc53bb85319252f1057fe2d951b78f17a8b2f0a",
+    "panel": 3,
+    "digest": "9f2d420c0f41d3621e54e8621829d437587820b8bc3292f683a35739d69b628a",
+    "path": "art/products/9f2d420c0f41d3621e54.webp",
+    "review": "original-editorial-only"
   }
 }
