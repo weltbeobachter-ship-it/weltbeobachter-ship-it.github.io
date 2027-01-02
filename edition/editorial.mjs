@@ -4366,5 +4366,37 @@ export const extra=[
       "Szampon oczyszczający z mentolem",
       "Шампунь для глубокого очищения с ментолом"
     ]
+  },
+  {
+    "id": "obf-04066447888683",
+    "code": "4066447888683",
+    "brand": "Balea",
+    "name": "Extra Dry Anti-Transpirant Spray · 200 ml",
+    "category": "personal-care",
+    "sha256": "b33c0c1d3d25252129fd2ab8b0aa06692567a05c7bc16b4aeed58dc015da1eae",
+    "notes": [
+      "Antitranspirant zum Sprühen",
+      "Spray antiperspirant",
+      "بخاخ مضاد للتعرق",
+      "Ter önleyici sprey",
+      "Antyperspirant w sprayu",
+      "Антиперспирант-спрей"
+    ]
+  },
+  {
+    "id": "obf-04066447982619",
+    "code": "4066447982619",
+    "brand": "Balea",
+    "name": "Feuchtigkeit Shampoo Kokos & Papaya · 300 ml",
+    "category": "personal-care",
+    "sha256": "ec60339c8ecfe20dfd52e0fec12178598a23e890cfe72c0af19601550aa4c241",
+    "notes": [
+      "Shampoo mit Kokos- und Papayaduft",
+      "Coconut and papaya scented shampoo",
+      "شامبو برائحة جوز الهند والبابايا",
+      "Hindistan cevizi ve papaya kokulu şampuan",
+      "Szampon o zapachu kokosa i papai",
+      "Шампунь с ароматом кокоса и папайи"
+    ]
   }
 ]

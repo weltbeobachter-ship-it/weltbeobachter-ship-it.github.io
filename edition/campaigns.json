@@ -8071,5 +8071,23 @@
     "digest": "47a430e720b8d261ee3db986754eadca84d3dd584e81ff42938925219aa8fb70",
     "path": "art/products/47a430e720b8d261ee3d.webp",
     "review": "original-editorial-only"
+  },
+  "obf-04066447888683": {
+    "name": "Extra Dry Anti-Transpirant Spray · 200 ml",
+    "brand": "Balea",
+    "source": "a7fc73af2743912b01f0199d64cadebe57b72911e929065663c53d73e47a6f98",
+    "panel": 0,
+    "digest": "3e45a56e2a3c58bdf235698816a99644de539fcaad1bf2469103ee9aef79fed3",
+    "path": "art/products/3e45a56e2a3c58bdf235.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-04066447982619": {
+    "name": "Feuchtigkeit Shampoo Kokos & Papaya · 300 ml",
+    "brand": "Balea",
+    "source": "a7fc73af2743912b01f0199d64cadebe57b72911e929065663c53d73e47a6f98",
+    "panel": 3,
+    "digest": "a177faccffff40a6253f925fad453a26500b660170d77de65a44c7d38db2fa18",
+    "path": "art/products/a177faccffff40a6253f.webp",
+    "review": "original-editorial-only"
   }
 }
