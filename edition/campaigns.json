@@ -7441,5 +7441,95 @@
     "digest": "a9ec28cbf67c7eab7863e0c0fd3e99783d89703cb0818616245dd159942aeec7",
     "path": "art/products/a9ec28cbf67c7eab7863.webp",
     "review": "original-editorial-only"
+  },
+  "obf-04005900243553": {
+    "name": "Men Protect & Care · 50 ml",
+    "brand": "NIVEA",
+    "source": "0602bffe7e904fe08a38b05eb25797b4ec05be65dca196872834dd479b58f45d",
+    "panel": 0,
+    "digest": "2c41119afddfb5f42301952ababcf73f1dc86dd831eca0b61de27abe4c551695",
+    "path": "art/products/2c41119afddfb5f42301.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-04005900246905": {
+    "name": "Sun Schutz & Pflege LSF 50+ · 200 ml",
+    "brand": "NIVEA",
+    "source": "0602bffe7e904fe08a38b05eb25797b4ec05be65dca196872834dd479b58f45d",
+    "panel": 1,
+    "digest": "e28c30db66cacf24170dacfe1d30879e39a8f85ed81e54289f739b0911a53dd6",
+    "path": "art/products/e28c30db66cacf24170d.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-04005900274465": {
+    "name": "Men Fresh Active Spray · 150 ml",
+    "brand": "NIVEA",
+    "source": "0602bffe7e904fe08a38b05eb25797b4ec05be65dca196872834dd479b58f45d",
+    "panel": 3,
+    "digest": "9145b24de2c34005195d079bd58f7a00af38f12cde40997bf540afa0fc605156",
+    "path": "art/products/9145b24de2c34005195d.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-04005900328946": {
+    "name": "Sun Alpin 50+ · 50 ml",
+    "brand": "NIVEA",
+    "source": "ab70ed716ddfd3ebdd6f74b18931cbe4d70bf785d1e4e4732855bd77a824d9a6",
+    "panel": 1,
+    "digest": "5d8a7b69f41e3f1afb6fb46f84b28c42fd8e7607713254cef223ac155e1e3c1a",
+    "path": "art/products/5d8a7b69f41e3f1afb6f.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-04005900370983": {
+    "name": "Black & White Invisible Fresh Spray · 250 ml",
+    "brand": "NIVEA",
+    "source": "ab70ed716ddfd3ebdd6f74b18931cbe4d70bf785d1e4e4732855bd77a824d9a6",
+    "panel": 2,
+    "digest": "24ea4d1d7b7eaa45e0f8722cae5ca88510cfcb7a9968dc23272d8d7d3da69dc5",
+    "path": "art/products/24ea4d1d7b7eaa45e0f8.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-04005900388476": {
+    "name": "Fresh Natural Spray · 150 ml",
+    "brand": "NIVEA",
+    "source": "ab70ed716ddfd3ebdd6f74b18931cbe4d70bf785d1e4e4732855bd77a824d9a6",
+    "panel": 3,
+    "digest": "b42957a1fa84565a717f11b63e487ba69e40bc0c7299b6bdfd8a2b602947004d",
+    "path": "art/products/b42957a1fa84565a717f.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-04005900257062": {
+    "name": "Care Shower Rose & Almond Oil · 250 ml",
+    "brand": "NIVEA",
+    "source": "b8377fb870e4c51dae3940cfea085888a124d73879f26dc89a4200a77b263823",
+    "panel": 0,
+    "digest": "e9682df20811eaa6e7203a01e48776c2bf6f8b170c8ef23918f7baad4cb593fd",
+    "path": "art/products/e9682df20811eaa6e720.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-04005900399427": {
+    "name": "Hairmilk 7 Plus · 200 ml",
+    "brand": "NIVEA",
+    "source": "b8377fb870e4c51dae3940cfea085888a124d73879f26dc89a4200a77b263823",
+    "panel": 1,
+    "digest": "49b9ac9722ef4350c0b150c4bdc31d88e50e4d3c981b4a30d41ecc77a4d702c1",
+    "path": "art/products/49b9ac9722ef4350c0b1.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-04005900457394": {
+    "name": "Men Black & White Invisible Original Spray · 150 ml",
+    "brand": "NIVEA",
+    "source": "b8377fb870e4c51dae3940cfea085888a124d73879f26dc89a4200a77b263823",
+    "panel": 2,
+    "digest": "4544825767ed75e58201259fc1e2aa88b5c2889016f6c0dc1d8b375a34ee2590",
+    "path": "art/products/4544825767ed75e58201.webp",
+    "review": "original-editorial-only"
+  },
+  "obf-04005900457622": {
+    "name": "Fresh Energy Spray · 150 ml",
+    "brand": "NIVEA",
+    "source": "b8377fb870e4c51dae3940cfea085888a124d73879f26dc89a4200a77b263823",
+    "panel": 3,
+    "digest": "ff914ad99b643bf9ce122b6dbeb4a1b4d4e5cef58df21ac0a1faaf322105c9e2",
+    "path": "art/products/ff914ad99b643bf9ce12.webp",
+    "review": "original-editorial-only"
   }
 }

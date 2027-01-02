@@ -3246,5 +3246,165 @@ export const extra=[
       "Mleczko ochronne SPF 30.",
       "Солнцезащитное молочко SPF 30."
     ]
+  },
+  {
+    "id": "obf-04005900243553",
+    "code": "4005900243553",
+    "brand": "NIVEA",
+    "name": "Men Protect & Care · 50 ml",
+    "category": "personal-care",
+    "sha256": "48df3391c8d5ea9d809fc14c43732a4f83ce42fd943d82eaef8b537c442d25f7",
+    "notes": [
+      "Dunkelblauer Deo-Roller.",
+      "Navy blue roll-on deodorant.",
+      "مزيل عرق دوار بعبوة كحلية.",
+      "Lacivert roll-on deodorant.",
+      "Dezodorant w granatowej kulce.",
+      "Роликовый дезодорант в синем флаконе."
+    ]
+  },
+  {
+    "id": "obf-04005900246905",
+    "code": "4005900246905",
+    "brand": "NIVEA",
+    "name": "Sun Schutz & Pflege LSF 50+ · 200 ml",
+    "category": "beauty-skincare",
+    "sha256": "d24657aea64331cfd057fd764d68563c9db0b11770c6b2bf5bb40d8090710748",
+    "notes": [
+      "Sonnenmilch mit LSF 50+.",
+      "Sun milk with SPF 50+.",
+      "حليب واقٍ من الشمس بمعامل ٥٠+.",
+      "SPF 50+ güneş sütü.",
+      "Mleczko ochronne SPF 50+.",
+      "Солнцезащитное молочко SPF 50+."
+    ]
+  },
+  {
+    "id": "obf-04005900274465",
+    "code": "4005900274465",
+    "brand": "NIVEA",
+    "name": "Men Fresh Active Spray · 150 ml",
+    "category": "personal-care",
+    "sha256": "bdcaf2e752897c48fc66fc3b9cc72619852d9cde3f142f861b196ceb50bc2f5a",
+    "notes": [
+      "Deospray ohne Aluminiumchlorhydrat.",
+      "Deodorant spray without aluminium chlorohydrate.",
+      "مزيل عرق بلا كلوروهيدرات الألومنيوم.",
+      "Alüminyum klorohidrat içermeyen sprey.",
+      "Dezodorant bez chlorohydratu glinu.",
+      "Дезодорант без хлоргидрата алюминия."
+    ]
+  },
+  {
+    "id": "obf-04005900328946",
+    "code": "4005900328946",
+    "brand": "NIVEA",
+    "name": "Sun Alpin 50+ · 50 ml",
+    "category": "beauty-skincare",
+    "sha256": "28f221ed14df33b0522bf378a65d4ad6841c05ef73b3069fcafa0134c0f6efc5",
+    "notes": [
+      "Sonnencreme fürs Gesicht.",
+      "Facial sunscreen in the Alpin range.",
+      "واقي شمس للوجه من مجموعة ألبين.",
+      "Alpin yüz güneş kremi.",
+      "Krem przeciwsłoneczny do twarzy.",
+      "Солнцезащитный крем для лица."
+    ]
+  },
+  {
+    "id": "obf-04005900370983",
+    "code": "4005900370983",
+    "brand": "NIVEA",
+    "name": "Black & White Invisible Fresh Spray · 250 ml",
+    "category": "personal-care",
+    "sha256": "88e792635f2f302b2656e5126e46d8a106ee3f4c3d7c9d8bccc1fe0847682d51",
+    "notes": [
+      "Fresh als Antitranspirant-Spray.",
+      "Fresh edition antiperspirant spray.",
+      "بخاخ مضاد للتعرق بإصدار فريش.",
+      "Fresh serisi ter önleyici sprey.",
+      "Antyperspirant w sprayu w wersji Fresh.",
+      "Спрей-антиперспирант серии Fresh."
+    ]
+  },
+  {
+    "id": "obf-04005900388476",
+    "code": "4005900388476",
+    "brand": "NIVEA",
+    "name": "Fresh Natural Spray · 150 ml",
+    "category": "personal-care",
+    "sha256": "e2b33e14dd57db81be715c59c2241f103b6886515ecfce84aceb15491a2f1aae",
+    "notes": [
+      "Deospray ohne Aluminiumchlorhydrat.",
+      "Deodorant spray without aluminium chlorohydrate.",
+      "بخاخ مزيل للعرق بلا كلوروهيدرات الألومنيوم.",
+      "Alüminyum klorohidrat içermeyen sprey.",
+      "Dezodorant bez chlorohydratu glinu.",
+      "Дезодорант без хлоргидрата алюминия."
+    ]
+  },
+  {
+    "id": "obf-04005900257062",
+    "code": "4005900257062",
+    "brand": "NIVEA",
+    "name": "Care Shower Rose & Almond Oil · 250 ml",
+    "category": "personal-care",
+    "sha256": "53c245262e35177ddc6a220de974c8cb50e5b971bf0d6dc1f0e7404d66f57313",
+    "notes": [
+      "Pflegedusche mit Rose und Mandelöl.",
+      "Rose and almond oil shower wash.",
+      "غسول استحمام بالورد وزيت اللوز.",
+      "Gül ve badem yağlı duş jeli.",
+      "Żel z różą i olejkiem migdałowym.",
+      "Гель с розой и миндальным маслом."
+    ]
+  },
+  {
+    "id": "obf-04005900399427",
+    "code": "4005900399427",
+    "brand": "NIVEA",
+    "name": "Hairmilk 7 Plus · 200 ml",
+    "category": "personal-care",
+    "sha256": "c5152b30abc27d4e785d0da31b7c91fe0581562aaeddffd6945f20fe015840a1",
+    "notes": [
+      "Haarpflegespray in der blauen Flasche.",
+      "Hair care spray in a blue bottle.",
+      "بخاخ عناية بالشعر بعبوة زرقاء.",
+      "Mavi şişede saç bakım spreyi.",
+      "Spray do włosów w niebieskiej butelce.",
+      "Спрей для волос в синем флаконе."
+    ]
+  },
+  {
+    "id": "obf-04005900457394",
+    "code": "4005900457394",
+    "brand": "NIVEA",
+    "name": "Men Black & White Invisible Original Spray · 150 ml",
+    "category": "personal-care",
+    "sha256": "feddd2bcc5f679ccfe768cdb292c4969e034ed12881d9797d2b419920fceff58",
+    "notes": [
+      "Die Sprayvariante der Original-Serie.",
+      "Original range in spray form.",
+      "نسخة البخاخ من السلسلة الأصلية.",
+      "Original serisinin sprey versiyonu.",
+      "Wersja w sprayu z linii Original.",
+      "Спрей из серии Original."
+    ]
+  },
+  {
+    "id": "obf-04005900457622",
+    "code": "4005900457622",
+    "brand": "NIVEA",
+    "name": "Fresh Energy Spray · 150 ml",
+    "category": "personal-care",
+    "sha256": "92d5d6dc68cc895cd119f12e968b2a24e0cfd166030b74190b456f7b13aa4371",
+    "notes": [
+      "Antitranspirant im türkisfarbenen Sprühbehälter.",
+      "Antiperspirant in a turquoise spray can.",
+      "مضاد تعرّق بعبوة بخاخ فيروزية.",
+      "Turkuaz kutuda ter önleyici sprey.",
+      "Antyperspirant w turkusowym opakowaniu.",
+      "Антиперспирант в бирюзовом баллоне."
+    ]
   }
 ]
